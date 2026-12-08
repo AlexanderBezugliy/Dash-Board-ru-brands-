@@ -2876,15 +2876,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 7,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://topspinreel.com/",
+          "https://topspinreel.com/kazino-onlayn-igrat/",
+          "https://topspinreel.com/kontakty/",
+          "https://topspinreel.com/igra-bez-riska/",
+          "https://topspinreel.com/o-sajte/",
+          "https://topspinreel.com/polzovatelskoe-soglashenie/",
+          "https://topspinreel.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://topspinreel.com/kazino-onlayn-na-dengi-2026/",
+          "https://topspinreel.com/reyting-10-luchshih-onlayn-kazino/",
+          "https://topspinreel.com/kazino-ot-100-rubley/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://topspinreel.com/": "Игровые автоматы онлайн: слоты, рулетка и оплата в 2026",
+          "https://topspinreel.com/igra-bez-riska/": "Игра без риска: лимиты на депозит, пауза и поддержка игрока",
+          "https://topspinreel.com/kazino-onlayn-igrat/": "Казино онлайн играть: вход, депозит и вывод без путаницы",
+          "https://topspinreel.com/kontakty/": "Связь с редакцией Лучших Игровых Автоматов: вопросы и отзывы",
+          "https://topspinreel.com/o-sajte/": "О компании Лучшие Игровые Автоматы: принципы работы редакции",
+          "https://topspinreel.com/obrabotka-dannyh/": "Конфиденциальность: какие данные собирает сайт и зачем",
+          "https://topspinreel.com/polzovatelskoe-soglashenie/": "Условия использования сайта: правила работы с материалами"
+        }
       },
       "google": {
         "indexed": null,
@@ -2993,15 +3014,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://popcasinoru.com/",
+          "https://popcasinoru.com/top-onlayn-kazino/",
+          "https://popcasinoru.com/reyting-na-realnye-dengi/",
+          "https://popcasinoru.com/bez-pasporta/",
+          "https://popcasinoru.com/sloty-onlayn-na-dengi/",
+          "https://popcasinoru.com/pomoshch/",
+          "https://popcasinoru.com/bezopasnaya-igra/",
+          "https://popcasinoru.com/o-kompanii/",
+          "https://popcasinoru.com/polzovatelskoe-soglashenie/",
+          "https://popcasinoru.com/privacy/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://popcasinoru.com/": "Популярные казино 2026: сайты для игроков на рубли",
+          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, ТОП 2026",
+          "https://popcasinoru.com/bezopasnaya-igra/": "Ответственная игра: лимиты, пауза и поддержка",
+          "https://popcasinoru.com/o-kompanii/": "О ресурсе Популярные Казино: чем занимается проект",
+          "https://popcasinoru.com/polzovatelskoe-soglashenie/": "Правила пользования сайтом и его материалами",
+          "https://popcasinoru.com/pomoshch/": "Связаться с редакцией справочника: вопросы, правки, жалобы",
+          "https://popcasinoru.com/privacy/": "Конфиденциальность читателей: данные, cookie и защита",
+          "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги для игры в 2026",
+          "https://popcasinoru.com/top-onlayn-kazino/": "ТОП лучших казино на деньги: рейтинг и ТОП 10"
+        }
       },
       "google": {
         "indexed": null,
@@ -3110,15 +3153,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 6,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://stelefona.com/top-saytov-kazino/",
+          "https://stelefona.com/kontakty/",
+          "https://stelefona.com/kontrol-igry/",
+          "https://stelefona.com/o-kompanii/",
+          "https://stelefona.com/usloviya/",
+          "https://stelefona.com/zashchita-dannyh/"
+        ],
+        "missing": [
+          "https://stelefona.com/",
+          "https://stelefona.com/kazino-onlayn-na-dengi-2026/",
+          "https://stelefona.com/na-realnye-dengi-na-kartu/",
+          "https://stelefona.com/novye-kazino-2026/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://stelefona.com/kontakty/": "Связь с редакцией: вопросы по обзорам и обратная связь",
+          "https://stelefona.com/kontrol-igry/": "Игра под контролем: лимиты, пауза, самоисключение и помощь",
+          "https://stelefona.com/o-kompanii/": "О ресурсе Казино с Телефона: чем занимается редакция",
+          "https://stelefona.com/top-saytov-kazino/": "ТОП сайтов казино онлайн: честных казино и лучшие сайты",
+          "https://stelefona.com/usloviya/": "Правила пользования сайтом и материалами Казино с Телефона"
+        }
       },
       "google": {
         "indexed": null,
@@ -3227,15 +3289,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 7,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://slotplayru.com/",
+          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/",
+          "https://slotplayru.com/obratnaya-svyaz/",
+          "https://slotplayru.com/zashchita-igroka/",
+          "https://slotplayru.com/o-sajte/",
+          "https://slotplayru.com/polzovatelskoe-soglashenie/",
+          "https://slotplayru.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://slotplayru.com/novye-kazino-onlayn/",
+          "https://slotplayru.com/spisok-luchshih/",
+          "https://slotplayru.com/internet-kazino-na-realnye-dengi/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://slotplayru.com/": "Рейтинг игровых автоматов 2026 по отдаче: слоты и обзор",
+          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/": "Игровые автоматы играть на деньги 2026: слоты на рубли онлайн",
+          "https://slotplayru.com/konfidencialnost/": "Политика конфиденциальности: какие данные хранит ресурс и cookie",
+          "https://slotplayru.com/o-sajte/": "О сайте Рейтинг Игровых Автоматов: как устроен справочник",
+          "https://slotplayru.com/obratnaya-svyaz/": "Написать в редакцию Рейтинга Игровых Автоматов: вопросы и правки",
+          "https://slotplayru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение: правила работы с материалами сайта",
+          "https://slotplayru.com/zashchita-igroka/": "Ответственная игра: лимиты на ставки, паузы и куда обратиться"
+        }
       },
       "google": {
         "indexed": null,
@@ -3344,15 +3427,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://topnadengi.com/",
+          "https://topnadengi.com/sloty-na-dengi/",
+          "https://topnadengi.com/top-onlayn-kazino/",
+          "https://topnadengi.com/bonus-kazino/",
+          "https://topnadengi.com/svyaz/",
+          "https://topnadengi.com/zashchita-igroka/",
+          "https://topnadengi.com/o-sajte/",
+          "https://topnadengi.com/usloviya-ispolzovaniya/",
+          "https://topnadengi.com/privacy/"
+        ],
+        "missing": [
+          "https://topnadengi.com/spisok-kazino-novye/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://topnadengi.com/": "ТОП казино на реальные деньги онлайн для игры в 2026 году",
+          "https://topnadengi.com/bonus-kazino/": "Бонус казино на депозит: онлайн-бонусы и мобильные казино 2026",
+          "https://topnadengi.com/o-sajte/": "О нас: чем занимается независимый справочник по казино",
+          "https://topnadengi.com/privacy/": "Privacy: как ресурс собирает и хранит данные посетителей",
+          "https://topnadengi.com/sloty-na-dengi/": "Слоты на деньги: играть с киви и картой Сбербанк",
+          "https://topnadengi.com/top-onlayn-kazino/": "ТОП рейтинг онлайн казино по выплатам: слоты и 20 площадок",
+          "https://topnadengi.com/usloviya-ispolzovaniya/": "Правила сайта: как разрешено использовать наши обзоры",
+          "https://topnadengi.com/zashchita-igroka/": "Осознанная игра: границы депозитов, перерыв и поддержка"
+        }
       },
       "google": {
         "indexed": null,
@@ -3461,15 +3566,35 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 6,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://casino100rub.com/",
+          "https://casino100rub.com/napisat-nam/",
+          "https://casino100rub.com/zashchita-igroka/",
+          "https://casino100rub.com/redakciya/",
+          "https://casino100rub.com/usloviya-ispolzovaniya/",
+          "https://casino100rub.com/politika-konfidencialnosti/"
+        ],
+        "missing": [
+          "https://casino100rub.com/nadezhnye-kazino-2026/",
+          "https://casino100rub.com/top-kazino-na-dengi/",
+          "https://casino100rub.com/top-2026/",
+          "https://casino100rub.com/luchshie-sloty-na-dengi/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casino100rub.com/": "Игровые автоматы от 100 рублей: играть онлайн на деньги",
+          "https://casino100rub.com/napisat-nam/": "Связь с редакцией Автоматы от 100 Рублей: вопросы и отзывы",
+          "https://casino100rub.com/politika-konfidencialnosti/": "Политика конфиденциальности: данные посетителей и cookie",
+          "https://casino100rub.com/redakciya/": "О ресурсе Автоматы от 100 Рублей: чем занимается редакция",
+          "https://casino100rub.com/usloviya-ispolzovaniya/": "Условия пользования сайтом Автоматы от 100 Рублей",
+          "https://casino100rub.com/zashchita-igroka/": "Ответственная игра: бюджет, лимиты, пауза и куда обратиться"
+        }
       },
       "google": {
         "indexed": null,
@@ -3578,15 +3703,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://nadengiru.com/",
+          "https://nadengiru.com/top-kazino-na-dengi/",
+          "https://nadengiru.com/reyting-ofitsialnyh-kazino/",
+          "https://nadengiru.com/napisat-nam/",
+          "https://nadengiru.com/bezopasnaya-igra/",
+          "https://nadengiru.com/o-nas/",
+          "https://nadengiru.com/polzovatelskoe-soglashenie/",
+          "https://nadengiru.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://nadengiru.com/popolnenie-ot-100/",
+          "https://nadengiru.com/top-kazino-runeta/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://nadengiru.com/": "Казино онлайн на деньги с минимальными ставками на рубли",
+          "https://nadengiru.com/bezopasnaya-igra/": "Азарт под контролем: лимиты, перерывы и куда обратиться",
+          "https://nadengiru.com/napisat-nam/": "Обратная связь с редакцией Онлайн Казино на Деньги",
+          "https://nadengiru.com/o-nas/": "О справочнике Онлайн Казино на Деньги и его редакции",
+          "https://nadengiru.com/obrabotka-dannyh/": "Какие данные собирает сайт и как их защищает",
+          "https://nadengiru.com/polzovatelskoe-soglashenie/": "Правила использования сайта и размещённых на нём обзоров",
+          "https://nadengiru.com/reyting-ofitsialnyh-kazino/": "Рейтинг официальных казино: как отличить официальный казино",
+          "https://nadengiru.com/top-kazino-na-dengi/": "ТОП интернет казино на деньги: лучших казино онлайн"
+        }
       },
       "google": {
         "indexed": null,
@@ -3695,15 +3842,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://slotzoneru.com/",
+          "https://slotzoneru.com/reyting-mobilnyh-kazino/",
+          "https://slotzoneru.com/samoe-chestnoe-kazino/",
+          "https://slotzoneru.com/igrat-na-realnye-dengi/",
+          "https://slotzoneru.com/pomoshch/",
+          "https://slotzoneru.com/igra-bez-riska/",
+          "https://slotzoneru.com/redakciya/",
+          "https://slotzoneru.com/soglashenie/",
+          "https://slotzoneru.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://slotzoneru.com/kazino-spisok-2026/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://slotzoneru.com/": "Игровые автоматы играть онлайн: новые слоты и лучшие игры 2026",
+          "https://slotzoneru.com/igrat-na-realnye-dengi/": "Казино онлайн играть на реальные деньги: рубли и слоты",
+          "https://slotzoneru.com/obrabotka-dannyh/": "Приватность читателей: какие данные собирает этот справочник",
+          "https://slotzoneru.com/pomoshch/": "Игровые Автоматы: как связаться с редакцией справочника",
+          "https://slotzoneru.com/redakciya/": "О справочнике Игровые Автоматы: принципы редакции и обзоров",
+          "https://slotzoneru.com/reyting-mobilnyh-kazino/": "Рейтинг мобильных казино по выплатам и отзывам на рубли 2026",
+          "https://slotzoneru.com/samoe-chestnoe-kazino/": "Самое честное казино онлайн: какое выбрать в 2026 году",
+          "https://slotzoneru.com/soglashenie/": "Условия использования сайта Игровые Автоматы и его обзоров"
+        }
       },
       "google": {
         "indexed": null,
@@ -3812,15 +3981,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://chestnocaz.com/",
+          "https://chestnocaz.com/reyting-na-realnye-dengi/",
+          "https://chestnocaz.com/novye-kazino-onlayn/",
+          "https://chestnocaz.com/top-onlayn-kazino/",
+          "https://chestnocaz.com/igrovye-avtomaty-popolnenie-s-mts/",
+          "https://chestnocaz.com/pomoshch/",
+          "https://chestnocaz.com/igra-bez-riska/",
+          "https://chestnocaz.com/o-nas/",
+          "https://chestnocaz.com/pravila/",
+          "https://chestnocaz.com/konfidencialnost/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://chestnocaz.com/": "Рейтинг казино онлайн с контролем честности: список 2026",
+          "https://chestnocaz.com/igra-bez-riska/": "Контроль игры: лимиты, перерывы и куда обратиться за помощью",
+          "https://chestnocaz.com/igrovye-avtomaty-popolnenie-s-mts/": "Игровые автоматы: пополнение с МТС без верификации",
+          "https://chestnocaz.com/konfidencialnost/": "Политика конфиденциальности: какие данные получает сайт",
+          "https://chestnocaz.com/novye-kazino-onlayn/": "Самые новые онлайн казино: на что смотреть при выборе",
+          "https://chestnocaz.com/pomoshch/": "Как связаться с редакцией Честных Казино: вопросы и правки",
+          "https://chestnocaz.com/pravila/": "Правила сайта: как использовать материалы Честных Казино",
+          "https://chestnocaz.com/reyting-na-realnye-dengi/": "Рейтинг казино онлайн на деньги: актуальные сайты и отзывы",
+          "https://chestnocaz.com/top-onlayn-kazino/": "ТОП 100 казино онлайн 2026: как читать длинный список"
+        }
       },
       "google": {
         "indexed": null,
@@ -3929,15 +4120,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://casinoproverka.com/",
+          "https://casinoproverka.com/igrovye-apparaty/",
+          "https://casinoproverka.com/top-onlayn-kazino/",
+          "https://casinoproverka.com/top-kazino-na-dengi/",
+          "https://casinoproverka.com/reyting-onlayn-kazino-rossii/",
+          "https://casinoproverka.com/napisat-nam/",
+          "https://casinoproverka.com/kontrol-igry/",
+          "https://casinoproverka.com/o-proekte/",
+          "https://casinoproverka.com/polzovatelskoe-soglashenie/",
+          "https://casinoproverka.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casinoproverka.com/": "Проверенные казино на рубли без минималки: сайты 2026",
+          "https://casinoproverka.com/igrovye-apparaty/": "Игровые аппараты онлайн: играть в легальные слоты от 50 рублей",
+          "https://casinoproverka.com/kontrol-igry/": "Игра в пределах бюджета: лимиты, перерывы и где найти помощь",
+          "https://casinoproverka.com/napisat-nam/": "Связаться с редакцией: вопросы, уточнения и сообщения об ошибках",
+          "https://casinoproverka.com/o-proekte/": "О проекте Проверенные Казино: как ведётся редакция в 2026",
+          "https://casinoproverka.com/polzovatelskoe-soglashenie/": "Условия использования сайта и правила работы с материалами",
+          "https://casinoproverka.com/reyting-onlayn-kazino-rossii/": "Рейтинг онлайн казино россии по выплатам — российских игроков",
+          "https://casinoproverka.com/top-kazino-na-dengi/": "ТОП интернет казино: обзор лучших казино онлайн в 2026 году",
+          "https://casinoproverka.com/top-onlayn-kazino/": "ТОП казино онлайн на деньги: ТОП 10 надежных казино 2026",
+          "https://casinoproverka.com/zashchita-dannyh/": "Политика конфиденциальности: какие данные получает сайт"
+        }
       },
       "google": {
         "indexed": null,
@@ -4046,15 +4260,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://cashspinru.com/",
+          "https://cashspinru.com/na-realnye-dengi/",
+          "https://cashspinru.com/luchshie-kazino-na-dengi/",
+          "https://cashspinru.com/obratnaya-svyaz/",
+          "https://cashspinru.com/igra-bez-riska/",
+          "https://cashspinru.com/o-sajte/",
+          "https://cashspinru.com/soglashenie/",
+          "https://cashspinru.com/politika-konfidencialnosti/"
+        ],
+        "missing": [
+          "https://cashspinru.com/novoe-kazino/",
+          "https://cashspinru.com/popolnenie-ot-200-po-kodu/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://cashspinru.com/": "cashspinru.com",
+          "https://cashspinru.com/igra-bez-riska/": "Разумный подход к азарту: личный бюджет, паузы и где найти помощь",
+          "https://cashspinru.com/luchshie-kazino-na-dengi/": "Лучшие казино онлайн на деньги: рубли, отзывы и вывод на карту",
+          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги: слоты на рубли без впн",
+          "https://cashspinru.com/o-sajte/": "О проекте Казино Play: как работает независимая редакция",
+          "https://cashspinru.com/obratnaya-svyaz/": "Связаться с редакцией Казино Play: вопросы, уточнения и правки",
+          "https://cashspinru.com/politika-konfidencialnosti/": "Обработка данных на сайте: что фиксируется, cookie и защита",
+          "https://cashspinru.com/soglashenie/": "Соглашение для читателей: правила работы с материалами Казино Play"
+        }
       },
       "google": {
         "indexed": null,
@@ -4163,15 +4399,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://bezverif.com/",
+          "https://bezverif.com/luchshie-sloty-na-dengi/",
+          "https://bezverif.com/luchshie-mobilnye-kazino/",
+          "https://bezverif.com/pomoshch/",
+          "https://bezverif.com/bezopasnaya-igra/",
+          "https://bezverif.com/redakciya/",
+          "https://bezverif.com/usloviya-ispolzovaniya/",
+          "https://bezverif.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://bezverif.com/igrat-na-realnye-dengi/",
+          "https://bezverif.com/novye-kazino-na-dengi/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://bezverif.com/": "Казино без верификации 2026: ТОП для новичков",
+          "https://bezverif.com/konfidencialnost/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://bezverif.com/luchshie-mobilnye-kazino/": "Лучшие мобильные казино на телефоне",
+          "https://bezverif.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на рубли в 2026 году",
+          "https://bezverif.com/pomoshch/": "Как написать редакции: вопросы, уточнения и поправки",
+          "https://bezverif.com/redakciya/": "О проекте Казино без Верификации и его редакции",
+          "https://bezverif.com/usloviya-ispolzovaniya/": "Условия использования сайта и его материалов"
+        }
       },
       "google": {
         "indexed": null,
@@ -4280,15 +4537,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://topslotycash.com/",
+          "https://topslotycash.com/luchshie-kazino-na-dengi/",
+          "https://topslotycash.com/top-onlayn-kazino/",
+          "https://topslotycash.com/svyaz/",
+          "https://topslotycash.com/zashchita-igroka/",
+          "https://topslotycash.com/redakciya/",
+          "https://topslotycash.com/usloviya/",
+          "https://topslotycash.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://topslotycash.com/kazino-sberbank/",
+          "https://topslotycash.com/top-litsenzionnyh-kazino/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://topslotycash.com/": "Слоты на реальные деньги онлайн: играть на карту в 2026",
+          "https://topslotycash.com/konfidencialnost/": "Политика приватности: какие данные сайт собирает и хранит",
+          "https://topslotycash.com/luchshie-kazino-na-dengi/": "Лучшие казино на деньги: играть в ТОП 10 честных казино",
+          "https://topslotycash.com/redakciya/": "О проекте Слоты на Реальные Деньги и работе редакции",
+          "https://topslotycash.com/svyaz/": "Связаться с редакцией Слотов на Реальные Деньги: вопросы",
+          "https://topslotycash.com/top-onlayn-kazino/": "ТОП казино онлайн на рубли: слоты 2026 с игрой в руб",
+          "https://topslotycash.com/usloviya/": "Условия сайта: как пользоваться обзорами и подборками",
+          "https://topslotycash.com/zashchita-igroka/": "Ответственная игра без риска: лимиты, пауза и помощь"
+        }
       },
       "google": {
         "indexed": null,
@@ -4397,15 +4676,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-08T10:15:14.218Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://rankcaz.com/",
+          "https://rankcaz.com/sloty-onlayn/",
+          "https://rankcaz.com/novye-kazino-onlayn/",
+          "https://rankcaz.com/igrat-na-realnye-dengi/",
+          "https://rankcaz.com/na-dengi-s-telefona/",
+          "https://rankcaz.com/svyaz/",
+          "https://rankcaz.com/kontrol-igry/",
+          "https://rankcaz.com/redakciya/",
+          "https://rankcaz.com/usloviya-ispolzovaniya/",
+          "https://rankcaz.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://rankcaz.com/": "Рейтинг новых казино 2026: как выбрать лучших",
+          "https://rankcaz.com/igrat-na-realnye-dengi/": "Казино играть на деньги 2026: где и как начать",
+          "https://rankcaz.com/kontrol-igry/": "Безопасная игра: личный лимит, пауза и куда обратиться",
+          "https://rankcaz.com/na-dengi-s-telefona/": "Игровые автоматы на деньги с телефона и с выводом денег",
+          "https://rankcaz.com/novye-kazino-onlayn/": "Новые онлайн казино рейтинг 2026 для новичков без обмана",
+          "https://rankcaz.com/redakciya/": "О ресурсе Новые Казино: кто ведёт справочник в 2026",
+          "https://rankcaz.com/sloty-onlayn/": "Слоты онлайн 2026: играть в честные и новые автоматы",
+          "https://rankcaz.com/svyaz/": "Помощь и связь с редакцией справочника Новые Казино",
+          "https://rankcaz.com/zashchita-dannyh/": "Обработка данных посетителей: cookie, сроки и защита"
+        }
       },
       "google": {
         "indexed": null,
