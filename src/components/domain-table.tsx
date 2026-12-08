@@ -1,5 +1,5 @@
 import { Fragment, useState } from "react"
-import { rowHasProblem, yandexLabel, type DomainCheck } from "@/lib/records"
+import { rowHasProblem, yandexGroups, yandexLabel, type DomainCheck } from "@/lib/records"
 
 function toneClass(tone: "plain" | "quiet" | "stamp" | "alive" | "alarm"): string {
   if (tone === "alive") return "text-alive"
@@ -18,15 +18,6 @@ function HttpCell({ row }: { row: DomainCheck }) {
   return <span className={toneClass("alarm")}>{row.http.error ?? "нет ответа"}</span>
 }
 
-function RknCell({ row }: { row: DomainCheck }) {
-  if (row.rkn.listed === null && row.rkn.error === null) {
-    return <span className={toneClass("quiet")}>ожидание</span>
-  }
-  if (row.rkn.listed === true) return <span className={toneClass("alarm")}>в реестре</span>
-  if (row.rkn.listed === false) return <span className={toneClass("quiet")}>не числится</span>
-  return <span className={toneClass("quiet")}>{row.rkn.error ?? "реестр не получен"}</span>
-}
-
 function yandexTone(row: DomainCheck): "plain" | "quiet" | "stamp" | "alarm" {
   if (row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false) return "alarm"
   if (row.yandex.total && row.yandex.indexed === row.yandex.total) return "stamp"
@@ -35,6 +26,31 @@ function yandexTone(row: DomainCheck): "plain" | "quiet" | "stamp" | "alarm" {
 
 function YandexCell({ row }: { row: DomainCheck }) {
   return <span className={toneClass(yandexTone(row))}>{yandexLabel(row)}</span>
+}
+
+function GroupCell({ label, hit, total }: { label: string; hit: number; total: number }) {
+  if (total === 0) return <span className={toneClass("quiet")}>—</span>
+  const tone = hit === total ? "stamp" : "alarm"
+  return <span className={toneClass(tone)}>{`${label} ${hit}/${total}`}</span>
+}
+
+function HomeCell({ row }: { row: DomainCheck }) {
+  const groups = yandexGroups(row)
+  if (!groups.ready) return <span className={toneClass("quiet")}>ожидание</span>
+  if (groups.home === "ok") return <span className={toneClass("stamp")}>OK</span>
+  return <span className={toneClass("alarm")}>NO</span>
+}
+
+function PagesCell({ row }: { row: DomainCheck }) {
+  const groups = yandexGroups(row)
+  if (!groups.ready || !groups.pages) return <span className={toneClass("quiet")}>ожидание</span>
+  return <GroupCell label="страницы" hit={groups.pages.hit} total={groups.pages.total} />
+}
+
+function ServiceCell({ row }: { row: DomainCheck }) {
+  const groups = yandexGroups(row)
+  if (!groups.ready || !groups.service) return <span className={toneClass("quiet")}>ожидание</span>
+  return <GroupCell label="сервисные" hit={groups.service.hit} total={groups.service.total} />
 }
 
 function YandexPages({ row }: { row: DomainCheck }) {
@@ -131,7 +147,13 @@ export function DomainTable({
               Ответ сервера
             </th>
             <th scope="col" className="px-3 py-3 font-normal">
-              Реестр РКН
+              Главная
+            </th>
+            <th scope="col" className="px-3 py-3 font-normal">
+              Основные
+            </th>
+            <th scope="col" className="px-3 py-3 font-normal">
+              Сервисные
             </th>
             <th scope="col" className="px-3 py-3 font-normal">
               Страницы в Яндексе
@@ -141,7 +163,7 @@ export function DomainTable({
         <tbody>
           {rows.length === 0 ? (
             <tr>
-              <td colSpan={5} className="px-4 py-8 text-gray-500 dark:text-gray-400">
+              <td colSpan={7} className="px-4 py-8 text-gray-500 dark:text-gray-400">
                 {query.trim()
                   ? "Такого домена нет в списке."
                   : "В этом списке пусто."}
@@ -187,7 +209,13 @@ export function DomainTable({
                       <HttpCell row={row} />
                     </td>
                     <td className="px-3 py-3 text-sm">
-                      <RknCell row={row} />
+                      <HomeCell row={row} />
+                    </td>
+                    <td className="px-3 py-3 text-sm">
+                      <PagesCell row={row} />
+                    </td>
+                    <td className="px-3 py-3 text-sm">
+                      <ServiceCell row={row} />
                     </td>
                     <td className="px-3 py-3 text-sm tabular-nums">
                       <YandexCell row={row} />
@@ -195,7 +223,7 @@ export function DomainTable({
                   </tr>
                   {open ? (
                     <tr className="border-b border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-gray-950">
-                      <td colSpan={5} className="px-4 py-3">
+                      <td colSpan={7} className="px-4 py-3">
                         <YandexPages row={row} />
                       </td>
                     </tr>

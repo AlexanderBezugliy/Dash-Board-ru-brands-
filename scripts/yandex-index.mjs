@@ -72,6 +72,12 @@ async function mapPool(items, limit, worker) {
   return results
 }
 
+function expectedUrls(value) {
+  if (Array.isArray(value)) return value
+  if (!value || typeof value !== "object") return []
+  return [...(value.home || []), ...(value.pages || []), ...(value.service || [])]
+}
+
 function keepPrevious(previous, error, checkedAt) {
   if (previous && Array.isArray(previous.pages) && previous.pages.length > 0) {
     return { ...previous, error }
@@ -101,7 +107,7 @@ async function main() {
     try {
       const result = await searchYandexSite(domain, { apiKey })
       const found = result.pages.map((page) => page.url)
-      const record = yandexRecord(found, checkedAt, null, expectedByDomain.get(domain) || [])
+      const record = yandexRecord(found, checkedAt, null, expectedUrls(expectedByDomain.get(domain)))
       const prev = previous.get(domain)
       const hadList = Array.isArray(prev?.pages) && prev.checked_at
       record.dropped = hadList ? droppedSince(prev.pages, record.pages) : []

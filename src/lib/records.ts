@@ -1,5 +1,6 @@
 import sitesDocument from "../../data/sites.json" with { type: "json" }
 import statusDocument from "../../data/status.json" with { type: "json" }
+import yandexPagesDocument from "../../data/yandex-pages.json" with { type: "json" }
 
 export const filters = [
   { id: "all", label: "Все домены" },
@@ -279,6 +280,51 @@ export function formatCheckedAt(value: string | null): string {
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return "Время проверки не разобрать."
   return `Последняя проверка ${checkedAtFormat.format(date)}.`
+}
+
+type PageGroups = { home: string[]; pages: string[]; service: string[] }
+
+function pageGroups(domain: string): PageGroups | null {
+  const catalog = yandexPagesDocument as Record<string, unknown>
+  const value = catalog[domain]
+  if (Array.isArray(value)) return { home: [], pages: value.filter((item) => typeof item === "string"), service: [] }
+  if (!isRecord(value)) return null
+  const list = (item: unknown) => (Array.isArray(item) ? item.filter((url) => typeof url === "string") : [])
+  return { home: list(value.home), pages: list(value.pages), service: list(value.service) }
+}
+
+function indexKey(url: string): string {
+  try {
+    const parsed = new URL(url)
+    const host = parsed.hostname.replace(/^www\./i, "").toLowerCase()
+    let path = parsed.pathname || "/"
+    if (path.length > 1) path = path.replace(/\/+$/, "")
+    return `${host}${path}`.toLowerCase()
+  } catch {
+    return ""
+  }
+}
+
+function groupScore(urls: string[], indexed: Set<string>): { hit: number; total: number } {
+  const total = urls.length
+  const hit = urls.filter((url) => indexed.has(indexKey(url))).length
+  return { hit, total }
+}
+
+export function yandexGroups(row: DomainCheck): {
+  ready: boolean
+  home: "ok" | "no" | "wait"
+  pages: { hit: number; total: number } | null
+  service: { hit: number; total: number } | null
+} {
+  const info = row.yandex
+  const ready = Boolean(info.checkedAt) && !(info.error && info.pages.length === 0 && info.missing.length === 0)
+  if (!ready) return { ready: false, home: "wait", pages: null, service: null }
+  const groups = pageGroups(row.domain)
+  const indexed = new Set(info.pages.map(indexKey))
+  if (!groups) return { ready: true, home: info.home === false ? "no" : "ok", pages: null, service: null }
+  const home = groups.home.some((url) => indexed.has(indexKey(url))) ? "ok" : "no"
+  return { ready: true, home, pages: groupScore(groups.pages, indexed), service: groupScore(groups.service, indexed) }
 }
 
 export function yandexLabel(row: DomainCheck): string {
