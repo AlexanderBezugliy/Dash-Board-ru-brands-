@@ -1,4 +1,5 @@
-import { formatIndexed, rowHasProblem, type DomainCheck } from "@/lib/records"
+import { Fragment, useState } from "react"
+import { rowHasProblem, yandexLabel, type DomainCheck } from "@/lib/records"
 
 function toneClass(tone: "plain" | "quiet" | "stamp" | "alive" | "alarm"): string {
   if (tone === "alive") return "text-alive"
@@ -17,27 +18,6 @@ function HttpCell({ row }: { row: DomainCheck }) {
   return <span className={toneClass("alarm")}>{row.http.error ?? "нет ответа"}</span>
 }
 
-function RuCell({ row }: { row: DomainCheck }) {
-  if (row.ru.state === "pending") return <span className={toneClass("quiet")}>ожидание</span>
-  if (row.ru.state === "no-probe") {
-    return (
-      <abbr
-        title="Зонда в России не нашлось. Это не ответ сайта."
-        className={`${toneClass("plain")} no-underline`}
-      >
-        нет зонда
-      </abbr>
-    )
-  }
-  if (row.ru.state === "done" && row.ru.code === 200) {
-    return <span className={toneClass("alive")}>200</span>
-  }
-  if (row.ru.state === "done" && row.ru.code !== null) {
-    return <span className={toneClass("alarm")}>{row.ru.code}</span>
-  }
-  return <span className={toneClass("quiet")}>{row.ru.error ?? "ошибка проверки"}</span>
-}
-
 function RknCell({ row }: { row: DomainCheck }) {
   if (row.rkn.listed === null && row.rkn.error === null) {
     return <span className={toneClass("quiet")}>ожидание</span>
@@ -47,35 +27,108 @@ function RknCell({ row }: { row: DomainCheck }) {
   return <span className={toneClass("quiet")}>{row.rkn.error ?? "реестр не получен"}</span>
 }
 
-function YandexCell({ row }: { row: DomainCheck }) {
-  if (row.yandex.indexed === null && row.yandex.error === null) {
-    return <span className={toneClass("quiet")}>ожидание</span>
-  }
-  if (row.yandex.error === "нет доступа") {
-    return <span className={toneClass("plain")}>нет доступа</span>
-  }
-  if (row.yandex.indexed === null) {
-    return <span className={toneClass("quiet")}>{row.yandex.error ?? "нет числа"}</span>
-  }
-  if (row.yandex.indexed === 0) return <span className={toneClass("alarm")}>0</span>
-  return <span className={toneClass("stamp")}>{formatIndexed(row.yandex.indexed)}</span>
+function yandexTone(row: DomainCheck): "plain" | "quiet" | "stamp" | "alarm" {
+  if (row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false) return "alarm"
+  if (row.yandex.total && row.yandex.indexed === row.yandex.total) return "stamp"
+  return "quiet"
 }
 
-export function DomainTable({ rows, query }: { rows: DomainCheck[]; query: string }) {
+function YandexCell({ row }: { row: DomainCheck }) {
+  return <span className={toneClass(yandexTone(row))}>{yandexLabel(row)}</span>
+}
+
+function YandexPages({ row }: { row: DomainCheck }) {
+  const when = row.yandex.checkedAt ? new Date(row.yandex.checkedAt) : null
+  const checked =
+    when && !Number.isNaN(when.getTime())
+      ? when.toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })
+      : "—"
+  const seen = row.yandex.previousCheckedAt ? new Date(row.yandex.previousCheckedAt) : null
+  const seenAt =
+    seen && !Number.isNaN(seen.getTime())
+      ? seen.toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })
+      : checked
+  const dropped = new Set(row.yandex.dropped)
+  const fell = [
+    ...row.yandex.missing.filter((url) => dropped.has(url)),
+    ...row.yandex.dropped.filter((url) => !row.yandex.missing.includes(url) && !row.yandex.pages.includes(url)),
+  ]
+  const rows = [
+    ...row.yandex.pages.map((url) => ({ url, status: "in" as const })),
+    ...fell.map((url) => ({ url, status: "dropped" as const })),
+    ...row.yandex.missing.filter((url) => !dropped.has(url)).map((url) => ({ url, status: "out" as const })),
+  ]
+  if (!row.yandex.checkedAt && rows.length === 0) {
+    return (
+      <p className="text-sm text-gray-500 dark:text-gray-400">
+        {row.yandex.error ?? "Выдача Яндекса ещё не проверялась."}
+      </p>
+    )
+  }
+  return (
+    <div>
+      {row.yandex.error ? (
+        <p className="mb-2 text-sm text-gray-500 dark:text-gray-400">{row.yandex.error}</p>
+      ) : null}
+      <table className="w-full text-left text-sm">
+        <caption className="sr-only">Страницы {row.domain} в выдаче Яндекса</caption>
+        <thead>
+          <tr className="text-gray-500 dark:text-gray-400">
+            <th scope="col" className="py-1 pr-3 font-normal">страница</th>
+            <th scope="col" className="py-1 pr-3 font-normal">заголовок</th>
+            <th scope="col" className="py-1 pr-3 font-normal">статус</th>
+            <th scope="col" className="py-1 font-normal">проверка</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((page) => (
+            <tr key={page.url} className="border-t border-gray-100 dark:border-gray-800">
+              <td className="py-2 pr-3">
+                <a href={page.url} target="_blank" rel="noreferrer" className="underline-offset-2 hover:underline">
+                  {page.url.replace(/^https?:\/\//, "")}
+                </a>
+              </td>
+              <td className="py-2 pr-3 text-gray-600 dark:text-gray-300">{row.yandex.titles[page.url] || ""}</td>
+              <td className={`py-2 pr-3 ${page.status === "in" ? "" : "text-alarm"}`}>
+                {page.status === "in" ? "в индексе" : page.status === "dropped" ? "выпала" : "нет"}
+              </td>
+              <td className="py-2 whitespace-nowrap text-gray-500 dark:text-gray-400">
+                {page.status === "dropped" ? seenAt : checked}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+export function DomainTable({
+  rows,
+  query,
+  selected,
+  onToggle,
+}: {
+  rows: DomainCheck[]
+  query: string
+  selected: ReadonlySet<string>
+  onToggle: (domain: string) => void
+}) {
+  const [openDomain, setOpenDomain] = useState<string | null>(null)
   return (
     <div className="min-h-0 flex-1 overflow-auto">
-      <table className="w-full min-w-[760px] border-collapse text-left">
+      <table className="w-full min-w-[920px] border-collapse text-left">
         <caption className="sr-only">Результаты проверки доменов</caption>
         <thead className="sticky top-0 z-10 bg-white dark:bg-gray-900">
           <tr className="border-b border-gray-200 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
+            <th scope="col" className="w-10 px-3 py-3 font-normal">
+              <span className="sr-only">Выбор</span>
+            </th>
             <th scope="col" className="px-4 py-3 font-normal">
               Домен
             </th>
             <th scope="col" className="px-3 py-3 font-normal">
               Ответ сервера
-            </th>
-            <th scope="col" className="px-3 py-3 font-normal">
-              Из России
             </th>
             <th scope="col" className="px-3 py-3 font-normal">
               Реестр РКН
@@ -95,35 +148,61 @@ export function DomainTable({ rows, query }: { rows: DomainCheck[]; query: strin
               </td>
             </tr>
           ) : (
-            rows.map((row) => (
-              <tr
-                key={row.domain}
-                className={
-                  rowHasProblem(row)
-                    ? "border-b border-gray-200 shadow-[inset_3px_0_0_var(--alarm)] dark:border-gray-800"
-                    : "border-b border-gray-200 hover:bg-gray-50 dark:border-gray-800 dark:hover:bg-gray-800"
-                }
-              >
-                <th
-                  scope="row"
-                  className="font-domain px-4 py-3 text-left text-xl leading-none font-semibold whitespace-nowrap text-gray-900 dark:text-gray-100"
-                >
-                  {row.domain}
-                </th>
-                <td className="px-3 py-3 text-sm tabular-nums">
-                  <HttpCell row={row} />
-                </td>
-                <td className="px-3 py-3 text-sm tabular-nums">
-                  <RuCell row={row} />
-                </td>
-                <td className="px-3 py-3 text-sm">
-                  <RknCell row={row} />
-                </td>
-                <td className="px-3 py-3 text-sm tabular-nums">
-                  <YandexCell row={row} />
-                </td>
-              </tr>
-            ))
+            rows.map((row) => {
+              const open = openDomain === row.domain
+              return (
+                <Fragment key={row.domain}>
+                  <tr
+                    aria-expanded={open}
+                    tabIndex={0}
+                    onClick={() => setOpenDomain(open ? null : row.domain)}
+                    onKeyDown={(event) => {
+                      if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault()
+                        setOpenDomain(open ? null : row.domain)
+                      }
+                    }}
+                    className={`cursor-pointer ${selected.has(row.domain) ? "bg-blue-50/60 dark:bg-blue-950/30 " : ""}${
+                      rowHasProblem(row)
+                        ? "border-b border-gray-200 shadow-[inset_3px_0_0_var(--alarm)] hover:bg-gray-50 dark:border-gray-800 dark:hover:bg-gray-800"
+                        : "border-b border-gray-200 hover:bg-gray-50 dark:border-gray-800 dark:hover:bg-gray-800"
+                    }`}
+                  >
+                    <td className="px-3 py-3" onClick={(event) => event.stopPropagation()} onKeyDown={(event) => event.stopPropagation()}>
+                      <input
+                        type="checkbox"
+                        checked={selected.has(row.domain)}
+                        aria-label={`Проверить ${row.domain}`}
+                        onChange={() => onToggle(row.domain)}
+                        className="size-4 accent-blue-600"
+                      />
+                    </td>
+                    <th
+                      scope="row"
+                      className="font-domain px-4 py-3 text-left text-xl leading-none font-semibold whitespace-nowrap text-gray-900 dark:text-gray-100"
+                    >
+                      {row.domain}
+                    </th>
+                    <td className="px-3 py-3 text-sm tabular-nums">
+                      <HttpCell row={row} />
+                    </td>
+                    <td className="px-3 py-3 text-sm">
+                      <RknCell row={row} />
+                    </td>
+                    <td className="px-3 py-3 text-sm tabular-nums">
+                      <YandexCell row={row} />
+                    </td>
+                  </tr>
+                  {open ? (
+                    <tr className="border-b border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-gray-950">
+                      <td colSpan={5} className="px-4 py-3">
+                        <YandexPages row={row} />
+                      </td>
+                    </tr>
+                  ) : null}
+                </Fragment>
+              )
+            })
           )}
         </tbody>
       </table>

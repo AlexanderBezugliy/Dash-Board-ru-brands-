@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { BookX, ChevronsRight, List, MapPinned, ShieldAlert, Unplug } from "lucide-react"
+import { BookX, ChevronsRight, List, MapPinned, ShieldAlert } from "lucide-react"
 import type { LucideIcon } from "lucide-react"
 import {
   countFor,
@@ -11,7 +11,6 @@ import {
 
 const icons: Record<FilterId, LucideIcon> = {
   all: List,
-  http: Unplug,
   ru: MapPinned,
   rkn: ShieldAlert,
   index: BookX,

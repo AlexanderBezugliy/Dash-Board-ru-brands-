@@ -1,6 +1,7 @@
 import { readFile, rename, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
+import { loadGoogleIndex } from "./google-index.mjs"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 
@@ -378,6 +379,34 @@ async function loadYandex(domains) {
   }
 }
 
+async function previousBlock(field) {
+  try {
+    const raw = JSON.parse(await readFile(join(root, "data", "status.json"), "utf8"))
+    const map = new Map()
+    if (!Array.isArray(raw?.domains)) return map
+    for (const item of raw.domains) {
+      if (item && typeof item.domain === "string" && item[field]) map.set(item.domain, item[field])
+    }
+    return map
+  } catch {
+    return new Map()
+  }
+}
+
+async function previousGoogle() {
+  try {
+    const raw = JSON.parse(await readFile(join(root, "data", "status.json"), "utf8"))
+    const map = new Map()
+    if (!Array.isArray(raw?.domains)) return map
+    for (const item of raw.domains) {
+      if (item && typeof item.domain === "string" && item.google) map.set(item.domain, item.google)
+    }
+    return map
+  } catch {
+    return new Map()
+  }
+}
+
 async function readDomains() {
   const raw = JSON.parse(await readFile(join(root, "data", "sites.json"), "utf8"))
   if (!Array.isArray(raw?.domains) || raw.domains.some((item) => typeof item !== "string" || item.trim() === "")) {
@@ -390,11 +419,16 @@ async function main() {
   await loadEnvFile()
   const domains = await readDomains()
   const token = process.env.GLOBALPING_TOKEN?.trim() ?? ""
-  const [httpList, ruList, rkn, yandex] = await Promise.all([
+  const previous = await previousGoogle()
+  const yandexPrevious = await previousBlock("yandex")
+  const [httpList, ruList, rkn, google] = await Promise.all([
     mapPool(domains, 6, (domain) => checkHttp(domain)),
     mapPool(domains, 3, (domain) => checkRu(domain, token)),
     loadRkn(),
-    loadYandex(domains),
+    loadGoogleIndex(domains, previous).catch((error) => {
+      console.error(error instanceof Error ? error.message : "Проверка Google не выполнена.")
+      return new Map()
+    }),
   ])
 
   const status = {
@@ -406,7 +440,28 @@ async function main() {
       rkn: rkn.set
         ? { listed: rkn.set.has(normalizeDomain(domain)), error: null }
         : { listed: null, error: rkn.error },
-      yandex: yandex.get(domain) ?? { indexed: null, error: "ошибка Вебмастера" },
+      yandex: yandexPrevious.get(domain) ?? {
+        indexed: null,
+        total: null,
+        home: null,
+        error: null,
+        checked_at: null,
+        pages: [],
+        missing: [],
+      },
+      google: google.get(domain) ?? {
+        indexed: null,
+        coverageState: null,
+        verdict: null,
+        lastCrawlTime: null,
+        error: "ошибка Search Console",
+        noindex: false,
+        pages_total: 0,
+        pages_indexed: 0,
+        pages_checked: 0,
+        checked_at: new Date().toISOString(),
+        pages: [],
+      },
     })),
   }
 
@@ -418,9 +473,11 @@ async function main() {
   const alive = status.domains.filter((item) => item.http.alive).length
   const noProbe = status.domains.filter((item) => item.ru.state === "no-probe").length
   const listed = status.domains.filter((item) => item.rkn.listed).length
-  const noAccess = status.domains.filter((item) => item.yandex.error === "нет доступа").length
+  const yandexHome = status.domains.filter((item) => item.yandex.home === true).length
+  const googleIndexed = status.domains.filter((item) => item.google.indexed === true).length
+  const googleMissing = status.domains.filter((item) => item.google.indexed === false).length
   console.log(
-    `Проверено ${status.domains.length}. Ответили ${alive}. Без зонда в РФ ${noProbe}. В реестре РКН ${listed}. Без доступа к Яндексу ${noAccess}.`,
+    `Проверено ${status.domains.length}. Ответили ${alive}. Без зонда в РФ ${noProbe}. В реестре РКН ${listed}. Главная в выдаче Яндекса у ${yandexHome}. Главных в индексе Google ${googleIndexed}, не в индексе ${googleMissing}.`,
   )
 }
 

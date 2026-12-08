@@ -3,7 +3,7 @@ import { Moon, Sun } from "lucide-react"
 import { AppSidebar } from "@/components/app-sidebar"
 import { DomainTable } from "@/components/domain-table"
 import { Input } from "@/components/ui/input"
-import { filterRows, loadRows, summaryText, type FilterId } from "@/lib/records"
+import { filterRows, loadRows, type FilterId } from "@/lib/records"
 
 const loaded = loadRows()
 
@@ -11,7 +11,41 @@ export default function App() {
   const [filter, setFilter] = useState<FilterId>("all")
   const [query, setQuery] = useState("")
   const [isDark, setIsDark] = useState(false)
+  const [selected, setSelected] = useState<Set<string>>(() => new Set())
+  const [checking, setChecking] = useState(false)
+  const [checkNote, setCheckNote] = useState("")
   const visible = filterRows(loaded.rows, filter, query)
+
+  function toggleSelected(domain: string) {
+    setSelected((current) => {
+      const next = new Set(current)
+      if (next.has(domain)) next.delete(domain)
+      else next.add(domain)
+      return next
+    })
+  }
+
+  async function checkSelected() {
+    if (selected.size === 0 || checking) return
+    setChecking(true)
+    setCheckNote("Проверяем выбранные домены. Это занимает несколько минут.")
+    try {
+      const response = await fetch("/api/yandex-index", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ domains: [...selected] }),
+      })
+      if (!response.ok) {
+        setCheckNote(await response.text())
+        setChecking(false)
+        return
+      }
+      window.location.reload()
+    } catch {
+      setCheckNote("Сервер проверки недоступен. Откройте панель через npm run dev.")
+      setChecking(false)
+    }
+  }
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", isDark)
@@ -30,9 +64,15 @@ export default function App() {
         <header className="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100">Домены</h1>
-            <p className="mt-1 max-w-[62ch] text-gray-600 dark:text-gray-400">
-              {summaryText(loaded.rows, loaded.checkedAt)}
-            </p>
+            <button
+              type="button"
+              disabled={selected.size === 0 || checking}
+              onClick={() => void checkSelected()}
+              className="mt-3 h-10 rounded-lg bg-blue-600 px-4 text-sm font-medium text-white disabled:cursor-not-allowed disabled:bg-gray-300 dark:disabled:bg-gray-700"
+            >
+              {checking ? "Проверяем…" : "Проверить индексацию сейчас"}
+            </button>
+            {checkNote ? <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">{checkNote}</p> : null}
           </div>
           <div className="flex items-end gap-3">
             <form
@@ -65,7 +105,12 @@ export default function App() {
           </div>
         </header>
         <div className="min-h-0 flex-1 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm dark:border-gray-800 dark:bg-gray-900">
-          <DomainTable rows={visible} query={query} />
+          <DomainTable
+            rows={visible}
+            query={query}
+            selected={selected}
+            onToggle={toggleSelected}
+          />
         </div>
       </div>
     </div>

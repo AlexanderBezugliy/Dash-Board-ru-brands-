@@ -3,7 +3,6 @@ import statusDocument from "../../data/status.json" with { type: "json" }
 
 export const filters = [
   { id: "all", label: "Все домены" },
-  { id: "http", label: "Клоака не закрыла" },
   { id: "ru", label: "Не открылись в РФ" },
   { id: "rkn", label: "В реестре" },
   { id: "index", label: "Без индекса" },
@@ -18,7 +17,45 @@ export type DomainCheck = {
   http: { code: number | null; alive: boolean | null; error: string | null }
   ru: { code: number | null; state: RuState; error: string | null }
   rkn: { listed: boolean | null; error: string | null }
-  yandex: { indexed: number | null; error: string | null }
+  yandex: YandexIndex
+  google: GoogleIndex
+}
+
+export type YandexIndex = {
+  indexed: number | null
+  total: number | null
+  home: boolean | null
+  error: string | null
+  checkedAt: string | null
+  previousCheckedAt: string | null
+  pages: string[]
+  missing: string[]
+  dropped: string[]
+  titles: Record<string, string>
+}
+
+export type GooglePage = {
+  url: string
+  slot: string
+  indexed: boolean | null
+  coverageState: string | null
+  googleCanonical: string | null
+  checkedAt: string | null
+  error: string | null
+  stale: boolean
+  statusFrom: string | null
+}
+
+export type GoogleIndex = {
+  indexed: boolean | null
+  coverageState: string | null
+  error: string | null
+  noindex: boolean
+  pagesTotal: number
+  pagesIndexed: number
+  pagesChecked: number
+  checkedAt: string | null
+  pages: GooglePage[]
 }
 
 const numberFormat = new Intl.NumberFormat("ru-RU")
@@ -45,13 +82,111 @@ function nullableBoolean(value: unknown): boolean | null {
   return typeof value === "boolean" ? value : null
 }
 
+function pendingYandex(): YandexIndex {
+  return {
+    indexed: null,
+    total: null,
+    home: null,
+    error: null,
+    checkedAt: null,
+    previousCheckedAt: null,
+    pages: [],
+    missing: [],
+    dropped: [],
+    titles: {},
+  }
+}
+
+function readUrlList(value: unknown): string[] {
+  return Array.isArray(value)
+    ? value.filter((item): item is string => typeof item === "string" && item.length > 0)
+    : []
+}
+
+function readYandex(value: unknown): YandexIndex {
+  if (!isRecord(value)) return pendingYandex()
+  const pages = readUrlList(value.pages)
+  const missing = readUrlList(value.missing)
+  const dropped = readUrlList(value.dropped)
+  const titles = isRecord(value.titles)
+    ? Object.fromEntries(
+        Object.entries(value.titles).filter((entry): entry is [string, string] => typeof entry[1] === "string" && entry[1].length > 0),
+      )
+    : {}
+  const checkedAt = nullableString(value.checked_at)
+  if (!checkedAt && pages.length === 0 && missing.length === 0 && dropped.length === 0) return pendingYandex()
+  const total = nullableNumber(value.total) ?? (pages.length + missing.length || null)
+  return {
+    indexed: nullableNumber(value.indexed) ?? pages.length,
+    total,
+    home: nullableBoolean(value.home),
+    error: nullableString(value.error),
+    checkedAt,
+    previousCheckedAt: nullableString(value.previous_checked_at),
+    pages,
+    missing,
+    dropped,
+    titles,
+  }
+}
+
+function pendingGoogle(): GoogleIndex {
+  return {
+    indexed: null,
+    coverageState: null,
+    error: null,
+    noindex: false,
+    pagesTotal: 0,
+    pagesIndexed: 0,
+    pagesChecked: 0,
+    checkedAt: null,
+    pages: [],
+  }
+}
+
+function readGooglePage(value: unknown): GooglePage | null {
+  if (!isRecord(value) || typeof value.url !== "string" || typeof value.slot !== "string") return null
+  return {
+    url: value.url,
+    slot: value.slot,
+    indexed: nullableBoolean(value.indexed),
+    coverageState: nullableString(value.coverageState),
+    googleCanonical: nullableString(value.googleCanonical),
+    checkedAt: nullableString(value.checked_at),
+    error: nullableString(value.error),
+    stale: value.stale === true,
+    statusFrom: nullableString(value.status_from),
+  }
+}
+
+function readGoogle(value: unknown): GoogleIndex {
+  if (!isRecord(value)) return pendingGoogle()
+  const pages = Array.isArray(value.pages)
+    ? value.pages.map(readGooglePage).filter((page): page is GooglePage => page !== null)
+    : []
+  return {
+    indexed: nullableBoolean(value.indexed),
+    coverageState: nullableString(value.coverageState),
+    error: nullableString(value.error),
+    noindex: value.noindex === true,
+    pagesTotal: nullableNumber(value.pages_total) ?? pages.length,
+    pagesIndexed: nullableNumber(value.pages_indexed) ?? pages.filter((page) => page.indexed === true).length,
+    pagesChecked:
+      nullableNumber(value.pages_checked) ??
+      pages.filter((page) => page.indexed === true || page.indexed === false).length,
+    checkedAt: nullableString(value.checked_at),
+    pages,
+  }
+}
+
 function pendingCheck(domain: string): DomainCheck {
   return {
     domain,
     http: { code: null, alive: null, error: null },
     ru: { code: null, state: "pending", error: null },
     rkn: { listed: null, error: null },
-    yandex: { indexed: null, error: null },
+    yandex: pendingYandex(),
+    google: pendingGoogle(),
   }
 }
 
@@ -84,10 +219,8 @@ function readCheck(domain: string, value: unknown): DomainCheck {
       listed: nullableBoolean(rkn.listed),
       error: nullableString(rkn.error),
     },
-    yandex: {
-      indexed: nullableNumber(yandex.indexed),
-      error: nullableString(yandex.error),
-    },
+    yandex: readYandex(yandex),
+    google: readGoogle(value.google),
   }
 }
 
@@ -118,17 +251,13 @@ export function loadRows(): { checkedAt: string | null; rows: DomainCheck[] } {
 
 export function matchesFilter(row: DomainCheck, filter: FilterId): boolean {
   if (filter === "all") return true
-  if (filter === "http") {
-    if (row.http.code === null && row.http.error === null) return false
-    return row.http.code !== 503
-  }
   if (filter === "ru") {
     if (row.ru.state === "pending" || row.ru.state === "no-probe") return false
     if (row.ru.state === "done") return row.ru.code !== 200
     return row.ru.error !== "нет токена Globalping"
   }
   if (filter === "rkn") return row.rkn.listed === true
-  return row.yandex.indexed === 0 || (row.yandex.indexed === null && row.yandex.error !== null)
+  return row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false
 }
 
 export function filterRows(rows: DomainCheck[], filter: FilterId, query: string): DomainCheck[] {
@@ -145,41 +274,20 @@ export function countFor(rows: DomainCheck[], filter: FilterId, checkedAt: strin
   return rows.filter((row) => matchesFilter(row, filter)).length
 }
 
-function domainsWord(count: number): string {
-  const mod10 = count % 10
-  const mod100 = count % 100
-  if (mod10 === 1 && mod100 !== 11) return "домен"
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "домена"
-  return "доменов"
-}
-
-export function summaryText(rows: DomainCheck[], checkedAt: string | null): string {
-  const total = rows.length
-  if (!checkedAt) {
-    return `В списке ${total} ${domainsWord(total)}. Результаты появятся после первой проверки.`
-  }
-  const cloakOpen = rows.filter((row) => matchesFilter(row, "http")).length
-  const ruDown = rows.filter((row) => matchesFilter(row, "ru")).length
-  const noProbe = rows.filter((row) => row.ru.state === "no-probe").length
-  const listed = rows.filter((row) => row.rkn.listed === true).length
-  const noAccess = rows.filter((row) => row.yandex.error === "нет доступа").length
-  const sentences = [
-    cloakOpen === 0
-      ? "Клоака отвечает 503 на всех сайтах."
-      : `Клоака не закрыла ${cloakOpen} из ${total}.`,
-  ]
-  if (ruDown > 0) sentences.push(`Из России не открылись ${ruDown}.`)
-  if (noProbe > 0) sentences.push(`Без российского зонда ${noProbe}.`)
-  sentences.push(listed === 0 ? "В реестре РКН никого нет." : `В реестре РКН ${listed}.`)
-  if (noAccess > 0) sentences.push("К Яндексу нет доступа.")
-  return sentences.join(" ")
-}
-
 export function formatCheckedAt(value: string | null): string {
   if (!value) return "Проверка ещё не запускалась."
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return "Время проверки не разобрать."
   return `Последняя проверка ${checkedAtFormat.format(date)}.`
+}
+
+export function yandexLabel(row: DomainCheck): string {
+  const info = row.yandex
+  if (!info.checkedAt && info.pages.length === 0 && !info.error) return "ожидание"
+  if (info.error && info.pages.length === 0 && info.missing.length === 0) return "нет ответа"
+  if (info.indexed !== null && info.total) return `${info.indexed}/${info.total}`
+  if (info.home === false) return "✗ главная"
+  return formatIndexed(info.indexed ?? info.pages.length)
 }
 
 export function formatIndexed(value: number): string {
@@ -189,5 +297,6 @@ export function formatIndexed(value: number): string {
 export function rowHasProblem(row: DomainCheck): boolean {
   if ((row.http.code !== null || row.http.error !== null) && row.http.code !== 503) return true
   if (row.ru.state === "done" && row.ru.code !== 200) return true
-  return row.rkn.listed === true
+  if (row.rkn.listed === true) return true
+  return row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false
 }

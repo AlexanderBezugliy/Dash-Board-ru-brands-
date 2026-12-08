@@ -21,9 +21,10 @@ npm run dev
 - `YANDEX_CLIENT_ID`
 - `YANDEX_CLIENT_SECRET`
 - `YANDEX_REFRESH_TOKEN`
+- `BRIGHTDATA_API_KEY`
 
-Файл `.github/workflows/daily.yml` раз в сутки пишет `data/status.json` и коммитит его. Секреты в репозиторий не записываются.
+Файл `.github/workflows/daily.yml` раз в сутки пишет `data/status.json` и коммитит его. Индекс Яндекса пишет `.github/workflows/yandex-index.yml`: по понедельникам все домены, вручную можно указать один домен. Секреты в репозиторий не записываются.
 
-Если нет `YANDEX_REFRESH_TOKEN`, в колонке Яндекса будет «нет доступа», а не выдуманное число страниц.
+Колонка Яндекса показывает страницы из выдачи `site:домен`. Если главной в выдаче нет, в ячейке «✗ главная».
 
 Telegram пока не подключён. Имена `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID` оставлены в `.env.example` и в комментарии `scripts/check.mjs`.
