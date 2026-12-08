@@ -516,8 +516,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://allkazino.com/",
+          "https://allkazino.com/avtomaty-sber/",
+          "https://allkazino.com/bez-pasporta/",
+          "https://allkazino.com/minimalnyy-depozit/",
+          "https://allkazino.com/reyting-avtomatov/",
+          "https://allkazino.com/kontakty/",
+          "https://allkazino.com/igra-bez-riska/",
+          "https://allkazino.com/o-proekte/",
+          "https://allkazino.com/usloviya-ispolzovaniya/"
+        ],
+        "missing": [
+          "https://allkazino.com/privacy/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://allkazino.com/": "Казино на деньги онлайн: рейтинг и ТОП 2026",
+          "https://allkazino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка на деньги",
+          "https://allkazino.com/bez-pasporta/": "Казино без паспорта на деньги: мобильное, с быстрым выводом",
+          "https://allkazino.com/igra-bez-riska/": "Игра без риска: лимиты, паузы и самоисключение",
+          "https://allkazino.com/kontakty/": "Связь с AllKazino.com — контакты для читателей и вопросов",
+          "https://allkazino.com/minimalnyy-depozit/": "ТОП казино с минимальным депозитом: онлайн, на деньги",
+          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник",
+          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей",
+          "https://allkazino.com/usloviya-ispolzovaniya/": "Условия использования AllKazino.com — правила для посетителей"
+        }
       },
       "google": {
         "indexed": null,
@@ -626,8 +656,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 6,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://cazlist.com/",
+          "https://cazlist.com/vyvod-sber/",
+          "https://cazlist.com/bezdepositnyy-bonus/",
+          "https://cazlist.com/bitkoin-kazino/",
+          "https://cazlist.com/kontrol-igry/",
+          "https://cazlist.com/o-sajte/"
+        ],
+        "missing": [
+          "https://cazlist.com/depozit-50/",
+          "https://cazlist.com/svyaz/",
+          "https://cazlist.com/polzovatelskoe-soglashenie/",
+          "https://cazlist.com/politika-konfidencialnosti/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://cazlist.com/": "Список казино онлайн 2026: новые казино и ТОП список рейтинг",
+          "https://cazlist.com/bezdepositnyy-bonus/": "Бездепозитный бонус казино: лучшие казино, новые казино 2026",
+          "https://cazlist.com/bitkoin-kazino/": "Биткоин казино на русском языке: лучшие казино, ТОП, рейтинг",
+          "https://cazlist.com/kontrol-igry/": "Безопасная игра: лимиты, перерывы и помощь игроку",
+          "https://cazlist.com/o-sajte/": "О проекте ТОП казино: кто ведёт справочник и зачем он нужен"
+        }
       },
       "google": {
         "indexed": null,
@@ -736,8 +792,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 7,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://freshcaz.com/",
+          "https://freshcaz.com/popolnenie-sber/",
+          "https://freshcaz.com/horoshaya-otdacha/",
+          "https://freshcaz.com/otvetstvennaya-igra/",
+          "https://freshcaz.com/redakciya/",
+          "https://freshcaz.com/soglashenie/",
+          "https://freshcaz.com/zashchita-dannyh/"
+        ],
+        "missing": [
+          "https://freshcaz.com/po-vyplatam/",
+          "https://freshcaz.com/avtomaty-top-10/",
+          "https://freshcaz.com/kontakty/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://freshcaz.com/": "freshcaz.com",
+          "https://freshcaz.com/horoshaya-otdacha/": "Игровые автоматы с хорошей отдачей: с высокой, с большой",
+          "https://freshcaz.com/otvetstvennaya-igra/": "Контроль игры: лимиты, перерывы и самоисключение",
+          "https://freshcaz.com/popolnenie-sber/": "Казино, где можно пополнить баланс через Сбер карта и СБП",
+          "https://freshcaz.com/redakciya/": "О проекте Новые Казино: зачем нужен справочник",
+          "https://freshcaz.com/soglashenie/": "Пользовательское соглашение сайта Новые Казино",
+          "https://freshcaz.com/zashchita-dannyh/": "Политика конфиденциальности Новые Казино"
+        }
       },
       "google": {
         "indexed": null,
@@ -846,8 +930,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://legalcaz.com/",
+          "https://legalcaz.com/bez-verifikatsii-vyvod/",
+          "https://legalcaz.com/legalnoe/",
+          "https://legalcaz.com/napisat-nam/",
+          "https://legalcaz.com/otvetstvennaya-igra/",
+          "https://legalcaz.com/o-sajte/",
+          "https://legalcaz.com/usloviya-ispolzovaniya/",
+          "https://legalcaz.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://legalcaz.com/top-2026/",
+          "https://legalcaz.com/depozit-ot-100/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://legalcaz.com/": "Казино с лицензией: рейтинг лицензионных онлайн 2026",
+          "https://legalcaz.com/bez-verifikatsii-vyvod/": "Казино без верификации и паспорта с выводом выигрышей",
+          "https://legalcaz.com/legalnoe/": "Легальное казино рейтинг: ТОП с лицензией и без обмана",
+          "https://legalcaz.com/napisat-nam/": "Как связаться с редакцией Казино с Лицензией",
+          "https://legalcaz.com/o-sajte/": "О проекте Казино с Лицензией: зачем он нужен читателю",
+          "https://legalcaz.com/otvetstvennaya-igra/": "Игра без риска: лимиты, пауза и помощь игроку",
+          "https://legalcaz.com/usloviya-ispolzovaniya/": "Пользовательское соглашение сайта Казино с Лицензией"
+        }
       },
       "google": {
         "indexed": null,
@@ -956,8 +1068,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://turbovyvod.com/",
+          "https://turbovyvod.com/reyting-avtomatov-online/",
+          "https://turbovyvod.com/avtomaty-megafon/",
+          "https://turbovyvod.com/bez-depozita/",
+          "https://turbovyvod.com/napisat-nam/",
+          "https://turbovyvod.com/igra-bez-riska/",
+          "https://turbovyvod.com/o-kompanii/",
+          "https://turbovyvod.com/usloviya/",
+          "https://turbovyvod.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://turbovyvod.com/top-1/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://turbovyvod.com/": "Казино с быстрым выводом без паспорта от 100 рублей",
+          "https://turbovyvod.com/avtomaty-megafon/": "Игровые автоматы оплата с мегафон с мобильного",
+          "https://turbovyvod.com/bez-depozita/": "Казино без депозита: бонусы онлайн с выводом",
+          "https://turbovyvod.com/igra-bez-riska/": "Игра без риска: лимиты, перерывы и самоисключение",
+          "https://turbovyvod.com/napisat-nam/": "Контакты Турбо Вывод: написать редакции проекта",
+          "https://turbovyvod.com/o-kompanii/": "О проекте Турбо Вывод: чем занимается редакция",
+          "https://turbovyvod.com/obrabotka-dannyh/": "Обработка данных на Турбо Вывод: политика сайта",
+          "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги по отдаче"
+        }
       },
       "google": {
         "indexed": null,
@@ -1066,8 +1207,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://realbablo.com/",
+          "https://realbablo.com/top-bystryy-vyvod/",
+          "https://realbablo.com/ruletka/",
+          "https://realbablo.com/na-telefon/",
+          "https://realbablo.com/zarubezhnye/",
+          "https://realbablo.com/obratnaya-svyaz/",
+          "https://realbablo.com/zashchita-igroka/",
+          "https://realbablo.com/o-proekte/",
+          "https://realbablo.com/pravila/",
+          "https://realbablo.com/privacy/"
+        ],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://realbablo.com/": "Казино на реальные деньги онлайн — рейтинг на 2026 год",
+          "https://realbablo.com/na-telefon/": "Лучшее казино на телефон без верификации",
+          "https://realbablo.com/o-proekte/": "О проекте Real Bablo.com: чем занимается редакция",
+          "https://realbablo.com/obratnaya-svyaz/": "Контакты Real Bablo.com: написать в редакцию",
+          "https://realbablo.com/pravila/": "Правила пользования сайтом Real Bablo.com",
+          "https://realbablo.com/privacy/": "Конфиденциальность и cookies на Real Bablo.com",
+          "https://realbablo.com/ruletka/": "Казино рулетка на рубли с минимальным депозитом",
+          "https://realbablo.com/top-bystryy-vyvod/": "ТОП казино с быстрым выводом без паспорта",
+          "https://realbablo.com/zarubezhnye/": "Лучшие зарубежные онлайн казино: интернет казино, ТОП",
+          "https://realbablo.com/zashchita-igroka/": "Ответственная игра: лимиты, паузы и помощь игроку"
+        }
       },
       "google": {
         "indexed": null,
@@ -1176,8 +1347,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://surecaz.com/",
+          "https://surecaz.com/na-rubli/",
+          "https://surecaz.com/popolnenie-sms/",
+          "https://surecaz.com/bez-veydzhera/",
+          "https://surecaz.com/pomoshch/",
+          "https://surecaz.com/kontrol-igry/",
+          "https://surecaz.com/o-sajte/",
+          "https://surecaz.com/usloviya/",
+          "https://surecaz.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://surecaz.com/vyvod-na-mir/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://surecaz.com/": "Надежные казино: ТОП 2026 и самые надежные онлайн казино",
+          "https://surecaz.com/bez-veydzhera/": "Казино с бонусами без вейджера: рейтинг казино без отыгрыша",
+          "https://surecaz.com/konfidencialnost/": "Как Надежные Казино обращаются с данными и cookies",
+          "https://surecaz.com/kontrol-igry/": "Игра под контролем: лимиты, паузы и помощь игроку",
+          "https://surecaz.com/na-rubli/": "Рейтинг онлайн казино на рубли: ТОП без паспорта на 2026",
+          "https://surecaz.com/o-sajte/": "О проекте Надежные Казино: что мы делаем и для кого",
+          "https://surecaz.com/pomoshch/": "Связь с редакцией проекта Надежные Казино: контакты",
+          "https://surecaz.com/popolnenie-sms/": "Интернет казино пополнить по смс: оплата, отзывы и телеграм",
+          "https://surecaz.com/usloviya/": "Правила пользования сайтом Надежные Казино и его материалами"
+        }
       },
       "google": {
         "indexed": null,
@@ -1286,8 +1487,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://rucazrank.com/",
+          "https://rucazrank.com/avtomaty-mir/",
+          "https://rucazrank.com/kakoe-luchshe/",
+          "https://rucazrank.com/sms-popolnenie/",
+          "https://rucazrank.com/yumani/",
+          "https://rucazrank.com/svyaz/",
+          "https://rucazrank.com/igra-bez-riska/",
+          "https://rucazrank.com/o-kompanii/",
+          "https://rucazrank.com/usloviya-ispolzovaniya/",
+          "https://rucazrank.com/konfidencialnost/"
+        ],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://rucazrank.com/": "Рейтинг казино россии: российских интернет казино 2026",
+          "https://rucazrank.com/avtomaty-mir/": "Игровые автоматы с выводом на карту мир на деньги 2026",
+          "https://rucazrank.com/igra-bez-riska/": "Ответственная игра: границы, паузы и помощь",
+          "https://rucazrank.com/kakoe-luchshe/": "В какое казино лучше играть онлайн в России",
+          "https://rucazrank.com/konfidencialnost/": "Какие данные собирает сайт и как их защищает",
+          "https://rucazrank.com/o-kompanii/": "О проекте: кто ведёт справочник и для кого он",
+          "https://rucazrank.com/sms-popolnenie/": "Пополнение казино онлайн через смс: оплата и отзывы",
+          "https://rucazrank.com/svyaz/": "Как написать в редакцию: контакты проекта",
+          "https://rucazrank.com/usloviya-ispolzovaniya/": "Правила пользования сайтом и его материалами",
+          "https://rucazrank.com/yumani/": "Казино с пополнением юмани: лимиты и вывод"
+        }
       },
       "google": {
         "indexed": null,
@@ -1396,8 +1627,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://slotvyvod.com/",
+          "https://slotvyvod.com/spisok-luchshih/",
+          "https://slotvyvod.com/horoshaya-otdacha-reyting/",
+          "https://slotvyvod.com/svyaz/",
+          "https://slotvyvod.com/zashchita-igroka/",
+          "https://slotvyvod.com/o-proekte/",
+          "https://slotvyvod.com/soglashenie/",
+          "https://slotvyvod.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://slotvyvod.com/depozit-100/",
+          "https://slotvyvod.com/top-10-avtomatov/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://slotvyvod.com/": "Игровые автоматы с выводом денег на карту онлайн 2026",
+          "https://slotvyvod.com/horoshaya-otdacha-reyting/": "Рейтинг казино онлайн с хорошей отдачей: ТОП по выплатам",
+          "https://slotvyvod.com/o-proekte/": "О проекте Автоматы с выводом: чем занимается редакция",
+          "https://slotvyvod.com/obrabotka-dannyh/": "Обработка данных на Автоматах с выводом: политика сайта",
+          "https://slotvyvod.com/soglashenie/": "Пользовательское соглашение сайта Автоматы с выводом",
+          "https://slotvyvod.com/spisok-luchshih/": "Список лучших онлайн казино: интернет казино на деньги",
+          "https://slotvyvod.com/svyaz/": "Написать в редакцию Автоматов с выводом: контакты",
+          "https://slotvyvod.com/zashchita-igroka/": "Играть без риска: лимиты, паузы и помощь при зависимости"
+        }
       },
       "google": {
         "indexed": null,
@@ -1506,8 +1766,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://vyvodcasino.com/",
+          "https://vyvodcasino.com/popolnenie-megafon/",
+          "https://vyvodcasino.com/na-ayfon/",
+          "https://vyvodcasino.com/obratnaya-svyaz/",
+          "https://vyvodcasino.com/kontrol-igry/",
+          "https://vyvodcasino.com/o-nas/",
+          "https://vyvodcasino.com/soglashenie/",
+          "https://vyvodcasino.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://vyvodcasino.com/top-5/",
+          "https://vyvodcasino.com/avtomaty-tinkoff/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://vyvodcasino.com/": "Казино с выводом онлайн с выводом денег: выбор на 2026",
+          "https://vyvodcasino.com/konfidencialnost/": "Политика конфиденциальности ТОП Казино с Выводом",
+          "https://vyvodcasino.com/kontrol-igry/": "Ответственная игра: лимиты, пауза и самоисключение",
+          "https://vyvodcasino.com/na-ayfon/": "Казино без верификации на айфон с выводом денег",
+          "https://vyvodcasino.com/o-nas/": "О проекте ТОП Казино с Выводом: для кого этот справочник",
+          "https://vyvodcasino.com/obratnaya-svyaz/": "Написать в ТОП Казино с Выводом: контакты редакции",
+          "https://vyvodcasino.com/popolnenie-megafon/": "Игровые автоматы с пополнением через мегафон с мобильного",
+          "https://vyvodcasino.com/soglashenie/": "Условия использования сайта ТОП Казино с Выводом"
+        }
       },
       "google": {
         "indexed": null,
@@ -1616,8 +1905,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://avtomatyru.com/",
+          "https://avtomatyru.com/vyvod-tinkoff/",
+          "https://avtomatyru.com/avtomaty-sms/",
+          "https://avtomatyru.com/spisok-chestnyh/",
+          "https://avtomatyru.com/kontakty/",
+          "https://avtomatyru.com/kontrol-igry/",
+          "https://avtomatyru.com/redakciya/",
+          "https://avtomatyru.com/polzovatelskoe-soglashenie/",
+          "https://avtomatyru.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://avtomatyru.com/top-3/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://avtomatyru.com/": "Игровые автоматы на деньги: лучшие, с выводом на карту 2026",
+          "https://avtomatyru.com/avtomaty-sms/": "Игровые автоматы пополнение через смс на карту и на деньги",
+          "https://avtomatyru.com/konfidencialnost/": "Обработка данных на сайте: что собираем и зачем",
+          "https://avtomatyru.com/kontakty/": "Написать в редакцию Игровые автоматы на деньги: контакты",
+          "https://avtomatyru.com/kontrol-igry/": "Ответственная игра: свой лимит, перерыв и поддержка",
+          "https://avtomatyru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта: правила использования",
+          "https://avtomatyru.com/redakciya/": "О редакции Игровые автоматы на деньги: наш подход",
+          "https://avtomatyru.com/spisok-chestnyh/": "Список честных казино онлайн: лучших казино без обмана",
+          "https://avtomatyru.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф онлайн с выводом денег"
+        }
       },
       "google": {
         "indexed": null,
@@ -1726,8 +2045,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://topsloty.com/",
+          "https://topsloty.com/megafon/",
+          "https://topsloty.com/top-chestnyh/",
+          "https://topsloty.com/avtomaty-ot-50/",
+          "https://topsloty.com/kontakty/",
+          "https://topsloty.com/otvetstvennaya-igra/",
+          "https://topsloty.com/o-proekte/",
+          "https://topsloty.com/pravila/",
+          "https://topsloty.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://topsloty.com/spisok-na-dengi/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://topsloty.com/": "topsloty.com",
+          "https://topsloty.com/avtomaty-ot-50/": "Игровые автоматы от 50 руб: пополнение и вывод денег",
+          "https://topsloty.com/kontakty/": "Связь с редакцией: контакты проекта и обратная связь",
+          "https://topsloty.com/megafon/": "Казино пополнение с телефона мегафон: на андроид, 2026",
+          "https://topsloty.com/o-proekte/": "О проекте: кто пишет обзоры и как выбираем площадки",
+          "https://topsloty.com/obrabotka-dannyh/": "Политика обработки данных посетителей сайта обзоров",
+          "https://topsloty.com/otvetstvennaya-igra/": "Осознанная игра: лимиты, паузы и самоисключение",
+          "https://topsloty.com/pravila/": "Условия использования сайта и его материалов",
+          "https://topsloty.com/top-chestnyh/": "ТОП честных казино онлайн — ТОП-10 без обмана в России"
+        }
       },
       "google": {
         "indexed": null,
@@ -1836,8 +2185,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [
+          "https://avtomatyrf.com/",
+          "https://avtomatyrf.com/reyting-na-realnye-dengi/",
+          "https://avtomatyrf.com/luchshie-sloty-na-dengi/",
+          "https://avtomatyrf.com/top-onlayn-kazino/",
+          "https://avtomatyrf.com/napisat-nam/",
+          "https://avtomatyrf.com/zashchita-igroka/",
+          "https://avtomatyrf.com/o-kompanii/",
+          "https://avtomatyrf.com/soglashenie/",
+          "https://avtomatyrf.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://avtomatyrf.com/top-2026/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://avtomatyrf.com/": "Игровые автоматы 2026: проверенные, популярные, лицензионные",
+          "https://avtomatyrf.com/konfidencialnost/": "Обработка данных: как сайт работает с информацией",
+          "https://avtomatyrf.com/luchshie-sloty-na-dengi/": "Лучшие слоты на деньги: игровые, на айфон и андроид",
+          "https://avtomatyrf.com/napisat-nam/": "Связаться с редакцией: помощь и обратная связь",
+          "https://avtomatyrf.com/o-kompanii/": "О проекте Игровые автоматы: кто ведёт обзоры",
+          "https://avtomatyrf.com/reyting-na-realnye-dengi/": "Рейтинг онлайн казино на реальные деньги: рубли, отзывы, 2026",
+          "https://avtomatyrf.com/top-onlayn-kazino/": "ТОП онлайн казино: обзор площадок с хорошей отдачей",
+          "https://avtomatyrf.com/zashchita-igroka/": "Защита игрока: лимиты, самоисключение и помощь"
+        }
       },
       "google": {
         "indexed": null,
@@ -1946,8 +2324,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://rfcazrank.com/",
+          "https://rfcazrank.com/populyarnye-onlayn-kazino/",
+          "https://rfcazrank.com/na-realnye-dengi/",
+          "https://rfcazrank.com/popolnenie-alfa/",
+          "https://rfcazrank.com/kontakty/",
+          "https://rfcazrank.com/kontrol-igry/",
+          "https://rfcazrank.com/o-nas/",
+          "https://rfcazrank.com/usloviya-ispolzovaniya/",
+          "https://rfcazrank.com/politika-konfidencialnosti/"
+        ],
+        "missing": [
+          "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://rfcazrank.com/": "Рейтинг казино 2026 на рубли — надёжные и российские",
+          "https://rfcazrank.com/kontakty/": "Контакты редакции Рейтинг Казино: связь и обратная связь",
+          "https://rfcazrank.com/kontrol-igry/": "Защита игрока: лимиты, самоисключение и где найти помощь",
+          "https://rfcazrank.com/na-realnye-dengi/": "Онлайн игровые автоматы на реальные деньги: ТОП",
+          "https://rfcazrank.com/o-nas/": "О проекте Рейтинг Казино: кто ведёт справочник и зачем",
+          "https://rfcazrank.com/politika-konfidencialnosti/": "Политика конфиденциальности Рейтинг Казино — данные",
+          "https://rfcazrank.com/popolnenie-alfa/": "Казино с пополнением через альфа банк без верификации",
+          "https://rfcazrank.com/populyarnye-onlayn-kazino/": "Популярные онлайн казино: сайты на рубли со слотами",
+          "https://rfcazrank.com/usloviya-ispolzovaniya/": "Условия использования сайта Рейтинг Казино и материалов"
+        }
       },
       "google": {
         "indexed": null,
@@ -2056,8 +2464,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 8,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://nadengirf.com/",
+          "https://nadengirf.com/na-realnye-dengi/",
+          "https://nadengirf.com/vyvod-visa/",
+          "https://nadengirf.com/pomoshch/",
+          "https://nadengirf.com/zashchita-igroka/",
+          "https://nadengirf.com/o-proekte/",
+          "https://nadengirf.com/usloviya/",
+          "https://nadengirf.com/zashchita-dannyh/"
+        ],
+        "missing": [
+          "https://nadengirf.com/top-2026/",
+          "https://nadengirf.com/vyvod-alfa/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://nadengirf.com/": "Рейтинг казино на деньги для игры: проверенные и популярные 2026",
+          "https://nadengirf.com/na-realnye-dengi/": "Игровые автоматы онлайн на деньги: самые популярные слоты в рублях",
+          "https://nadengirf.com/o-proekte/": "О проекте: кто ведёт рейтинг и зачем он нужен",
+          "https://nadengirf.com/pomoshch/": "Контакты редакции: как связаться с проектом",
+          "https://nadengirf.com/usloviya/": "Условия использования сайта и его материалов",
+          "https://nadengirf.com/vyvod-visa/": "Казино с выводом на карту виза: высокие лимиты в России",
+          "https://nadengirf.com/zashchita-dannyh/": "Политика конфиденциальности: как используются данные",
+          "https://nadengirf.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь"
+        }
       },
       "google": {
         "indexed": null,
@@ -2166,8 +2603,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 5,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://igradengi.com/",
+          "https://igradengi.com/reyting-kazino-onlayn-2026/",
+          "https://igradengi.com/mobilnoe-kazino-na-dengi/",
+          "https://igradengi.com/top-kazino-rf/",
+          "https://igradengi.com/vyvod-vtb/"
+        ],
+        "missing": [
+          "https://igradengi.com/kontakty/",
+          "https://igradengi.com/bezopasnaya-igra/",
+          "https://igradengi.com/o-sajte/",
+          "https://igradengi.com/soglashenie/",
+          "https://igradengi.com/konfidencialnost/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://igradengi.com/": "Онлайн казино на реальные деньги: честное казино России 2026",
+          "https://igradengi.com/mobilnoe-kazino-na-dengi/": "Мобильное казино на деньги: версия для ios и мобильного",
+          "https://igradengi.com/reyting-kazino-onlayn-2026/": "Рейтинг казино онлайн 2026: игровые автоматы и рублевых сайтов",
+          "https://igradengi.com/top-kazino-rf/": "ТОП казино рф: площадки, доступные на территории РФ",
+          "https://igradengi.com/vyvod-vtb/": "Казино с выводом на втб: МИР банк и реальные деньги"
+        }
       },
       "google": {
         "indexed": null,
@@ -2276,8 +2739,35 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "error": "ошибка Вебмастера"
+        "indexed": 6,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2026-12-08T11:34:45.535Z",
+        "pages": [
+          "https://avtomaty777ru.com/",
+          "https://avtomaty777ru.com/pomoshch/",
+          "https://avtomaty777ru.com/otvetstvennaya-igra/",
+          "https://avtomaty777ru.com/o-nas/",
+          "https://avtomaty777ru.com/polzovatelskoe-soglashenie/",
+          "https://avtomaty777ru.com/politika-konfidencialnosti/"
+        ],
+        "missing": [
+          "https://avtomaty777ru.com/kazino-onlayn-na-dengi-2026/",
+          "https://avtomaty777ru.com/top-onlayn-kazino/",
+          "https://avtomaty777ru.com/mobilnye-kazino/",
+          "https://avtomaty777ru.com/luchshee-kazino-na-dengi/"
+        ],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {
+          "https://avtomaty777ru.com/": "Игровые автоматы 777 для андроид: приложение и вывод денег",
+          "https://avtomaty777ru.com/o-nas/": "О справочнике Автоматы 777: чем занимается редакция",
+          "https://avtomaty777ru.com/otvetstvennaya-igra/": "Игра без риска: лимиты, паузы и поддержка для игроков",
+          "https://avtomaty777ru.com/politika-konfidencialnosti/": "Автоматы 777: как мы храним и защищаем данные посетителей",
+          "https://avtomaty777ru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта Автоматы 777",
+          "https://avtomaty777ru.com/pomoshch/": "Автоматы 777: как написать в редакцию и задать вопрос"
+        }
       },
       "google": {
         "indexed": null,
@@ -2387,7 +2877,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -2497,7 +2994,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -2607,7 +3111,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -2717,7 +3228,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -2827,7 +3345,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -2937,7 +3462,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3047,7 +3579,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3157,7 +3696,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3267,7 +3813,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3377,7 +3930,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3487,7 +4047,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3597,7 +4164,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3707,7 +4281,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3817,7 +4398,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -3927,7 +4515,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4037,7 +4632,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4147,7 +4749,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4257,7 +4866,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4367,7 +4983,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4477,7 +5100,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4587,7 +5217,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4697,7 +5334,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4807,7 +5451,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -4917,7 +5568,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5027,7 +5685,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5137,7 +5802,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5247,7 +5919,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5357,7 +6036,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5467,7 +6153,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5577,7 +6270,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "сайт не подтверждён"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
@@ -5687,7 +6387,14 @@
       },
       "yandex": {
         "indexed": null,
-        "error": "ошибка Вебмастера"
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-08T10:15:14.218Z",
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,

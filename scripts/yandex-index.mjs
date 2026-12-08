@@ -103,7 +103,20 @@ async function main() {
   )
 
   console.log(`Яндекс site: ${domains.length} ${domains.length === 1 ? domains[0] : "доменов"}`)
-  const found = await mapPool(domains, 2, async (domain) => {
+  let writeChain = Promise.resolve()
+  function saveDomain(domain, record) {
+    writeChain = writeChain.then(async () => {
+      const current = JSON.parse(await readFile(statusPath, "utf8"))
+      for (const item of current.domains || []) {
+        if (normalizeDomain(item?.domain) === domain) item.yandex = record
+      }
+      const temporary = `${statusPath}.tmp`
+      await writeFile(temporary, `${JSON.stringify(current, null, 2)}\n`)
+      await rename(temporary, statusPath)
+    })
+    return writeChain
+  }
+  const found = await mapPool(domains, 1, async (domain) => {
     try {
       const result = await searchYandexSite(domain, { apiKey })
       const found = result.pages.map((page) => page.url)
@@ -124,11 +137,14 @@ async function main() {
       console.log(
         `Яндекс ${domain}: ${record.indexed}/${record.total}, нет ${record.missing.length}, выпало ${record.dropped.length}`,
       )
+      await saveDomain(domain, record)
       return [domain, record]
     } catch (error) {
       const message = error instanceof Error ? error.message : "Bright Data не ответил"
       console.error(`Яндекс ${domain}: ${message}`)
-      return [domain, keepPrevious(previous.get(domain), message, checkedAt)]
+      const record = keepPrevious(previous.get(domain), message, checkedAt)
+      await saveDomain(domain, record)
+      return [domain, record]
     }
   })
   const byDomain = new Map(found)

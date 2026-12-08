@@ -6,7 +6,7 @@
 
 const REQUEST_URL = "https://ub.api.brightdata.com/request"
 const DEFAULT_ZONE = "serp_api1"
-const ATTEMPTS = 3
+const ATTEMPTS = 8
 
 export function yandexSearchUrl({ text, lang = "ru", lr = "225", yandexDomain = "yandex.ru", pageIndex = 0 } = {}) {
   const host = String(yandexDomain || "yandex.ru").replace(/^https?:\/\//, "").replace(/\/.*$/, "")
@@ -266,7 +266,7 @@ async function fetchPage(apiKey, zone, url) {
       console.log(`   Bright Data попытка ${attempt}/${ATTEMPTS}: ${detail}`)
       lastError = timedOut ? new Error("Bright Data: таймаут") : error
     }
-    if (attempt < ATTEMPTS) await sleep(2000)
+    if (attempt < ATTEMPTS) await sleep(5000)
   }
   throw lastError || new Error("Bright Data: пустой ответ")
 }
