@@ -116,7 +116,7 @@ async function main() {
     })
     return writeChain
   }
-  const found = await mapPool(domains, 1, async (domain) => {
+  async function checkOne(domain) {
     try {
       const result = await searchYandexSite(domain, { apiKey })
       const found = result.pages.map((page) => page.url)
@@ -138,15 +138,29 @@ async function main() {
         `Яндекс ${domain}: ${record.indexed}/${record.total}, нет ${record.missing.length}, выпало ${record.dropped.length}`,
       )
       await saveDomain(domain, record)
-      return [domain, record]
+      return record
     } catch (error) {
       const message = error instanceof Error ? error.message : "Bright Data не ответил"
       console.error(`Яндекс ${domain}: ${message}`)
       const record = keepPrevious(previous.get(domain), message, checkedAt)
       await saveDomain(domain, record)
-      return [domain, record]
+      return record
     }
-  })
+  }
+
+  function missedData(record) {
+    return Boolean(record?.error) && (!Array.isArray(record.pages) || record.pages.length === 0)
+  }
+
+  let found = await mapPool(domains, 1, async (domain) => [domain, await checkOne(domain)])
+  const again = found.filter(([, record]) => missedData(record)).map(([domain]) => domain)
+  if (again.length) {
+    console.log(`Повтор без данных: ${again.length}`)
+    await new Promise((resolve) => setTimeout(resolve, 15000))
+    const retried = await mapPool(again, 1, async (domain) => [domain, await checkOne(domain)])
+    const byRetry = new Map(retried)
+    found = found.map(([domain, record]) => [domain, byRetry.get(domain) || record])
+  }
   const byDomain = new Map(found)
   for (const item of raw.domains) {
     const domain = normalizeDomain(item?.domain)
