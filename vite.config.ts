@@ -66,6 +66,12 @@ function yandexIndexApi(): Plugin {
 
 export default defineConfig({
   plugins: [yandexIndexApi(), react(), tailwindcss()],
+  server: {
+    watch: {
+      usePolling: true,
+      interval: 1000,
+    },
+  },
   resolve: {
     alias: {
       "@": resolve(rootDir, "src"),
