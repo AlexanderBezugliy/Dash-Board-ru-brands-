@@ -86,20 +86,36 @@ function cookiePairs(setCookie) {
     .join("; ")
 }
 
+function httpFailure(error) {
+  if (error?.name === "TimeoutError" || error?.name === "AbortError") return "таймаут"
+  return "нет ответа"
+}
+
 async function checkHttp(domain) {
-  try {
-    const response = await fetch(`https://${domain}/`, {
-      redirect: "follow",
-      signal: AbortSignal.timeout(20000),
-      headers: {
-        accept: "text/html,application/xhtml+xml",
-        "user-agent": "RuBrandsCheck/1.0",
-      },
-    })
-    return { code: response.status, alive: response.status === 503, error: null }
-  } catch {
-    return { code: null, alive: false, error: "нет ответа" }
+  let failure = "нет ответа"
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const response = await fetch(`https://${domain}/`, {
+        redirect: "follow",
+        signal: AbortSignal.timeout(20000),
+        headers: {
+          accept: "text/html,application/xhtml+xml",
+          "user-agent": "RuBrandsCheck/1.0",
+        },
+      })
+      return { code: response.status, alive: response.status === 503, error: null }
+    } catch (error) {
+      failure = httpFailure(error)
+      if (attempt < 3) await sleep(2000)
+    }
   }
+  return { code: null, alive: false, error: failure }
+}
+
+function publishedHttp(next, previous) {
+  if (typeof next?.code === "number") return next
+  if (typeof previous?.code === "number") return previous
+  return next
 }
 
 async function globalping(url, options, retries = 3) {
@@ -421,6 +437,7 @@ async function main() {
   const token = process.env.GLOBALPING_TOKEN?.trim() ?? ""
   const previous = await previousGoogle()
   const yandexPrevious = await previousBlock("yandex")
+  const httpPrevious = await previousBlock("http")
   const [httpList, ruList, rkn, google] = await Promise.all([
     mapPool(domains, 6, (domain) => checkHttp(domain)),
     mapPool(domains, 3, (domain) => checkRu(domain, token)),
@@ -435,7 +452,7 @@ async function main() {
     checkedAt: new Date().toISOString(),
     domains: domains.map((domain, index) => ({
       domain,
-      http: httpList[index],
+      http: publishedHttp(httpList[index], httpPrevious.get(domain)),
       ru: ruList[index],
       rkn: rkn.set
         ? { listed: rkn.set.has(normalizeDomain(domain)), error: null }
@@ -470,6 +487,10 @@ async function main() {
   await writeFile(temporary, `${JSON.stringify(status, null, 2)}\n`)
   await rename(temporary, target)
 
+  const keptHttp = status.domains.filter((item, index) => {
+    const next = httpList[index]
+    return typeof next?.code !== "number" && typeof item.http?.code === "number"
+  }).length
   const alive = status.domains.filter((item) => item.http.alive).length
   const noProbe = status.domains.filter((item) => item.ru.state === "no-probe").length
   const listed = status.domains.filter((item) => item.rkn.listed).length
@@ -477,7 +498,7 @@ async function main() {
   const googleIndexed = status.domains.filter((item) => item.google.indexed === true).length
   const googleMissing = status.domains.filter((item) => item.google.indexed === false).length
   console.log(
-    `Проверено ${status.domains.length}. Ответили ${alive}. Без зонда в РФ ${noProbe}. В реестре РКН ${listed}. Главная в выдаче Яндекса у ${yandexHome}. Главных в индексе Google ${googleIndexed}, не в индексе ${googleMissing}.`,
+    `Проверено ${status.domains.length}. Ответили ${alive}. Код сервера оставлен с прошлой проверки у ${keptHttp}. Без зонда в РФ ${noProbe}. В реестре РКН ${listed}. Главная в выдаче Яндекса у ${yandexHome}. Главных в индексе Google ${googleIndexed}, не в индексе ${googleMissing}.`,
   )
 }
 

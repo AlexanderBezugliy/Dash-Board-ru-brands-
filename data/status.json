@@ -4,9 +4,9 @@
     {
       "domain": "casinotopru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -114,9 +114,9 @@
     {
       "domain": "cazrank.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -225,9 +225,9 @@
     {
       "domain": "topkazik.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -364,9 +364,9 @@
     {
       "domain": "obzorcaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -502,9 +502,9 @@
     {
       "domain": "allkazino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -642,9 +642,9 @@
     {
       "domain": "cazlist.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -778,9 +778,9 @@
     {
       "domain": "freshcaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -916,9 +916,9 @@
     {
       "domain": "legalcaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1054,9 +1054,9 @@
     {
       "domain": "turbovyvod.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1193,9 +1193,9 @@
     {
       "domain": "realbablo.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1333,9 +1333,9 @@
     {
       "domain": "surecaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1473,9 +1473,9 @@
     {
       "domain": "rucazrank.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1613,9 +1613,9 @@
     {
       "domain": "slotvyvod.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1752,9 +1752,9 @@
     {
       "domain": "vyvodcasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -1891,9 +1891,9 @@
     {
       "domain": "avtomatyru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2031,9 +2031,9 @@
     {
       "domain": "topsloty.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2171,9 +2171,9 @@
     {
       "domain": "avtomatyrf.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2310,9 +2310,9 @@
     {
       "domain": "rfcazrank.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2450,9 +2450,9 @@
     {
       "domain": "nadengirf.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2589,9 +2589,9 @@
     {
       "domain": "igradengi.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2725,9 +2725,9 @@
     {
       "domain": "avtomaty777ru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -2862,9 +2862,9 @@
     {
       "domain": "topspinreel.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3000,9 +3000,9 @@
     {
       "domain": "popcasinoru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3139,9 +3139,9 @@
     {
       "domain": "stelefona.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3275,9 +3275,9 @@
     {
       "domain": "slotplayru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3413,9 +3413,9 @@
     {
       "domain": "topnadengi.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3552,9 +3552,9 @@
     {
       "domain": "casino100rub.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3689,9 +3689,9 @@
     {
       "domain": "nadengiru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3828,9 +3828,9 @@
     {
       "domain": "slotzoneru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -3967,9 +3967,9 @@
     {
       "domain": "chestnocaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4106,9 +4106,9 @@
     {
       "domain": "casinoproverka.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4246,9 +4246,9 @@
     {
       "domain": "cashspinru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4385,9 +4385,9 @@
     {
       "domain": "bezverif.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4523,9 +4523,9 @@
     {
       "domain": "topslotycash.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4662,9 +4662,9 @@
     {
       "domain": "rankcaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4801,9 +4801,9 @@
     {
       "domain": "casinorubli.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -4940,9 +4940,9 @@
     {
       "domain": "bonuscazhub.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5080,9 +5080,9 @@
     {
       "domain": "slotvyvodru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5219,9 +5219,9 @@
     {
       "domain": "topcasinorf.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5358,9 +5358,9 @@
     {
       "domain": "topcazrank.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5492,9 +5492,9 @@
     {
       "domain": "gidkaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5632,9 +5632,9 @@
     {
       "domain": "ruskaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5771,9 +5771,9 @@
     {
       "domain": "igrocaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -5907,9 +5907,9 @@
     {
       "domain": "godnykazik.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6040,9 +6040,9 @@
     {
       "domain": "avtomatytop.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6179,9 +6179,9 @@
     {
       "domain": "ofickazik.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6319,9 +6319,9 @@
     {
       "domain": "kaz100.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6455,9 +6455,9 @@
     {
       "domain": "topslotru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6592,9 +6592,9 @@
     {
       "domain": "bestslotru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6731,9 +6731,9 @@
     {
       "domain": "rubkaz.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -6870,9 +6870,9 @@
     {
       "domain": "casinotop10ru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -7006,9 +7006,9 @@
     {
       "domain": "casinotop5ru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -7140,9 +7140,9 @@
     {
       "domain": "iriscasino-pro.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -7333,9 +7333,9 @@
     {
       "domain": "iriscasino-hub.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -7526,9 +7526,9 @@
     {
       "domain": "iris-casino-site.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -7719,9 +7719,9 @@
     {
       "domain": "fugucasino-pro.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -7912,9 +7912,9 @@
     {
       "domain": "fugucasino-vip.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -8105,9 +8105,9 @@
     {
       "domain": "fugucasino-app.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -8298,9 +8298,9 @@
     {
       "domain": "flagmancasino-hub.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -8491,9 +8491,9 @@
     {
       "domain": "flagman-casino-site.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -8684,9 +8684,9 @@
     {
       "domain": "flagman-casino-play.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -8877,9 +8877,9 @@
     {
       "domain": "vodka-casino-online.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -9070,9 +9070,9 @@
     {
       "domain": "vodka-casino-site.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -9263,9 +9263,9 @@
     {
       "domain": "vodkacasino-vip.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -10228,9 +10228,9 @@
     {
       "domain": "normcasino-app.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -10807,9 +10807,9 @@
     {
       "domain": "lya-casino-site.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -11386,9 +11386,9 @@
     {
       "domain": "volkcasino-vip.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -11772,9 +11772,9 @@
     {
       "domain": "casino-rating-online.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -11901,9 +11901,9 @@
     {
       "domain": "ru-topcasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12030,9 +12030,9 @@
     {
       "domain": "casinotop10rus.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12159,9 +12159,9 @@
     {
       "domain": "nadengicasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12288,9 +12288,9 @@
     {
       "domain": "topcasinorub.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12417,9 +12417,9 @@
     {
       "domain": "proverkacasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12546,9 +12546,9 @@
     {
       "domain": "chestnyecasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12675,9 +12675,9 @@
     {
       "domain": "rucasinotop10.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12804,9 +12804,9 @@
     {
       "domain": "rucasinospisok.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -12933,9 +12933,9 @@
     {
       "domain": "novyecasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13062,9 +13062,9 @@
     {
       "domain": "avtomatnadengi.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13191,9 +13191,9 @@
     {
       "domain": "nadezhnyecasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13320,9 +13320,9 @@
     {
       "domain": "slotdengi.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13449,9 +13449,9 @@
     {
       "domain": "novyecasinotop.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13578,9 +13578,9 @@
     {
       "domain": "bestcasinostop.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13707,9 +13707,9 @@
     {
       "domain": "top10avtomaty.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13836,9 +13836,9 @@
     {
       "domain": "top-rtp.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -13965,9 +13965,9 @@
     {
       "domain": "licenzcasino.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14094,9 +14094,9 @@
     {
       "domain": "rucasinosbonus.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14223,9 +14223,9 @@
     {
       "domain": "realcasinotop.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14352,9 +14352,9 @@
     {
       "domain": "casinonakartu.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14481,9 +14481,9 @@
     {
       "domain": "kriptocasinotop.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14610,9 +14610,9 @@
     {
       "domain": "rucasinostop.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14739,9 +14739,9 @@
     {
       "domain": "avtomaty-top.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
@@ -14868,9 +14868,9 @@
     {
       "domain": "newcasino-ru.com",
       "http": {
-        "code": null,
+        "code": 200,
         "alive": false,
-        "error": "нет ответа"
+        "error": null
       },
       "ru": {
         "code": 200,
