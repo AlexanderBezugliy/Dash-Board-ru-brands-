@@ -7114,12 +7114,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 5,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-08T15:37:52.916Z",
+        "checked_at": "2026-12-14T14:17:32.213Z",
         "pages": [
+          "https://casinotop5ru.com/svyaz/",
+          "https://casinotop5ru.com/igra-bez-riska/",
           "https://casinotop5ru.com/o-proekte/",
           "https://casinotop5ru.com/pravila/",
           "https://casinotop5ru.com/zashchita-dannyh/"
@@ -7129,15 +7131,15 @@
           "https://casinotop5ru.com/bez-pasporta-online/",
           "https://casinotop5ru.com/top-onlayn-kazino/",
           "https://casinotop5ru.com/nadezhnoe-kazino-onlayn/",
-          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/",
-          "https://casinotop5ru.com/svyaz/",
-          "https://casinotop5ru.com/igra-bez-riska/"
+          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://casinotop5ru.com/igra-bez-riska/": "Здоровый подход к азарту: границы трат, отдых и помощь",
           "https://casinotop5ru.com/o-proekte/": "Что за ресурс ТОП 5 казино: принципы работы редакции",
           "https://casinotop5ru.com/pravila/": "Условия работы с сайтом ТОП 5 казино и его материалами",
+          "https://casinotop5ru.com/svyaz/": "Как написать в редакцию ТОП 5 казино: вопросы и уточнения",
           "https://casinotop5ru.com/zashchita-dannyh/": "Как ресурс ТОП 5 казино хранит данные посетителей и cookie"
         }
       },
