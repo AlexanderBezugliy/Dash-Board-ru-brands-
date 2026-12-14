@@ -97,12 +97,8 @@ export function orderByOldestCheck(domains, checkedAtByDomain) {
   })
 }
 
-export function mergeYandexStatus(base, update) {
-  const incoming = new Map(
-    (update?.domains || [])
-      .filter((item) => item && typeof item.domain === "string" && item.yandex)
-      .map((item) => [normalizeDomain(item.domain), item.yandex]),
-  )
+export function applyYandexUpdates(base, updates) {
+  const incoming = updates instanceof Map ? updates : new Map()
   const domains = Array.isArray(base?.domains) ? base.domains : []
   return {
     ...(base || {}),
@@ -113,43 +109,47 @@ export function mergeYandexStatus(base, update) {
   }
 }
 
+export function mergeYandexStatus(base, update) {
+  const incoming = new Map(
+    (update?.domains || [])
+      .filter((item) => item && typeof item.domain === "string" && item.yandex)
+      .map((item) => [normalizeDomain(item.domain), item.yandex]),
+  )
+  return applyYandexUpdates(base, incoming)
+}
+
 async function runGit(args) {
   return git("git", args, { cwd: root, maxBuffer: 20 * 1024 * 1024 })
 }
 
-async function publishStatus(label) {
+async function publishStatus(domain, record) {
   if (process.env.GITHUB_ACTIONS !== "true") return
   const branch = process.env.GITHUB_REF_NAME || "main"
-  for (let attempt = 1; attempt <= 2; attempt += 1) {
+  const statusPath = join(root, "data", "status.json")
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
       await runGit(["fetch", "origin", branch])
-      let base = null
-      try {
-        const shown = await runGit(["show", `origin/${branch}:data/status.json`])
-        base = JSON.parse(shown.stdout)
-      } catch {
-        base = null
-      }
-      const ours = JSON.parse(await readFile(join(root, "data", "status.json"), "utf8"))
-      const merged = base ? mergeYandexStatus(base, ours) : ours
-      const statusPath = join(root, "data", "status.json")
+      const shown = await runGit(["show", `origin/${branch}:data/status.json`])
+      const base = JSON.parse(shown.stdout)
+      const merged = applyYandexUpdates(base, new Map([[normalizeDomain(domain), record]]))
+      await runGit(["checkout", "-f", "-B", "publish-yandex", `origin/${branch}`])
       const temporary = `${statusPath}.tmp`
       await writeFile(temporary, `${JSON.stringify(merged, null, 2)}\n`)
       await rename(temporary, statusPath)
-      await runGit(["add", "data/status.json"])
+      await runGit(["add", "--", "data/status.json"])
       try {
         await runGit(["diff", "--cached", "--quiet"])
         return
       } catch (error) {
         if (error?.code !== 1) throw error
       }
-      await runGit(["commit", "-m", `Update Yandex index for ${label}`])
+      await runGit(["commit", "-m", `Update Yandex index for ${domain}`])
       await runGit(["push", "origin", `HEAD:${branch}`])
-      console.log(`Опубликовано: ${label}`)
+      console.log(`Опубликовано: ${domain}`)
       return
     } catch (error) {
       const message = error instanceof Error ? error.message : "не опубликовано"
-      console.error(`Публикация ${label}, попытка ${attempt}: ${message}`)
+      console.error(`Публикация ${domain}, попытка ${attempt}: ${message}`)
     }
   }
 }
@@ -188,7 +188,7 @@ async function main() {
       const temporary = `${statusPath}.tmp`
       await writeFile(temporary, `${JSON.stringify(current, null, 2)}\n`)
       await rename(temporary, statusPath)
-      await publishStatus(domain)
+      await publishStatus(domain, record)
     })
     return writeChain
   }
@@ -239,15 +239,6 @@ async function main() {
     found = found.map(([domain, record]) => [domain, byRetry.get(domain) || record])
   }
   const byDomain = new Map(found)
-  const current = JSON.parse(await readFile(statusPath, "utf8"))
-  for (const item of current.domains || []) {
-    const domain = normalizeDomain(item?.domain)
-    if (byDomain.has(domain)) item.yandex = byDomain.get(domain)
-  }
-  const temporary = `${statusPath}.tmp`
-  await writeFile(temporary, `${JSON.stringify(current, null, 2)}\n`)
-  await rename(temporary, statusPath)
-  await publishStatus("итог")
   const homes = [...byDomain.values()].filter((item) => item.home === true).length
   console.log(`Записано ${byDomain.size}. Главная в выдаче у ${homes}.`)
 }
