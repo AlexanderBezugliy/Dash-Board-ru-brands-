@@ -14975,12 +14975,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 3,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T10:01:42.650Z",
-        "pages": [],
+        "checked_at": "2026-12-14T17:04:07.068Z",
+        "pages": [
+          "https://newcasino-ru.com/igra-bez-riska/",
+          "https://newcasino-ru.com/o-nas/",
+          "https://newcasino-ru.com/usloviya-ispolzovaniya/"
+        ],
         "missing": [
           "https://newcasino-ru.com/",
           "https://newcasino-ru.com/top-kazino-na-dengi/",
@@ -14988,14 +14992,15 @@
           "https://newcasino-ru.com/reyting-litsenzionnyh-kazino/",
           "https://newcasino-ru.com/vyvod-bez-verifikatsii/",
           "https://newcasino-ru.com/svyaz/",
-          "https://newcasino-ru.com/igra-bez-riska/",
-          "https://newcasino-ru.com/o-nas/",
-          "https://newcasino-ru.com/usloviya-ispolzovaniya/",
           "https://newcasino-ru.com/obrabotka-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://newcasino-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://newcasino-ru.com/o-nas/": "О нас: кто ведёт сайт и для чего он создан",
+          "https://newcasino-ru.com/usloviya-ispolzovaniya/": "Условия использования сайта и пользовательское соглашение"
+        }
       },
       "google": {
         "indexed": null,
