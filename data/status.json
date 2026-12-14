@@ -4148,37 +4148,44 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-08T11:34:45.535Z",
+        "checked_at": "2026-12-14T12:44:41.914Z",
         "pages": [
           "https://casinoproverka.com/",
           "https://casinoproverka.com/igrovye-apparaty/",
           "https://casinoproverka.com/top-onlayn-kazino/",
-          "https://casinoproverka.com/top-kazino-na-dengi/",
           "https://casinoproverka.com/reyting-onlayn-kazino-rossii/",
+          "https://casinoproverka.com/zashchita-dannyh/"
+        ],
+        "missing": [
+          "https://casinoproverka.com/top-kazino-na-dengi/",
           "https://casinoproverka.com/napisat-nam/",
           "https://casinoproverka.com/kontrol-igry/",
           "https://casinoproverka.com/o-proekte/",
-          "https://casinoproverka.com/polzovatelskoe-soglashenie/",
-          "https://casinoproverka.com/zashchita-dannyh/"
+          "https://casinoproverka.com/polzovatelskoe-soglashenie/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://casinoproverka.com/top-kazino-na-dengi/",
+          "https://casinoproverka.com/napisat-nam/",
+          "https://casinoproverka.com/kontrol-igry/",
+          "https://casinoproverka.com/o-proekte/",
+          "https://casinoproverka.com/polzovatelskoe-soglashenie/"
+        ],
+        "previous_checked_at": "2026-12-08T11:34:45.535Z",
         "titles": {
           "https://casinoproverka.com/": "Проверенные казино на рубли без минималки: сайты 2026",
           "https://casinoproverka.com/igrovye-apparaty/": "Игровые аппараты онлайн: играть в легальные слоты от 50 рублей",
-          "https://casinoproverka.com/kontrol-igry/": "Игра в пределах бюджета: лимиты, перерывы и где найти помощь",
-          "https://casinoproverka.com/napisat-nam/": "Связаться с редакцией: вопросы, уточнения и сообщения об ошибках",
-          "https://casinoproverka.com/o-proekte/": "О проекте Проверенные Казино: как ведётся редакция в 2026",
-          "https://casinoproverka.com/polzovatelskoe-soglashenie/": "Условия использования сайта и правила работы с материалами",
+          "https://casinoproverka.com/top-onlayn-kazino/": "ТОП казино онлайн на деньги: ТОП 10 надежных казино 2026",
+          "https://casinoproverka.com/zashchita-dannyh/": "Политика конфиденциальности: какие данные получает сайт",
           "https://casinoproverka.com/reyting-onlayn-kazino-rossii/": "Рейтинг онлайн казино россии по выплатам — российских игроков",
           "https://casinoproverka.com/top-kazino-na-dengi/": "ТОП интернет казино: обзор лучших казино онлайн в 2026 году",
-          "https://casinoproverka.com/top-onlayn-kazino/": "ТОП казино онлайн на деньги: ТОП 10 надежных казино 2026",
-          "https://casinoproverka.com/zashchita-dannyh/": "Политика конфиденциальности: какие данные получает сайт"
+          "https://casinoproverka.com/napisat-nam/": "Связаться с редакцией: вопросы, уточнения и сообщения об ошибках",
+          "https://casinoproverka.com/kontrol-igry/": "Игра в пределах бюджета: лимиты, перерывы и где найти помощь",
+          "https://casinoproverka.com/o-proekte/": "О проекте Проверенные Казино: как ведётся редакция в 2026",
+          "https://casinoproverka.com/polzovatelskoe-soglashenie/": "Условия использования сайта и правила работы с материалами"
         }
       },
       "google": {
