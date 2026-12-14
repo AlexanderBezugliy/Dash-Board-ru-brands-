@@ -1086,36 +1086,42 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-08T11:34:45.535Z",
+        "checked_at": "2026-12-14T14:02:48.652Z",
         "pages": [
           "https://turbovyvod.com/",
-          "https://turbovyvod.com/reyting-avtomatov-online/",
-          "https://turbovyvod.com/avtomaty-megafon/",
-          "https://turbovyvod.com/bez-depozita/",
           "https://turbovyvod.com/napisat-nam/",
-          "https://turbovyvod.com/igra-bez-riska/",
           "https://turbovyvod.com/o-kompanii/",
           "https://turbovyvod.com/usloviya/",
           "https://turbovyvod.com/obrabotka-dannyh/"
         ],
         "missing": [
-          "https://turbovyvod.com/top-1/"
+          "https://turbovyvod.com/reyting-avtomatov-online/",
+          "https://turbovyvod.com/avtomaty-megafon/",
+          "https://turbovyvod.com/bez-depozita/",
+          "https://turbovyvod.com/top-1/",
+          "https://turbovyvod.com/igra-bez-riska/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://turbovyvod.com/reyting-avtomatov-online/",
+          "https://turbovyvod.com/avtomaty-megafon/",
+          "https://turbovyvod.com/bez-depozita/",
+          "https://turbovyvod.com/igra-bez-riska/"
+        ],
+        "previous_checked_at": "2026-12-08T11:34:45.535Z",
         "titles": {
           "https://turbovyvod.com/": "Казино с быстрым выводом без паспорта от 100 рублей",
-          "https://turbovyvod.com/avtomaty-megafon/": "Игровые автоматы оплата с мегафон с мобильного",
-          "https://turbovyvod.com/bez-depozita/": "Казино без депозита: бонусы онлайн с выводом",
-          "https://turbovyvod.com/igra-bez-riska/": "Игра без риска: лимиты, перерывы и самоисключение",
           "https://turbovyvod.com/napisat-nam/": "Контакты Турбо Вывод: написать редакции проекта",
           "https://turbovyvod.com/o-kompanii/": "О проекте Турбо Вывод: чем занимается редакция",
           "https://turbovyvod.com/obrabotka-dannyh/": "Обработка данных на Турбо Вывод: политика сайта",
-          "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги по отдаче"
+          "https://turbovyvod.com/usloviya/": "Пользовательское соглашение сайта Турбо Вывод",
+          "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги по отдаче",
+          "https://turbovyvod.com/avtomaty-megafon/": "Игровые автоматы оплата с мегафон с мобильного",
+          "https://turbovyvod.com/bez-depozita/": "Казино без депозита: бонусы онлайн с выводом",
+          "https://turbovyvod.com/igra-bez-riska/": "Игра без риска: лимиты, перерывы и самоисключение"
         }
       },
       "google": {
