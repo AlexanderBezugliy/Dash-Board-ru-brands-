@@ -6974,32 +6974,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 5,
+        "indexed": 4,
         "total": 10,
-        "home": true,
+        "home": false,
         "error": null,
-        "checked_at": "2026-12-08T15:37:52.916Z",
+        "checked_at": "2026-12-14T14:13:15.604Z",
         "pages": [
-          "https://casinotop10ru.com/",
           "https://casinotop10ru.com/obratnaya-svyaz/",
-          "https://casinotop10ru.com/otvetstvennaya-igra/",
           "https://casinotop10ru.com/o-proekte/",
+          "https://casinotop10ru.com/usloviya/",
           "https://casinotop10ru.com/konfidencialnost/"
         ],
         "missing": [
+          "https://casinotop10ru.com/",
           "https://casinotop10ru.com/vyvod-bez-verifikatsii/",
           "https://casinotop10ru.com/reyting-saytov-kazino/",
           "https://casinotop10ru.com/s-vyvodom/",
           "https://casinotop10ru.com/reyting-kazino-2026-goda/",
-          "https://casinotop10ru.com/usloviya/"
+          "https://casinotop10ru.com/otvetstvennaya-igra/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://casinotop10ru.com/",
+          "https://casinotop10ru.com/otvetstvennaya-igra/"
+        ],
+        "previous_checked_at": "2026-12-08T15:37:52.916Z",
         "titles": {
-          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России: обзор 2026",
           "https://casinotop10ru.com/konfidencialnost/": "Политика конфиденциальности ТОП 10 Казино: данные и cookie",
           "https://casinotop10ru.com/o-proekte/": "О справочнике ТОП 10 Казино: чем занимается редакция и как работает",
+          "https://casinotop10ru.com/usloviya/": "Условия пользования сайтом ТОП 10 Казино и его материалами",
           "https://casinotop10ru.com/obratnaya-svyaz/": "Написать в редакцию ТОП 10 Казино: вопросы, замечания, уточнения",
+          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России: обзор 2026",
           "https://casinotop10ru.com/otvetstvennaya-igra/": "Игра под контролем: денежный лимит, перерывы и куда обратиться"
         }
       },
