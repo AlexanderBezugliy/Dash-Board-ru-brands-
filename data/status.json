@@ -134,13 +134,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 11,
-        "home": true,
+        "home": false,
         "error": null,
-        "checked_at": "2026-12-08T09:14:12.268Z",
+        "checked_at": "2026-12-14T09:11:56.283Z",
         "pages": [
-          "https://cazrank.com/",
           "https://cazrank.com/luchshee-rossiyskoe/",
           "https://cazrank.com/avtomaty-na-kartu/",
           "https://cazrank.com/avtomaty-top/",
@@ -152,12 +151,14 @@
           "https://cazrank.com/obrabotka-dannyh/"
         ],
         "missing": [
+          "https://cazrank.com/",
           "https://cazrank.com/popolnenie-tinkoff/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://cazrank.com/"
+        ],
+        "previous_checked_at": "2026-12-08T09:14:12.268Z",
         "titles": {
-          "https://cazrank.com/": "Рейтинг казино онлайн на деньги — лучшие площадки 2026 года",
           "https://cazrank.com/avtomaty-na-kartu/": "Игровые автоматы с выводом на карту — играть на деньги онлайн",
           "https://cazrank.com/avtomaty-top/": "Игровые автоматы ТОП онлайн: на деньги, по отдаче, с выводом на карту Мир",
           "https://cazrank.com/kontrol-igry/": "Ответственная игра — лимиты, самоисключение и помощь игроку",
@@ -165,7 +166,8 @@
           "https://cazrank.com/obrabotka-dannyh/": "Политика конфиденциальности CazRank.com — как защищены данные",
           "https://cazrank.com/obratnaya-svyaz/": "Контакты редакции CazRank.com — связь с командой ресурса",
           "https://cazrank.com/popolnenie-sbp/": "Казино с пополнением через систему быстрых платежей на реальные деньги онлайн",
-          "https://cazrank.com/redakciya/": "О нас — кто ведёт справочник CazRank.com и зачем он нужен"
+          "https://cazrank.com/redakciya/": "О нас — кто ведёт справочник CazRank.com и зачем он нужен",
+          "https://cazrank.com/": "Рейтинг казино онлайн на деньги — лучшие площадки 2026 года"
         }
       },
       "google": {
