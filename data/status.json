@@ -6134,36 +6134,42 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 4,
         "total": 10,
-        "home": true,
+        "home": false,
         "error": null,
-        "checked_at": "2026-12-08T15:37:52.916Z",
+        "checked_at": "2026-12-14T14:06:58.609Z",
         "pages": [
-          "https://avtomatytop.com/",
           "https://avtomatytop.com/luchshie-kazino-na-dengi/",
           "https://avtomatytop.com/russkoe-kazino-onlayn/",
-          "https://avtomatytop.com/top-onlayn-kazino/",
           "https://avtomatytop.com/kontakty/",
-          "https://avtomatytop.com/zashchita-igroka/",
-          "https://avtomatytop.com/o-nas/",
-          "https://avtomatytop.com/usloviya/",
           "https://avtomatytop.com/obrabotka-dannyh/"
         ],
         "missing": [
-          "https://avtomatytop.com/top-2026/"
+          "https://avtomatytop.com/",
+          "https://avtomatytop.com/top-2026/",
+          "https://avtomatytop.com/top-onlayn-kazino/",
+          "https://avtomatytop.com/zashchita-igroka/",
+          "https://avtomatytop.com/o-nas/",
+          "https://avtomatytop.com/usloviya/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://avtomatytop.com/",
+          "https://avtomatytop.com/top-onlayn-kazino/",
+          "https://avtomatytop.com/zashchita-igroka/",
+          "https://avtomatytop.com/o-nas/",
+          "https://avtomatytop.com/usloviya/"
+        ],
+        "previous_checked_at": "2026-12-08T15:37:52.916Z",
         "titles": {
-          "https://avtomatytop.com/": "Игровые автоматы с выводом без верификации документов: отзывы 2026",
           "https://avtomatytop.com/kontakty/": "Связаться с редакцией Автоматов без KYC: письма и уточнения",
           "https://avtomatytop.com/luchshie-kazino-na-dengi/": "Лучшие онлайн казино на реальные деньги в 2026 году",
           "https://avtomatytop.com/obrabotka-dannyh/": "Конфиденциальность на сайте Автоматы без KYC и cookie",
           "https://avtomatytop.com/russkoe-kazino-onlayn/": "Русское казино онлайн: интернет казино на русском в 2026",
+          "https://avtomatytop.com/": "Игровые автоматы с выводом без верификации документов: отзывы 2026",
           "https://avtomatytop.com/top-onlayn-kazino/": "ТОП рейтинг казино: список лучших слотов за пополнение",
-          "https://avtomatytop.com/usloviya/": "Правила сайта Автоматы без KYC и работы с материалами",
-          "https://avtomatytop.com/zashchita-igroka/": "Игра без ущерба: бюджет, паузы и где искать поддержку"
+          "https://avtomatytop.com/zashchita-igroka/": "Игра без ущерба: бюджет, паузы и где искать поддержку",
+          "https://avtomatytop.com/usloviya/": "Правила сайта Автоматы без KYC и работы с материалами"
         }
       },
       "google": {
