@@ -4724,11 +4724,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-08T11:34:45.535Z",
+        "checked_at": "2026-12-14T13:20:05.033Z",
         "pages": [
           "https://rankcaz.com/",
           "https://rankcaz.com/sloty-onlayn/",
@@ -4738,12 +4738,15 @@
           "https://rankcaz.com/svyaz/",
           "https://rankcaz.com/kontrol-igry/",
           "https://rankcaz.com/redakciya/",
-          "https://rankcaz.com/usloviya-ispolzovaniya/",
           "https://rankcaz.com/zashchita-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://rankcaz.com/usloviya-ispolzovaniya/"
+        ],
+        "dropped": [
+          "https://rankcaz.com/usloviya-ispolzovaniya/"
+        ],
+        "previous_checked_at": "2026-12-08T11:34:45.535Z",
         "titles": {
           "https://rankcaz.com/": "Рейтинг новых казино 2026: как выбрать лучших",
           "https://rankcaz.com/igrat-na-realnye-dengi/": "Казино играть на деньги 2026: где и как начать",
@@ -4752,8 +4755,8 @@
           "https://rankcaz.com/novye-kazino-onlayn/": "Новые онлайн казино рейтинг 2026 для новичков без обмана",
           "https://rankcaz.com/redakciya/": "О ресурсе Новые Казино: кто ведёт справочник в 2026",
           "https://rankcaz.com/sloty-onlayn/": "Слоты онлайн 2026: играть в честные и новые автоматы",
-          "https://rankcaz.com/svyaz/": "Помощь и связь с редакцией справочника Новые Казино",
-          "https://rankcaz.com/zashchita-dannyh/": "Обработка данных посетителей: cookie, сроки и защита"
+          "https://rankcaz.com/zashchita-dannyh/": "Обработка данных посетителей: cookie, сроки и защита",
+          "https://rankcaz.com/svyaz/": "Помощь и связь с редакцией справочника Новые Казино"
         }
       },
       "google": {
