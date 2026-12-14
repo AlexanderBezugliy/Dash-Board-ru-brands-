@@ -15,7 +15,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: yandex-index
+  # Ручной запуск выбранных доменов не ждёт общий прогон и не отменяет его.
+  group: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.domains != '' && 'yandex-index-manual' || 'yandex-index' }}
   cancel-in-progress: false
 
 jobs:

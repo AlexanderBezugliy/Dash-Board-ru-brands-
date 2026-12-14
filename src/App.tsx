@@ -35,14 +35,20 @@ export default function App() {
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ domains: [...selected] }),
       })
+      const text = (await response.text()).trim()
       if (!response.ok) {
-        setCheckNote(await response.text())
+        setCheckNote(text || "Проверку запустить не удалось.")
         setChecking(false)
         return
       }
-      window.location.reload()
+      if (text === "готово") {
+        window.location.reload()
+        return
+      }
+      setCheckNote(text || "Проверка запущена. Дата обновится, когда домен будет проверен.")
+      setChecking(false)
     } catch {
-      setCheckNote("Сервер проверки недоступен. Откройте панель через npm run dev.")
+      setCheckNote("Сервер проверки недоступен.")
       setChecking(false)
     }
   }
@@ -72,6 +78,9 @@ export default function App() {
             >
               {checking ? "Проверяем…" : "Проверить индексацию сейчас"}
             </button>
+            {selected.size === 0 ? (
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">Отметьте домен галочкой в таблице.</p>
+            ) : null}
             {checkNote ? <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">{checkNote}</p> : null}
           </div>
           <div className="flex items-end gap-3">
