@@ -63,7 +63,7 @@ function YandexPages({ row }: { row: DomainCheck }) {
   const seenAt =
     seen && !Number.isNaN(seen.getTime())
       ? seen.toLocaleString("ru-RU", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })
-      : checked
+      : "—"
   const dropped = new Set(row.yandex.dropped)
   const fell = [
     ...row.yandex.missing.filter((url) => dropped.has(url)),
@@ -93,7 +93,8 @@ function YandexPages({ row }: { row: DomainCheck }) {
             <th scope="col" className="py-1 pr-3 font-normal">страница</th>
             <th scope="col" className="py-1 pr-3 font-normal">заголовок</th>
             <th scope="col" className="py-1 pr-3 font-normal">статус</th>
-            <th scope="col" className="py-1 font-normal">проверка</th>
+            <th scope="col" className="py-1 pr-3 font-normal">проверка</th>
+            <th scope="col" className="py-1 font-normal">выпали из индекса</th>
           </tr>
         </thead>
         <tbody>
@@ -108,8 +109,9 @@ function YandexPages({ row }: { row: DomainCheck }) {
               <td className={`py-2 pr-3 ${page.status === "in" ? "" : "text-alarm"}`}>
                 {page.status === "in" ? "в индексе" : page.status === "dropped" ? "выпала" : "нет"}
               </td>
-              <td className="py-2 whitespace-nowrap text-gray-500 dark:text-gray-400">
-                {page.status === "dropped" ? seenAt : checked}
+              <td className="py-2 pr-3 whitespace-nowrap text-gray-500 dark:text-gray-400">{checked}</td>
+              <td className="py-2 whitespace-nowrap text-alarm">
+                {page.status === "dropped" ? seenAt : ""}
               </td>
             </tr>
           ))}
