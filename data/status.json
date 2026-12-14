@@ -6427,12 +6427,25 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 6,
+        "indexed": 0,
         "total": 10,
-        "home": true,
+        "home": false,
         "error": null,
-        "checked_at": "2026-12-08T15:37:52.916Z",
-        "pages": [
+        "checked_at": "2026-12-14T14:31:58.522Z",
+        "pages": [],
+        "missing": [
+          "https://kaz100.com/",
+          "https://kaz100.com/reyting-10-luchshih-onlayn-kazino/",
+          "https://kaz100.com/na-realnye-dengi/",
+          "https://kaz100.com/top-novyh-kazino/",
+          "https://kaz100.com/kazino-popolnenie-ot-50-rubley/",
+          "https://kaz100.com/pomoshch/",
+          "https://kaz100.com/bezopasnaya-igra/",
+          "https://kaz100.com/o-sajte/",
+          "https://kaz100.com/pravila/",
+          "https://kaz100.com/obrabotka-dannyh/"
+        ],
+        "dropped": [
           "https://kaz100.com/",
           "https://kaz100.com/pomoshch/",
           "https://kaz100.com/bezopasnaya-igra/",
@@ -6440,20 +6453,13 @@
           "https://kaz100.com/pravila/",
           "https://kaz100.com/obrabotka-dannyh/"
         ],
-        "missing": [
-          "https://kaz100.com/reyting-10-luchshih-onlayn-kazino/",
-          "https://kaz100.com/na-realnye-dengi/",
-          "https://kaz100.com/top-novyh-kazino/",
-          "https://kaz100.com/kazino-popolnenie-ot-50-rubley/"
-        ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-08T15:37:52.916Z",
         "titles": {
           "https://kaz100.com/": "Казино минимальный депозит 100 рублей: касса и условия 2026",
-          "https://kaz100.com/o-sajte/": "О справочнике Казино от 100 Рублей: кто пишет обзоры и как",
-          "https://kaz100.com/obrabotka-dannyh/": "Политика конфиденциальности Казино от 100 Рублей и cookie",
           "https://kaz100.com/pomoshch/": "Связаться с редакцией Казино от 100 Рублей: вопросы и правки",
-          "https://kaz100.com/pravila/": "Пользовательское соглашение сайта Казино от 100 Рублей"
+          "https://kaz100.com/o-sajte/": "О справочнике Казино от 100 Рублей: кто пишет обзоры и как",
+          "https://kaz100.com/pravila/": "Пользовательское соглашение сайта Казино от 100 Рублей",
+          "https://kaz100.com/obrabotka-dannyh/": "Политика конфиденциальности Казино от 100 Рублей и cookie"
         }
       },
       "google": {
