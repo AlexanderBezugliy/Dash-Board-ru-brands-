@@ -57,12 +57,12 @@ function YandexPages({ row }: { row: DomainCheck }) {
   const when = row.yandex.checkedAt ? new Date(row.yandex.checkedAt) : null
   const checked =
     when && !Number.isNaN(when.getTime())
-      ? when.toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })
+      ? when.toLocaleString("ru-RU", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })
       : "—"
   const seen = row.yandex.previousCheckedAt ? new Date(row.yandex.previousCheckedAt) : null
   const seenAt =
     seen && !Number.isNaN(seen.getTime())
-      ? seen.toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })
+      ? seen.toLocaleString("ru-RU", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })
       : checked
   const dropped = new Set(row.yandex.dropped)
   const fell = [

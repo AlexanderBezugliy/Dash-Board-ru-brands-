@@ -1,7 +1,11 @@
+import { execFile } from "node:child_process"
 import { readFile, rename, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
-import { fileURLToPath } from "node:url"
+import { promisify } from "node:util"
+import { fileURLToPath, pathToFileURL } from "node:url"
 import { droppedSince, searchYandexSite, yandexRecord } from "./yandex-serp.mjs"
+
+const git = promisify(execFile)
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 
@@ -85,14 +89,77 @@ function keepPrevious(previous, error, checkedAt) {
   return yandexRecord([], checkedAt, error)
 }
 
+export function orderByOldestCheck(domains, checkedAtByDomain) {
+  return [...domains].sort((left, right) => {
+    const leftAt = Date.parse(checkedAtByDomain.get(left) || "") || 0
+    const rightAt = Date.parse(checkedAtByDomain.get(right) || "") || 0
+    return leftAt - rightAt || left.localeCompare(right)
+  })
+}
+
+export function mergeYandexStatus(base, update) {
+  const incoming = new Map(
+    (update?.domains || [])
+      .filter((item) => item && typeof item.domain === "string" && item.yandex)
+      .map((item) => [normalizeDomain(item.domain), item.yandex]),
+  )
+  const domains = Array.isArray(base?.domains) ? base.domains : []
+  return {
+    ...(base || {}),
+    domains: domains.map((item) => {
+      const yandex = incoming.get(normalizeDomain(item?.domain))
+      return yandex ? { ...item, yandex } : item
+    }),
+  }
+}
+
+async function runGit(args) {
+  return git("git", args, { cwd: root, maxBuffer: 20 * 1024 * 1024 })
+}
+
+async function publishStatus(label) {
+  if (process.env.GITHUB_ACTIONS !== "true") return
+  const branch = process.env.GITHUB_REF_NAME || "main"
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      await runGit(["fetch", "origin", branch])
+      let base = null
+      try {
+        const shown = await runGit(["show", `origin/${branch}:data/status.json`])
+        base = JSON.parse(shown.stdout)
+      } catch {
+        base = null
+      }
+      const ours = JSON.parse(await readFile(join(root, "data", "status.json"), "utf8"))
+      const merged = base ? mergeYandexStatus(base, ours) : ours
+      const statusPath = join(root, "data", "status.json")
+      const temporary = `${statusPath}.tmp`
+      await writeFile(temporary, `${JSON.stringify(merged, null, 2)}\n`)
+      await rename(temporary, statusPath)
+      await runGit(["add", "data/status.json"])
+      try {
+        await runGit(["diff", "--cached", "--quiet"])
+        return
+      } catch (error) {
+        if (error?.code !== 1) throw error
+      }
+      await runGit(["commit", "-m", `Update Yandex index for ${label}`])
+      await runGit(["push", "origin", `HEAD:${branch}`])
+      console.log(`Опубликовано: ${label}`)
+      return
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "не опубликовано"
+      console.error(`Публикация ${label}, попытка ${attempt}: ${message}`)
+    }
+  }
+}
+
 async function main() {
   await loadEnvFile()
   const expectedRaw = JSON.parse(await readFile(join(root, "data", "yandex-pages.json"), "utf8"))
   const expectedByDomain = new Map(Object.entries(expectedRaw))
   const apiKey = process.env.BRIGHTDATA_API_KEY?.trim() ?? ""
   if (!apiKey) throw new Error("Нет BRIGHTDATA_API_KEY")
-  const domains = selectedDomains(await readDomains())
-  const checkedAt = new Date().toISOString()
   const statusPath = join(root, "data", "status.json")
   const raw = JSON.parse(await readFile(statusPath, "utf8"))
   if (!Array.isArray(raw?.domains)) throw new Error("В data/status.json нет domains.")
@@ -101,6 +168,14 @@ async function main() {
       .filter((item) => item && typeof item.domain === "string")
       .map((item) => [normalizeDomain(item.domain), item.yandex]),
   )
+  const explicit = process.argv.slice(2).some((item) => normalizeDomain(item))
+  let domains = selectedDomains(await readDomains())
+  if (!explicit) {
+    domains = orderByOldestCheck(
+      domains,
+      new Map([...previous].map(([domain, yandex]) => [domain, yandex?.checked_at || ""])),
+    )
+  }
 
   console.log(`Яндекс site: ${domains.length} ${domains.length === 1 ? domains[0] : "доменов"}`)
   let writeChain = Promise.resolve()
@@ -113,12 +188,14 @@ async function main() {
       const temporary = `${statusPath}.tmp`
       await writeFile(temporary, `${JSON.stringify(current, null, 2)}\n`)
       await rename(temporary, statusPath)
+      await publishStatus(domain)
     })
     return writeChain
   }
   async function checkOne(domain) {
     try {
       const result = await searchYandexSite(domain, { apiKey })
+      const checkedAt = new Date().toISOString()
       const found = result.pages.map((page) => page.url)
       const record = yandexRecord(found, checkedAt, null, expectedUrls(expectedByDomain.get(domain)))
       const prev = previous.get(domain)
@@ -135,14 +212,14 @@ async function main() {
       }
       record.titles = titles
       console.log(
-        `Яндекс ${domain}: ${record.indexed}/${record.total}, нет ${record.missing.length}, выпало ${record.dropped.length}`,
+        `Яндекс ${domain}: ${record.indexed}/${record.total}, нет ${record.missing.length}, выпало ${record.dropped.length}, проверка ${checkedAt}`,
       )
       await saveDomain(domain, record)
       return record
     } catch (error) {
       const message = error instanceof Error ? error.message : "Bright Data не ответил"
       console.error(`Яндекс ${domain}: ${message}`)
-      const record = keepPrevious(previous.get(domain), message, checkedAt)
+      const record = keepPrevious(previous.get(domain), message, new Date().toISOString())
       await saveDomain(domain, record)
       return record
     }
@@ -162,19 +239,23 @@ async function main() {
     found = found.map(([domain, record]) => [domain, byRetry.get(domain) || record])
   }
   const byDomain = new Map(found)
-  for (const item of raw.domains) {
+  const current = JSON.parse(await readFile(statusPath, "utf8"))
+  for (const item of current.domains || []) {
     const domain = normalizeDomain(item?.domain)
     if (byDomain.has(domain)) item.yandex = byDomain.get(domain)
   }
-
-  const temporary = join(root, "data", "status.json.tmp")
-  await writeFile(temporary, `${JSON.stringify(raw, null, 2)}\n`)
+  const temporary = `${statusPath}.tmp`
+  await writeFile(temporary, `${JSON.stringify(current, null, 2)}\n`)
   await rename(temporary, statusPath)
+  await publishStatus("итог")
   const homes = [...byDomain.values()].filter((item) => item.home === true).length
   console.log(`Записано ${byDomain.size}. Главная в выдаче у ${homes}.`)
 }
 
-main().catch((error) => {
-  console.error(error instanceof Error ? error.message : "Проверка Яндекса не выполнена.")
-  process.exitCode = 1
-})
+const isDirectRun = process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url
+if (isDirectRun) {
+  main().catch((error) => {
+    console.error(error instanceof Error ? error.message : "Проверка Яндекса не выполнена.")
+    process.exitCode = 1
+  })
+}
