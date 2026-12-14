@@ -2063,37 +2063,42 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-08T10:15:14.218Z",
+        "checked_at": "2026-12-14T12:07:43.894Z",
         "pages": [
           "https://topsloty.com/",
           "https://topsloty.com/megafon/",
           "https://topsloty.com/top-chestnyh/",
-          "https://topsloty.com/avtomaty-ot-50/",
           "https://topsloty.com/kontakty/",
-          "https://topsloty.com/otvetstvennaya-igra/",
+          "https://topsloty.com/otvetstvennaya-igra/"
+        ],
+        "missing": [
+          "https://topsloty.com/avtomaty-ot-50/",
+          "https://topsloty.com/spisok-na-dengi/",
           "https://topsloty.com/o-proekte/",
           "https://topsloty.com/pravila/",
           "https://topsloty.com/obrabotka-dannyh/"
         ],
-        "missing": [
-          "https://topsloty.com/spisok-na-dengi/"
+        "dropped": [
+          "https://topsloty.com/avtomaty-ot-50/",
+          "https://topsloty.com/o-proekte/",
+          "https://topsloty.com/pravila/",
+          "https://topsloty.com/obrabotka-dannyh/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-08T10:15:14.218Z",
         "titles": {
-          "https://topsloty.com/": "topsloty.com",
-          "https://topsloty.com/avtomaty-ot-50/": "Игровые автоматы от 50 руб: пополнение и вывод денег",
+          "https://topsloty.com/": "Игровые автоматы с моментальным выводом на карту — онлайн",
           "https://topsloty.com/kontakty/": "Связь с редакцией: контакты проекта и обратная связь",
           "https://topsloty.com/megafon/": "Казино пополнение с телефона мегафон: на андроид, 2026",
-          "https://topsloty.com/o-proekte/": "О проекте: кто пишет обзоры и как выбираем площадки",
-          "https://topsloty.com/obrabotka-dannyh/": "Политика обработки данных посетителей сайта обзоров",
+          "https://topsloty.com/top-chestnyh/": "ТОП честных казино онлайн — ТОП-10 без обмана в России",
           "https://topsloty.com/otvetstvennaya-igra/": "Осознанная игра: лимиты, паузы и самоисключение",
+          "https://topsloty.com/avtomaty-ot-50/": "Игровые автоматы от 50 руб: пополнение и вывод денег",
+          "https://topsloty.com/o-proekte/": "О проекте: кто пишет обзоры и как выбираем площадки",
           "https://topsloty.com/pravila/": "Условия использования сайта и его материалов",
-          "https://topsloty.com/top-chestnyh/": "ТОП честных казино онлайн — ТОП-10 без обмана в России"
+          "https://topsloty.com/obrabotka-dannyh/": "Политика обработки данных посетителей сайта обзоров"
         }
       },
       "google": {
