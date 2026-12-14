@@ -2627,33 +2627,40 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 5,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-08T11:34:45.535Z",
+        "checked_at": "2026-12-14T13:04:55.563Z",
         "pages": [
           "https://igradengi.com/",
-          "https://igradengi.com/reyting-kazino-onlayn-2026/",
           "https://igradengi.com/mobilnoe-kazino-na-dengi/",
           "https://igradengi.com/top-kazino-rf/",
-          "https://igradengi.com/vyvod-vtb/"
-        ],
-        "missing": [
+          "https://igradengi.com/vyvod-vtb/",
           "https://igradengi.com/kontakty/",
           "https://igradengi.com/bezopasnaya-igra/",
           "https://igradengi.com/o-sajte/",
           "https://igradengi.com/soglashenie/",
           "https://igradengi.com/konfidencialnost/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://igradengi.com/reyting-kazino-onlayn-2026/"
+        ],
+        "dropped": [
+          "https://igradengi.com/reyting-kazino-onlayn-2026/"
+        ],
+        "previous_checked_at": "2026-12-08T11:34:45.535Z",
         "titles": {
           "https://igradengi.com/": "Онлайн казино на реальные деньги: честное казино России 2026",
+          "https://igradengi.com/bezopasnaya-igra/": "Безопасная игра: лимиты депозитов, пауза и самоисключение",
+          "https://igradengi.com/konfidencialnost/": "Политика конфиденциальности: данные читателей, cookie и защита",
+          "https://igradengi.com/kontakty/": "Помощь и связь с редакцией: как написать на Казино на Реальные Деньги",
           "https://igradengi.com/mobilnoe-kazino-na-dengi/": "Мобильное казино на деньги: версия для ios и мобильного",
-          "https://igradengi.com/reyting-kazino-onlayn-2026/": "Рейтинг казино онлайн 2026: игровые автоматы и рублевых сайтов",
+          "https://igradengi.com/o-sajte/": "О компании Казино на Реальные Деньги: кто пишет обзоры и как",
+          "https://igradengi.com/soglashenie/": "Соглашение с читателем: правила пользования сайтом и обзорами",
           "https://igradengi.com/top-kazino-rf/": "ТОП казино рф: площадки, доступные на территории РФ",
-          "https://igradengi.com/vyvod-vtb/": "Казино с выводом на втб: МИР банк и реальные деньги"
+          "https://igradengi.com/vyvod-vtb/": "Казино с выводом на втб: МИР банк и реальные деньги",
+          "https://igradengi.com/reyting-kazino-onlayn-2026/": "Рейтинг казино онлайн 2026: игровые автоматы и рублевых сайтов"
         }
       },
       "google": {
