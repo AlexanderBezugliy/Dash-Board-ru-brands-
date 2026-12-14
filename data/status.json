@@ -6576,11 +6576,11 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-08T15:37:52.916Z",
+        "checked_at": "2026-12-14T14:44:00.687Z",
         "pages": [
           "https://topslotru.com/luchshie-mobilnye-kazino/",
           "https://topslotru.com/luchshie-sloty/",
-          "https://topslotru.com/pomoshch/",
+          "https://topslotru.com/luchshee-mobilnoe-kazino/",
           "https://topslotru.com/zashchita-igroka/",
           "https://topslotru.com/o-nas/",
           "https://topslotru.com/privacy/"
@@ -6588,18 +6588,20 @@
         "missing": [
           "https://topslotru.com/",
           "https://topslotru.com/top-kazino-otzyvy/",
-          "https://topslotru.com/luchshee-mobilnoe-kazino/",
+          "https://topslotru.com/pomoshch/",
           "https://topslotru.com/soglashenie/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topslotru.com/pomoshch/"
+        ],
+        "previous_checked_at": "2026-12-08T15:37:52.916Z",
         "titles": {
           "https://topslotru.com/luchshie-mobilnye-kazino/": "Мобильные казино онлайн: пополнение, новые и честные",
           "https://topslotru.com/luchshie-sloty/": "Лучшие слоты 2026: игровые автоматы на сайтах казино",
           "https://topslotru.com/o-nas/": "О ресурсе ТОП Лучших Слотов: как готовятся обзоры",
-          "https://topslotru.com/pomoshch/": "Связаться с ТОП Лучших Слотов: вопросы и замечания",
           "https://topslotru.com/privacy/": "Политика конфиденциальности сайта: данные и cookie",
-          "https://topslotru.com/zashchita-igroka/": "Разумная игра на слотах: лимиты, перерывы, поддержка"
+          "https://topslotru.com/zashchita-igroka/": "Разумная игра на слотах: лимиты, перерывы, поддержка",
+          "https://topslotru.com/pomoshch/": "Связаться с ТОП Лучших Слотов: вопросы и замечания"
         }
       },
       "google": {
