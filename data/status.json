@@ -6001,28 +6001,35 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 5,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-08T15:37:52.916Z",
+        "checked_at": "2026-12-14T14:21:42.425Z",
         "pages": [
-          "https://godnykazik.com/reyting-litsenzionnyh-kazino/",
-          "https://godnykazik.com/svyaz/",
-          "https://godnykazik.com/usloviya-ispolzovaniya/"
-        ],
-        "missing": [
           "https://godnykazik.com/",
           "https://godnykazik.com/top-onlayn-kazino/",
-          "https://godnykazik.com/na-realnye-dengi-na-kartu/",
-          "https://godnykazik.com/luchshie-mobilnye-kazino/",
-          "https://godnykazik.com/otvetstvennaya-igra/",
+          "https://godnykazik.com/svyaz/",
           "https://godnykazik.com/o-proekte/",
           "https://godnykazik.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://godnykazik.com/na-realnye-dengi-na-kartu/",
+          "https://godnykazik.com/luchshie-mobilnye-kazino/",
+          "https://godnykazik.com/reyting-litsenzionnyh-kazino/",
+          "https://godnykazik.com/otvetstvennaya-igra/",
+          "https://godnykazik.com/usloviya-ispolzovaniya/"
+        ],
+        "dropped": [
+          "https://godnykazik.com/reyting-litsenzionnyh-kazino/",
+          "https://godnykazik.com/usloviya-ispolzovaniya/"
+        ],
+        "previous_checked_at": "2026-12-08T15:37:52.916Z",
         "titles": {
+          "https://godnykazik.com/": "Самые надежные онлайн казино 2026 на рубли: ТОП проверенных",
+          "https://godnykazik.com/o-proekte/": "О справочнике Самые Надежные Казино: кто и как пишет обзоры",
+          "https://godnykazik.com/politika-konfidencialnosti/": "Политика конфиденциальности сайта: данные посетителей, cookie",
+          "https://godnykazik.com/svyaz/": "Контакты редакции Самых Надежных Казино: вопросы и правки",
           "https://godnykazik.com/reyting-litsenzionnyh-kazino/": "Рейтинг лицензионных казино: ТОП лучших лицензированных",
           "https://godnykazik.com/usloviya-ispolzovaniya/": "Соглашение посетителя Самых Надежных Казино: правила сайта"
         }
