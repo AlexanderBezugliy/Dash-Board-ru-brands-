@@ -2488,11 +2488,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-08T11:34:45.535Z",
+        "checked_at": "2026-12-14T13:06:58.264Z",
         "pages": [
           "https://nadengirf.com/",
           "https://nadengirf.com/na-realnye-dengi/",
@@ -2500,24 +2500,26 @@
           "https://nadengirf.com/pomoshch/",
           "https://nadengirf.com/zashchita-igroka/",
           "https://nadengirf.com/o-proekte/",
-          "https://nadengirf.com/usloviya/",
           "https://nadengirf.com/zashchita-dannyh/"
         ],
         "missing": [
           "https://nadengirf.com/top-2026/",
-          "https://nadengirf.com/vyvod-alfa/"
+          "https://nadengirf.com/vyvod-alfa/",
+          "https://nadengirf.com/usloviya/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://nadengirf.com/usloviya/"
+        ],
+        "previous_checked_at": "2026-12-08T11:34:45.535Z",
         "titles": {
           "https://nadengirf.com/": "Рейтинг казино на деньги для игры: проверенные и популярные 2026",
           "https://nadengirf.com/na-realnye-dengi/": "Игровые автоматы онлайн на деньги: самые популярные слоты в рублях",
           "https://nadengirf.com/o-proekte/": "О проекте: кто ведёт рейтинг и зачем он нужен",
           "https://nadengirf.com/pomoshch/": "Контакты редакции: как связаться с проектом",
-          "https://nadengirf.com/usloviya/": "Условия использования сайта и его материалов",
           "https://nadengirf.com/vyvod-visa/": "Казино с выводом на карту виза: высокие лимиты в России",
           "https://nadengirf.com/zashchita-dannyh/": "Политика конфиденциальности: как используются данные",
-          "https://nadengirf.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь"
+          "https://nadengirf.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://nadengirf.com/usloviya/": "Условия использования сайта и его материалов"
         }
       },
       "google": {
