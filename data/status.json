@@ -3865,7 +3865,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-14T13:42:43.610Z",
+        "checked_at": "2026-12-15T01:45:41.430Z",
         "pages": [
           "https://slotzoneru.com/",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/",
@@ -3880,20 +3880,16 @@
           "https://slotzoneru.com/igra-bez-riska/",
           "https://slotzoneru.com/obrabotka-dannyh/"
         ],
-        "dropped": [
-          "https://slotzoneru.com/igra-bez-riska/",
-          "https://slotzoneru.com/obrabotka-dannyh/"
-        ],
-        "previous_checked_at": "2026-12-08T11:34:45.535Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://slotzoneru.com/": "Игровые автоматы играть онлайн: новые слоты и лучшие игры 2026",
           "https://slotzoneru.com/igrat-na-realnye-dengi/": "Казино онлайн играть на реальные деньги: рубли и слоты",
           "https://slotzoneru.com/pomoshch/": "Игровые Автоматы: как связаться с редакцией справочника",
           "https://slotzoneru.com/redakciya/": "О справочнике Игровые Автоматы: принципы редакции и обзоров",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/": "Рейтинг мобильных казино по выплатам и отзывам на рубли 2026",
-          "https://slotzoneru.com/soglashenie/": "Условия использования сайта Игровые Автоматы и его обзоров",
           "https://slotzoneru.com/samoe-chestnoe-kazino/": "Самое честное казино онлайн: какое выбрать в 2026 году",
-          "https://slotzoneru.com/obrabotka-dannyh/": "Приватность читателей: какие данные собирает этот справочник"
+          "https://slotzoneru.com/soglashenie/": "Условия использования сайта Игровые Автоматы и его обзоров"
         }
       },
       "google": {
