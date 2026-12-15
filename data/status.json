@@ -2764,7 +2764,7 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T12:22:07.485Z",
+        "checked_at": "2026-12-15T00:33:54.692Z",
         "pages": [
           "https://avtomaty777ru.com/pomoshch/",
           "https://avtomaty777ru.com/otvetstvennaya-igra/",
@@ -2779,17 +2779,14 @@
           "https://avtomaty777ru.com/mobilnye-kazino/",
           "https://avtomaty777ru.com/luchshee-kazino-na-dengi/"
         ],
-        "dropped": [
-          "https://avtomaty777ru.com/"
-        ],
-        "previous_checked_at": "2026-12-08T11:34:45.535Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://avtomaty777ru.com/o-nas/": "О справочнике Автоматы 777: чем занимается редакция",
           "https://avtomaty777ru.com/otvetstvennaya-igra/": "Игра без риска: лимиты, паузы и поддержка для игроков",
           "https://avtomaty777ru.com/politika-konfidencialnosti/": "Автоматы 777: как мы храним и защищаем данные посетителей",
           "https://avtomaty777ru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта Автоматы 777",
-          "https://avtomaty777ru.com/pomoshch/": "Автоматы 777: как написать в редакцию и задать вопрос",
-          "https://avtomaty777ru.com/": "Игровые автоматы 777 для андроид: приложение и вывод денег"
+          "https://avtomaty777ru.com/pomoshch/": "Автоматы 777: как написать в редакцию и задать вопрос"
         }
       },
       "google": {
