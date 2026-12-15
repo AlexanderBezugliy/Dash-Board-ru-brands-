@@ -12328,12 +12328,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T16:26:08.354Z",
-        "pages": [],
+        "checked_at": "2026-12-15T04:40:36.688Z",
+        "pages": [
+          "https://topcasinorub.com/o-sajte/"
+        ],
         "missing": [
           "https://topcasinorub.com/",
           "https://topcasinorub.com/kazino-na-realnye-dengi/",
@@ -12342,13 +12344,14 @@
           "https://topcasinorub.com/igrovye-avtomaty-igrat/",
           "https://topcasinorub.com/pomoshch/",
           "https://topcasinorub.com/otvetstvennaya-igra/",
-          "https://topcasinorub.com/o-sajte/",
           "https://topcasinorub.com/soglashenie/",
           "https://topcasinorub.com/konfidencialnost/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://topcasinorub.com/o-sajte/": "О нас — кто ведёт сайт и зачем нужен этот справочник"
+        }
       },
       "google": {
         "indexed": null,
