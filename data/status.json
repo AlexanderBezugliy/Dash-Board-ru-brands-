@@ -14760,12 +14760,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T14:44:57.203Z",
-        "pages": [],
+        "checked_at": "2026-12-15T03:00:35.564Z",
+        "pages": [
+          "https://avtomaty-top.com/o-nas/"
+        ],
         "missing": [
           "https://avtomaty-top.com/",
           "https://avtomaty-top.com/spisok-luchshih/",
@@ -14774,13 +14776,14 @@
           "https://avtomaty-top.com/mobilnye-kazino/",
           "https://avtomaty-top.com/obratnaya-svyaz/",
           "https://avtomaty-top.com/otvetstvennaya-igra/",
-          "https://avtomaty-top.com/o-nas/",
           "https://avtomaty-top.com/soglashenie/",
           "https://avtomaty-top.com/zashchita-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://avtomaty-top.com/o-nas/": "О нас: чем занимается сайт и кто стоит за компанией"
+        }
       },
       "google": {
         "indexed": null,
