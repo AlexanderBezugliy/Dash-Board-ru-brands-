@@ -383,7 +383,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-14T16:46:49.592Z",
+        "checked_at": "2026-12-15T05:21:45.733Z",
         "pages": [
           "https://obzorcaz.com/",
           "https://obzorcaz.com/kriptokazino/",
@@ -398,10 +398,8 @@
           "https://obzorcaz.com/vyvod-na-kartu/",
           "https://obzorcaz.com/popolnenie-s-telefona/"
         ],
-        "dropped": [
-          "https://obzorcaz.com/popolnenie-s-telefona/"
-        ],
-        "previous_checked_at": "2026-12-14T09:16:40.568Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://obzorcaz.com/": "Рейтинг лучших казино на реальные деньги 2026",
           "https://obzorcaz.com/kriptokazino/": "Крипто казино: играть без верификации, рейтинг 2026",
@@ -410,8 +408,7 @@
           "https://obzorcaz.com/politika-konfidencialnosti/": "Как проект обращается с вашими данными и cookies",
           "https://obzorcaz.com/pravila/": "Пользовательское соглашение — правила работы с сайтом",
           "https://obzorcaz.com/zashchita-igroka/": "Безопасная игра: лимиты, пауза и самоисключение",
-          "https://obzorcaz.com/svyaz/": "Связаться с редакцией — контакты и обратная связь",
-          "https://obzorcaz.com/popolnenie-s-telefona/": "Казино пополнение с телефона 2026: с баланса, СМС"
+          "https://obzorcaz.com/svyaz/": "Связаться с редакцией — контакты и обратная связь"
         }
       },
       "google": {
