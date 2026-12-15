@@ -5387,14 +5387,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-14T13:59:31.460Z",
+        "checked_at": "2026-12-15T02:02:25.838Z",
         "pages": [
           "https://topcazrank.com/",
           "https://topcazrank.com/layv-kazino/",
+          "https://topcazrank.com/igra-bez-riska/",
+          "https://topcazrank.com/o-nas/",
           "https://topcazrank.com/zashchita-dannyh/"
         ],
         "missing": [
@@ -5402,15 +5404,15 @@
           "https://topcazrank.com/spisok-luchshih/",
           "https://topcazrank.com/vyvod-ot-100-rubley/",
           "https://topcazrank.com/napisat-nam/",
-          "https://topcazrank.com/igra-bez-riska/",
-          "https://topcazrank.com/o-nas/",
           "https://topcazrank.com/usloviya-ispolzovaniya/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://topcazrank.com/": "topcazrank.com",
+          "https://topcazrank.com/": "Самые популярные онлайн казино 2026: игры на деньги и рубли",
+          "https://topcazrank.com/igra-bez-riska/": "Осознанная игра: лимиты, самоисключение и поддержка игроку",
           "https://topcazrank.com/layv-kazino/": "Лайв казино онлайн: дилер, блэкджек и баккара в 2026",
+          "https://topcazrank.com/o-nas/": "Редакция Самых Популярных Казино: принципы и методика обзоров",
           "https://topcazrank.com/zashchita-dannyh/": "Защита данных читателей: какие сведения сайт получает и хранит"
         }
       },
