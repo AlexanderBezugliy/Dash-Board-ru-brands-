@@ -13491,19 +13491,20 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T15:59:11.256Z",
-        "pages": [],
+        "checked_at": "2026-12-15T03:50:56.216Z",
+        "pages": [
+          "https://novyecasinotop.com/kontakty/"
+        ],
         "missing": [
           "https://novyecasinotop.com/",
           "https://novyecasinotop.com/reyting-internet-kazino/",
           "https://novyecasinotop.com/luchshie-sloty-na-dengi/",
           "https://novyecasinotop.com/samoe-chestnoe-kazino/",
           "https://novyecasinotop.com/ruletka/",
-          "https://novyecasinotop.com/kontakty/",
           "https://novyecasinotop.com/igra-bez-riska/",
           "https://novyecasinotop.com/o-kompanii/",
           "https://novyecasinotop.com/soglashenie/",
@@ -13511,7 +13512,9 @@
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://novyecasinotop.com/kontakty/": "Контакты редакции — как написать и получить ответ на вопрос"
+        }
       },
       "google": {
         "indexed": null,
