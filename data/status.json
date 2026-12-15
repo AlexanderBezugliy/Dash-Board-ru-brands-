@@ -11785,12 +11785,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T14:46:07.933Z",
-        "pages": [],
+        "checked_at": "2026-12-15T03:10:11.339Z",
+        "pages": [
+          "https://casino-rating-online.com/o-sajte/"
+        ],
         "missing": [
           "https://casino-rating-online.com/",
           "https://casino-rating-online.com/igrovye-avtomaty/",
@@ -11799,13 +11801,14 @@
           "https://casino-rating-online.com/novye-kazino-onlayn/",
           "https://casino-rating-online.com/obratnaya-svyaz/",
           "https://casino-rating-online.com/otvetstvennaya-igra/",
-          "https://casino-rating-online.com/o-sajte/",
           "https://casino-rating-online.com/pravila/",
           "https://casino-rating-online.com/obrabotka-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://casino-rating-online.com/o-sajte/": "О нас — кто ведёт сайт и зачем он нужен читателям"
+        }
       },
       "google": {
         "indexed": null,
