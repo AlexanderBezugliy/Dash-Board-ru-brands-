@@ -12446,13 +12446,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 2,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T16:00:48.711Z",
+        "checked_at": "2026-12-15T03:57:10.918Z",
         "pages": [
-          "https://proverkacasino.com/redakciya/"
+          "https://proverkacasino.com/redakciya/",
+          "https://proverkacasino.com/usloviya/"
         ],
         "missing": [
           "https://proverkacasino.com/",
@@ -12462,13 +12463,13 @@
           "https://proverkacasino.com/avtomaty-sber/",
           "https://proverkacasino.com/napisat-nam/",
           "https://proverkacasino.com/otvetstvennaya-igra/",
-          "https://proverkacasino.com/usloviya/",
           "https://proverkacasino.com/konfidencialnost/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://proverkacasino.com/redakciya/": "О нас — кто ведёт сайт и для чего он создан"
+          "https://proverkacasino.com/redakciya/": "О нас — кто ведёт сайт и для чего он создан",
+          "https://proverkacasino.com/usloviya/": "Условия использования сайта и пользовательское соглашение"
         }
       },
       "google": {
