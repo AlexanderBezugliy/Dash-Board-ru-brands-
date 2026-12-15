@@ -11226,12 +11226,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 14,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T16:30:26.192Z",
-        "pages": [],
+        "checked_at": "2026-12-15T04:54:50.710Z",
+        "pages": [
+          "https://volk-casino-online.com/kontakty/"
+        ],
         "missing": [
           "https://volk-casino-online.com/",
           "https://volk-casino-online.com/lichnyj-kabinet/",
@@ -11242,7 +11244,6 @@
           "https://volk-casino-online.com/rabochee-zerkalo/",
           "https://volk-casino-online.com/sposoby-oplaty/",
           "https://volk-casino-online.com/vyvod/",
-          "https://volk-casino-online.com/kontakty/",
           "https://volk-casino-online.com/otvetstvennaya-igra/",
           "https://volk-casino-online.com/o-sajte/",
           "https://volk-casino-online.com/usloviya/",
@@ -11250,7 +11251,9 @@
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://volk-casino-online.com/kontakty/": "Связаться с поддержкой Volk Casino: чат и почта 24/7"
+        }
       },
       "google": {
         "indexed": null,
