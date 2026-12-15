@@ -7359,15 +7359,31 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Bright Data: выдача без ссылок и без пустого результата",
-        "checked_at": "2026-12-14T17:13:45.004Z",
+        "indexed": 0,
+        "total": 14,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-15T05:33:11.060Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://iriscasino-hub.com/",
+          "https://iriscasino-hub.com/promo/",
+          "https://iriscasino-hub.com/skachat-apk/",
+          "https://iriscasino-hub.com/login/",
+          "https://iriscasino-hub.com/registraciya/",
+          "https://iriscasino-hub.com/igry/",
+          "https://iriscasino-hub.com/aktualnoe-zerkalo/",
+          "https://iriscasino-hub.com/depozit/",
+          "https://iriscasino-hub.com/platezhi/",
+          "https://iriscasino-hub.com/svyaz/",
+          "https://iriscasino-hub.com/bezopasnaya-igra/",
+          "https://iriscasino-hub.com/o-proekte/",
+          "https://iriscasino-hub.com/pravila/",
+          "https://iriscasino-hub.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
