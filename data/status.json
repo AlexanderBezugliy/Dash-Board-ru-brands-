@@ -12848,12 +12848,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T16:21:36.108Z",
-        "pages": [],
+        "checked_at": "2026-12-15T04:17:03.571Z",
+        "pages": [
+          "https://rucasinospisok.com/o-proekte/"
+        ],
         "missing": [
           "https://rucasinospisok.com/",
           "https://rucasinospisok.com/luchshie-avtomaty-na-dengi/",
@@ -12862,13 +12864,14 @@
           "https://rucasinospisok.com/mobilnoe-kazino-na-dengi/",
           "https://rucasinospisok.com/svyaz/",
           "https://rucasinospisok.com/kontrol-igry/",
-          "https://rucasinospisok.com/o-proekte/",
           "https://rucasinospisok.com/usloviya-ispolzovaniya/",
           "https://rucasinospisok.com/zashchita-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://rucasinospisok.com/o-proekte/": "О нас — кто ведёт сайт и зачем он нужен читателю"
+        }
       },
       "google": {
         "indexed": null,
