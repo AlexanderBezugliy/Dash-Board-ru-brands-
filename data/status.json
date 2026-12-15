@@ -6916,7 +6916,7 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T14:13:15.604Z",
+        "checked_at": "2026-12-15T02:40:47.350Z",
         "pages": [
           "https://casinotop10ru.com/obratnaya-svyaz/",
           "https://casinotop10ru.com/o-proekte/",
@@ -6931,18 +6931,13 @@
           "https://casinotop10ru.com/reyting-kazino-2026-goda/",
           "https://casinotop10ru.com/otvetstvennaya-igra/"
         ],
-        "dropped": [
-          "https://casinotop10ru.com/",
-          "https://casinotop10ru.com/otvetstvennaya-igra/"
-        ],
-        "previous_checked_at": "2026-12-08T15:37:52.916Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://casinotop10ru.com/konfidencialnost/": "Политика конфиденциальности ТОП 10 Казино: данные и cookie",
           "https://casinotop10ru.com/o-proekte/": "О справочнике ТОП 10 Казино: чем занимается редакция и как работает",
-          "https://casinotop10ru.com/usloviya/": "Условия пользования сайтом ТОП 10 Казино и его материалами",
           "https://casinotop10ru.com/obratnaya-svyaz/": "Написать в редакцию ТОП 10 Казино: вопросы, замечания, уточнения",
-          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России: обзор 2026",
-          "https://casinotop10ru.com/otvetstvennaya-igra/": "Игра под контролем: денежный лимит, перерывы и куда обратиться"
+          "https://casinotop10ru.com/usloviya/": "Условия пользования сайтом ТОП 10 Казино и его материалами"
         }
       },
       "google": {
