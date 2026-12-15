@@ -12719,14 +12719,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 2,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-14T16:23:37.212Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-15T04:28:52.307Z",
+        "pages": [
           "https://rucasinotop10.com/",
+          "https://rucasinotop10.com/obrabotka-dannyh/"
+        ],
+        "missing": [
           "https://rucasinotop10.com/chestnoe-kazino/",
           "https://rucasinotop10.com/luchshie-avtomaty-na-dengi/",
           "https://rucasinotop10.com/vyvod-sber/",
@@ -12734,12 +12736,14 @@
           "https://rucasinotop10.com/pomoshch/",
           "https://rucasinotop10.com/igra-bez-riska/",
           "https://rucasinotop10.com/o-proekte/",
-          "https://rucasinotop10.com/usloviya-ispolzovaniya/",
-          "https://rucasinotop10.com/obrabotka-dannyh/"
+          "https://rucasinotop10.com/usloviya-ispolzovaniya/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://rucasinotop10.com/": "ТОП 10 казино онлайн — рейтинг лучших интернет казино 2026",
+          "https://rucasinotop10.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie"
+        }
       },
       "google": {
         "indexed": null,
