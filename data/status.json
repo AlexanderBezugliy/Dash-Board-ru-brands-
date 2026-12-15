@@ -9855,19 +9855,20 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 14,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T16:08:35.577Z",
-        "pages": [],
+        "checked_at": "2026-12-15T04:02:31.794Z",
+        "pages": [
+          "https://riobetcasino-app.com/bonusy/"
+        ],
         "missing": [
           "https://riobetcasino-app.com/",
           "https://riobetcasino-app.com/app/",
           "https://riobetcasino-app.com/igrovye-avtomaty/",
           "https://riobetcasino-app.com/vhod/",
           "https://riobetcasino-app.com/kak-zaregistrirovatsya/",
-          "https://riobetcasino-app.com/bonusy/",
           "https://riobetcasino-app.com/stavki/",
           "https://riobetcasino-app.com/rabochee-zerkalo/",
           "https://riobetcasino-app.com/voprosy-i-otvety/",
@@ -9879,7 +9880,9 @@
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://riobetcasino-app.com/bonusy/": "Риобет Казино — бонусы и промокод на первый депозит"
+        }
       },
       "google": {
         "indexed": null,
