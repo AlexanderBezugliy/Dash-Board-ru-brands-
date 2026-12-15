@@ -4849,7 +4849,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-14T12:55:01.940Z",
+        "checked_at": "2026-12-15T00:48:55.108Z",
         "pages": [
           "https://casinorubli.com/"
         ],
@@ -4864,28 +4864,10 @@
           "https://casinorubli.com/soglashenie/",
           "https://casinorubli.com/obrabotka-dannyh/"
         ],
-        "dropped": [
-          "https://casinorubli.com/chestnye-onlayn-kazino/",
-          "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/",
-          "https://casinorubli.com/reyting-chestnyh-kazino/",
-          "https://casinorubli.com/top-onlayn-kazino/",
-          "https://casinorubli.com/obratnaya-svyaz/",
-          "https://casinorubli.com/otvetstvennaya-igra/",
-          "https://casinorubli.com/o-kompanii/",
-          "https://casinorubli.com/soglashenie/",
-          "https://casinorubli.com/obrabotka-dannyh/"
-        ],
-        "previous_checked_at": "2026-12-08T11:34:45.535Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
-          "https://casinorubli.com/": "Казино на рубли без паспорта: депозиты и вывод без обмана",
-          "https://casinorubli.com/chestnye-onlayn-kazino/": "Честные онлайн казино 2026: как выбрать с честной выплатой",
-          "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/": "Мобильное казино на деньги без паспорта и без верификации",
-          "https://casinorubli.com/reyting-chestnyh-kazino/": "Рейтинг честных казино России 2026: ТОП лучших по честности",
-          "https://casinorubli.com/top-onlayn-kazino/": "Рейтинг онлайн казино с хорошей репутацией и реальными отзывами",
-          "https://casinorubli.com/obratnaya-svyaz/": "Связаться с редакцией ТОП Казино без Паспорта: вопросы и правки",
-          "https://casinorubli.com/o-kompanii/": "О справочнике ТОП Казино без Паспорта и принципах его редакции",
-          "https://casinorubli.com/soglashenie/": "Пользовательское соглашение: порядок работы с материалами сайта",
-          "https://casinorubli.com/obrabotka-dannyh/": "Конфиденциальность посетителей: какие сведения сайт получает"
+          "https://casinorubli.com/": "Казино на рубли без паспорта: депозиты и вывод без обмана"
         }
       },
       "google": {
