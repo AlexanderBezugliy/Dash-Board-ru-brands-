@@ -10627,12 +10627,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 14,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T15:36:31.035Z",
-        "pages": [],
+        "checked_at": "2026-12-15T03:35:18.617Z",
+        "pages": [
+          "https://lya-casino-online.com/o-proekte/"
+        ],
         "missing": [
           "https://lya-casino-online.com/",
           "https://lya-casino-online.com/lichnyj-kabinet/",
@@ -10645,13 +10647,14 @@
           "https://lya-casino-online.com/voprosy-i-otvety/",
           "https://lya-casino-online.com/podderzhka/",
           "https://lya-casino-online.com/bezopasnaya-igra/",
-          "https://lya-casino-online.com/o-proekte/",
           "https://lya-casino-online.com/pravila/",
           "https://lya-casino-online.com/politika-konfidencialnosti/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://lya-casino-online.com/o-proekte/": "О площадке La Casino: каталог игр, касса и VIP-клуб"
+        }
       },
       "google": {
         "indexed": null,
