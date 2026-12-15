@@ -6639,7 +6639,7 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T14:08:20.588Z",
+        "checked_at": "2026-12-15T02:33:05.268Z",
         "pages": [
           "https://bestslotru.com/spisok-kazino-rossii/",
           "https://bestslotru.com/luchshee-na-realnye-dengi/",
@@ -6654,11 +6654,8 @@
           "https://bestslotru.com/reyting-luchshih-internet-kazino/",
           "https://bestslotru.com/o-kompanii/"
         ],
-        "dropped": [
-          "https://bestslotru.com/reyting-luchshih-internet-kazino/",
-          "https://bestslotru.com/o-kompanii/"
-        ],
-        "previous_checked_at": "2026-12-08T15:37:52.916Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://bestslotru.com/avtomaty-vyvod-vtb/": "Игровые автоматы с выводом на втб: на карту, без верификации",
           "https://bestslotru.com/luchshee-na-realnye-dengi/": "Лучшее казино на реальные деньги для новичков и мобильных",
@@ -6666,9 +6663,7 @@
           "https://bestslotru.com/pravila/": "Условия сайта Лучшие Онлайн Слоты: правила работы с обзорами",
           "https://bestslotru.com/privacy/": "Приватность на сайте Лучшие Онлайн Слоты: данные и cookie",
           "https://bestslotru.com/spisok-kazino-rossii/": "Список казино россии: что входит в перечень на 2026 год",
-          "https://bestslotru.com/svyaz/": "Как связаться с редакцией Лучших Онлайн Слотов: вопросы и правки",
-          "https://bestslotru.com/reyting-luchshih-internet-kazino/": "Рейтинг лучших интернет казино на деньги: ТОП 10 в 2026",
-          "https://bestslotru.com/o-kompanii/": "Справочник Лучшие Онлайн Слоты: кто пишет обзоры и как"
+          "https://bestslotru.com/svyaz/": "Как связаться с редакцией Лучших Онлайн Слотов: вопросы и правки"
         }
       },
       "google": {
