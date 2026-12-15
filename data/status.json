@@ -4297,13 +4297,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-14T12:35:17.058Z",
+        "checked_at": "2026-12-15T00:38:42.680Z",
         "pages": [
           "https://cashspinru.com/",
+          "https://cashspinru.com/na-realnye-dengi/",
           "https://cashspinru.com/luchshie-kazino-na-dengi/",
           "https://cashspinru.com/obratnaya-svyaz/",
           "https://cashspinru.com/igra-bez-riska/",
@@ -4312,23 +4313,20 @@
           "https://cashspinru.com/politika-konfidencialnosti/"
         ],
         "missing": [
-          "https://cashspinru.com/na-realnye-dengi/",
           "https://cashspinru.com/novoe-kazino/",
           "https://cashspinru.com/popolnenie-ot-200-po-kodu/"
         ],
-        "dropped": [
-          "https://cashspinru.com/na-realnye-dengi/"
-        ],
-        "previous_checked_at": "2026-12-08T11:34:45.535Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://cashspinru.com/": "Казино играть 2026: на рубли, для новичков и официальный сайт",
           "https://cashspinru.com/igra-bez-riska/": "Разумный подход к азарту: личный бюджет, паузы и где найти помощь",
           "https://cashspinru.com/luchshie-kazino-na-dengi/": "Лучшие казино онлайн на деньги: рубли, отзывы и вывод на карту",
+          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги: слоты на рубли без впн",
           "https://cashspinru.com/o-sajte/": "О проекте Казино Play: как работает независимая редакция",
           "https://cashspinru.com/obratnaya-svyaz/": "Связаться с редакцией Казино Play: вопросы, уточнения и правки",
-          "https://cashspinru.com/soglashenie/": "Соглашение для читателей: правила работы с материалами Казино Play",
           "https://cashspinru.com/politika-konfidencialnosti/": "Обработка данных на сайте: что фиксируется, cookie и защита",
-          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги: слоты на рубли без впн"
+          "https://cashspinru.com/soglashenie/": "Соглашение для читателей: правила работы с материалами Казино Play"
         }
       },
       "google": {
