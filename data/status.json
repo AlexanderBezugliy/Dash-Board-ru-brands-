@@ -3595,7 +3595,7 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-14T12:37:35.629Z",
+        "checked_at": "2026-12-15T00:40:05.220Z",
         "pages": [
           "https://casino100rub.com/napisat-nam/",
           "https://casino100rub.com/zashchita-igroka/",
@@ -3610,17 +3610,14 @@
           "https://casino100rub.com/top-2026/",
           "https://casino100rub.com/luchshie-sloty-na-dengi/"
         ],
-        "dropped": [
-          "https://casino100rub.com/"
-        ],
-        "previous_checked_at": "2026-12-08T11:34:45.535Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://casino100rub.com/napisat-nam/": "Связь с редакцией Автоматы от 100 Рублей: вопросы и отзывы",
+          "https://casino100rub.com/politika-konfidencialnosti/": "Политика конфиденциальности: данные посетителей и cookie",
           "https://casino100rub.com/redakciya/": "О ресурсе Автоматы от 100 Рублей: чем занимается редакция",
           "https://casino100rub.com/usloviya-ispolzovaniya/": "Условия пользования сайтом Автоматы от 100 Рублей",
-          "https://casino100rub.com/zashchita-igroka/": "Ответственная игра: бюджет, лимиты, пауза и куда обратиться",
-          "https://casino100rub.com/politika-konfidencialnosti/": "Политика конфиденциальности: данные посетителей и cookie",
-          "https://casino100rub.com/": "Игровые автоматы от 100 рублей: играть онлайн на деньги"
+          "https://casino100rub.com/zashchita-igroka/": "Ответственная игра: бюджет, лимиты, пауза и куда обратиться"
         }
       },
       "google": {
