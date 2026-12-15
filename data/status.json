@@ -942,7 +942,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-14T11:57:41.751Z",
+        "checked_at": "2026-12-15T00:13:03.920Z",
         "pages": [
           "https://legalcaz.com/",
           "https://legalcaz.com/legalnoe/",
@@ -957,19 +957,16 @@
           "https://legalcaz.com/top-2026/",
           "https://legalcaz.com/depozit-ot-100/"
         ],
-        "dropped": [
-          "https://legalcaz.com/bez-verifikatsii-vyvod/"
-        ],
-        "previous_checked_at": "2026-12-08T10:15:14.218Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://legalcaz.com/": "Казино с лицензией: рейтинг лицензионных онлайн 2026",
           "https://legalcaz.com/legalnoe/": "Легальное казино рейтинг: ТОП с лицензией и без обмана",
           "https://legalcaz.com/napisat-nam/": "Как связаться с редакцией Казино с Лицензией",
+          "https://legalcaz.com/o-sajte/": "О проекте Казино с Лицензией: зачем он нужен читателю",
           "https://legalcaz.com/obrabotka-dannyh/": "Политика конфиденциальности сайта Казино с Лицензией",
           "https://legalcaz.com/otvetstvennaya-igra/": "Игра без риска: лимиты, пауза и помощь игроку",
-          "https://legalcaz.com/usloviya-ispolzovaniya/": "Пользовательское соглашение сайта Казино с Лицензией",
-          "https://legalcaz.com/o-sajte/": "О проекте Казино с Лицензией: зачем он нужен читателю",
-          "https://legalcaz.com/bez-verifikatsii-vyvod/": "Казино без верификации и паспорта с выводом выигрышей"
+          "https://legalcaz.com/usloviya-ispolzovaniya/": "Пользовательское соглашение сайта Казино с Лицензией"
         }
       },
       "google": {
