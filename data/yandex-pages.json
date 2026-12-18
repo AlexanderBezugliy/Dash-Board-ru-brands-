@@ -1914,5 +1914,545 @@
       "https://newcasino-ru.com/usloviya-ispolzovaniya/",
       "https://newcasino-ru.com/obrabotka-dannyh/"
     ]
+  },
+  "reitingcasino.com": {
+    "home": [
+      "https://reitingcasino.com/"
+    ],
+    "pages": [
+      "https://reitingcasino.com/igrovye-avtomaty/",
+      "https://reitingcasino.com/bystryy-vyvod/",
+      "https://reitingcasino.com/mobilnoe-kazino/",
+      "https://reitingcasino.com/kazino-na-dengi/"
+    ],
+    "service": [
+      "https://reitingcasino.com/svyaz/",
+      "https://reitingcasino.com/kontrol-igry/",
+      "https://reitingcasino.com/o-proekte/",
+      "https://reitingcasino.com/soglashenie/",
+      "https://reitingcasino.com/konfidencialnost/"
+    ]
+  },
+  "cazrank-rf.com": {
+    "home": [
+      "https://cazrank-rf.com/"
+    ],
+    "pages": [
+      "https://cazrank-rf.com/avtomaty-s-vyvodom/",
+      "https://cazrank-rf.com/kazino-onlayn-na-dengi/",
+      "https://cazrank-rf.com/novye-kazino/",
+      "https://cazrank-rf.com/minimalnyy-depozit/"
+    ],
+    "service": [
+      "https://cazrank-rf.com/svyaz/",
+      "https://cazrank-rf.com/igra-bez-riska/",
+      "https://cazrank-rf.com/o-nas/",
+      "https://cazrank-rf.com/usloviya-ispolzovaniya/",
+      "https://cazrank-rf.com/obrabotka-dannyh/"
+    ]
+  },
+  "casino-reiting.com": {
+    "home": [
+      "https://casino-reiting.com/"
+    ],
+    "pages": [
+      "https://casino-reiting.com/avtomaty-na-dengi/",
+      "https://casino-reiting.com/bonus-kazino/",
+      "https://casino-reiting.com/vyvod-na-sber/",
+      "https://casino-reiting.com/kazino-igrat/"
+    ],
+    "service": [
+      "https://casino-reiting.com/napisat-nam/",
+      "https://casino-reiting.com/igra-bez-riska/",
+      "https://casino-reiting.com/redakciya/",
+      "https://casino-reiting.com/usloviya/",
+      "https://casino-reiting.com/zashchita-dannyh/"
+    ]
+  },
+  "top10-kazino.com": {
+    "home": [
+      "https://top10-kazino.com/"
+    ],
+    "pages": [
+      "https://top10-kazino.com/momentalnyy-vyvod/",
+      "https://top10-kazino.com/novye-kazino-2027/",
+      "https://top10-kazino.com/popolnenie-tinkoff/",
+      "https://top10-kazino.com/mobilnoe-kazino/"
+    ],
+    "service": [
+      "https://top10-kazino.com/pomoshch/",
+      "https://top10-kazino.com/otvetstvennaya-igra/",
+      "https://top10-kazino.com/o-nas/",
+      "https://top10-kazino.com/polzovatelskoe-soglashenie/",
+      "https://top10-kazino.com/privacy/"
+    ]
+  },
+  "top10cazlist.com": {
+    "home": [
+      "https://top10cazlist.com/"
+    ],
+    "pages": [
+      "https://top10cazlist.com/luchshie-avtomaty/",
+      "https://top10cazlist.com/reyting-na-dengi/",
+      "https://top10cazlist.com/bez-pasporta/",
+      "https://top10cazlist.com/popolnenie-s-telefona/"
+    ],
+    "service": [
+      "https://top10cazlist.com/kontakty/",
+      "https://top10cazlist.com/otvetstvennaya-igra/",
+      "https://top10cazlist.com/o-proekte/",
+      "https://top10cazlist.com/usloviya-ispolzovaniya/",
+      "https://top10cazlist.com/politika-konfidencialnosti/"
+    ]
+  },
+  "top10caz-ru.com": {
+    "home": [
+      "https://top10caz-ru.com/"
+    ],
+    "pages": [
+      "https://top10caz-ru.com/avtomaty-igrat/",
+      "https://top10caz-ru.com/oplata-megafon/",
+      "https://top10caz-ru.com/depozit-100/",
+      "https://top10caz-ru.com/novye-kazino/"
+    ],
+    "service": [
+      "https://top10caz-ru.com/pomoshch/",
+      "https://top10caz-ru.com/igra-bez-riska/",
+      "https://top10caz-ru.com/o-kompanii/",
+      "https://top10caz-ru.com/pravila/",
+      "https://top10caz-ru.com/obrabotka-dannyh/"
+    ]
+  },
+  "luchshie-cazino.com": {
+    "home": [
+      "https://luchshie-cazino.com/"
+    ],
+    "pages": [
+      "https://luchshie-cazino.com/luchshie-sloty/",
+      "https://luchshie-cazino.com/kripto-kazino/",
+      "https://luchshie-cazino.com/ruletka/",
+      "https://luchshie-cazino.com/luchshee-na-telefon/"
+    ],
+    "service": [
+      "https://luchshie-cazino.com/obratnaya-svyaz/",
+      "https://luchshie-cazino.com/zashchita-igroka/",
+      "https://luchshie-cazino.com/o-kompanii/",
+      "https://luchshie-cazino.com/soglashenie/",
+      "https://luchshie-cazino.com/konfidencialnost/"
+    ]
+  },
+  "bestcasino-rf.com": {
+    "home": [
+      "https://bestcasino-rf.com/"
+    ],
+    "pages": [
+      "https://bestcasino-rf.com/igrovye-avtomaty/",
+      "https://bestcasino-rf.com/kazino-s-vyvodom/",
+      "https://bestcasino-rf.com/novye-kazino/",
+      "https://bestcasino-rf.com/popolnenie-mts/"
+    ],
+    "service": [
+      "https://bestcasino-rf.com/kontakty/",
+      "https://bestcasino-rf.com/bezopasnaya-igra/",
+      "https://bestcasino-rf.com/o-nas/",
+      "https://bestcasino-rf.com/usloviya-ispolzovaniya/",
+      "https://bestcasino-rf.com/politika-konfidencialnosti/"
+    ]
+  },
+  "nadengi-casino.com": {
+    "home": [
+      "https://nadengi-casino.com/"
+    ],
+    "pages": [
+      "https://nadengi-casino.com/top-kazino/",
+      "https://nadengi-casino.com/avtomaty-na-realnye-dengi/",
+      "https://nadengi-casino.com/bonus-kazino/",
+      "https://nadengi-casino.com/luchshee-na-telefon/"
+    ],
+    "service": [
+      "https://nadengi-casino.com/kontakty/",
+      "https://nadengi-casino.com/zashchita-igroka/",
+      "https://nadengi-casino.com/o-kompanii/",
+      "https://nadengi-casino.com/usloviya/",
+      "https://nadengi-casino.com/zashchita-dannyh/"
+    ]
+  },
+  "topcasino-rf.com": {
+    "home": [
+      "https://topcasino-rf.com/"
+    ],
+    "pages": [
+      "https://topcasino-rf.com/vyvod-na-kartu/",
+      "https://topcasino-rf.com/popolnenie-mir/",
+      "https://topcasino-rf.com/kazino-igrat/",
+      "https://topcasino-rf.com/bitkoin-kazino/"
+    ],
+    "service": [
+      "https://topcasino-rf.com/kontakty/",
+      "https://topcasino-rf.com/igra-bez-riska/",
+      "https://topcasino-rf.com/o-nas/",
+      "https://topcasino-rf.com/usloviya-ispolzovaniya/",
+      "https://topcasino-rf.com/privacy/"
+    ]
+  },
+  "topcasino-ru.com": {
+    "home": [
+      "https://topcasino-ru.com/"
+    ],
+    "pages": [
+      "https://topcasino-ru.com/reyting-avtomatov/",
+      "https://topcasino-ru.com/momentalnyy-vyvod/",
+      "https://topcasino-ru.com/bez-pasporta/",
+      "https://topcasino-ru.com/luchshee-na-telefon/"
+    ],
+    "service": [
+      "https://topcasino-ru.com/obratnaya-svyaz/",
+      "https://topcasino-ru.com/igra-bez-riska/",
+      "https://topcasino-ru.com/o-kompanii/",
+      "https://topcasino-ru.com/pravila/",
+      "https://topcasino-ru.com/obrabotka-dannyh/"
+    ]
+  },
+  "casinotop-ru.com": {
+    "home": [
+      "https://casinotop-ru.com/"
+    ],
+    "pages": [
+      "https://casinotop-ru.com/avtomaty-s-vyvodom/",
+      "https://casinotop-ru.com/realnye-dengi/",
+      "https://casinotop-ru.com/novye-kazino/",
+      "https://casinotop-ru.com/depozit-100/"
+    ],
+    "service": [
+      "https://casinotop-ru.com/obratnaya-svyaz/",
+      "https://casinotop-ru.com/igra-bez-riska/",
+      "https://casinotop-ru.com/o-sajte/",
+      "https://casinotop-ru.com/polzovatelskoe-soglashenie/",
+      "https://casinotop-ru.com/konfidencialnost/"
+    ]
+  },
+  "vivod-casino.com": {
+    "home": [
+      "https://vivod-casino.com/"
+    ],
+    "pages": [
+      "https://vivod-casino.com/reyting-kazino/",
+      "https://vivod-casino.com/avtomaty-za-registraciyu/",
+      "https://vivod-casino.com/avtomaty-sberbank/",
+      "https://vivod-casino.com/bonus-za-registraciyu/"
+    ],
+    "service": [
+      "https://vivod-casino.com/napisat-nam/",
+      "https://vivod-casino.com/bezopasnaya-igra/",
+      "https://vivod-casino.com/o-kompanii/",
+      "https://vivod-casino.com/polzovatelskoe-soglashenie/",
+      "https://vivod-casino.com/privacy/"
+    ]
+  },
+  "fastcaz-ru.com": {
+    "home": [
+      "https://fastcaz-ru.com/"
+    ],
+    "pages": [
+      "https://fastcaz-ru.com/reyting-kazino/",
+      "https://fastcaz-ru.com/oplata-megafon/",
+      "https://fastcaz-ru.com/novye-kazino/",
+      "https://fastcaz-ru.com/luchshee-na-telefon/"
+    ],
+    "service": [
+      "https://fastcaz-ru.com/svyaz/",
+      "https://fastcaz-ru.com/otvetstvennaya-igra/",
+      "https://fastcaz-ru.com/redakciya/",
+      "https://fastcaz-ru.com/usloviya-ispolzovaniya/",
+      "https://fastcaz-ru.com/zashchita-dannyh/"
+    ]
+  },
+  "topcasino-2027.com": {
+    "home": [
+      "https://topcasino-2027.com/"
+    ],
+    "pages": [
+      "https://topcasino-2027.com/luchshie-sloty/",
+      "https://topcasino-2027.com/reyting-na-dengi/",
+      "https://topcasino-2027.com/bez-pasporta/",
+      "https://topcasino-2027.com/popolnenie-sms/"
+    ],
+    "service": [
+      "https://topcasino-2027.com/obratnaya-svyaz/",
+      "https://topcasino-2027.com/bezopasnaya-igra/",
+      "https://topcasino-2027.com/o-nas/",
+      "https://topcasino-2027.com/usloviya-ispolzovaniya/",
+      "https://topcasino-2027.com/privacy/"
+    ]
+  },
+  "bestcasino-ru.com": {
+    "home": [
+      "https://bestcasino-ru.com/"
+    ],
+    "pages": [
+      "https://bestcasino-ru.com/reyting-avtomatov/",
+      "https://bestcasino-ru.com/popolnenie-megafon/",
+      "https://bestcasino-ru.com/depozit-50/",
+      "https://bestcasino-ru.com/realnye-dengi/"
+    ],
+    "service": [
+      "https://bestcasino-ru.com/obratnaya-svyaz/",
+      "https://bestcasino-ru.com/bezopasnaya-igra/",
+      "https://bestcasino-ru.com/o-kompanii/",
+      "https://bestcasino-ru.com/usloviya/",
+      "https://bestcasino-ru.com/politika-konfidencialnosti/"
+    ]
+  },
+  "na-dengi-casino.com": {
+    "home": [
+      "https://na-dengi-casino.com/"
+    ],
+    "pages": [
+      "https://na-dengi-casino.com/top-kazino/",
+      "https://na-dengi-casino.com/vyvod-na-sber/",
+      "https://na-dengi-casino.com/minimalnyy-depozit/",
+      "https://na-dengi-casino.com/mobilnoe-kazino/"
+    ],
+    "service": [
+      "https://na-dengi-casino.com/svyaz/",
+      "https://na-dengi-casino.com/igra-bez-riska/",
+      "https://na-dengi-casino.com/redakciya/",
+      "https://na-dengi-casino.com/soglashenie/",
+      "https://na-dengi-casino.com/zashchita-dannyh/"
+    ]
+  },
+  "top-na-dengi.com": {
+    "home": [
+      "https://top-na-dengi.com/"
+    ],
+    "pages": [
+      "https://top-na-dengi.com/luchshie-sloty/",
+      "https://top-na-dengi.com/top-kazino/",
+      "https://top-na-dengi.com/vyvod-na-kartu/",
+      "https://top-na-dengi.com/popolnenie-mts/"
+    ],
+    "service": [
+      "https://top-na-dengi.com/kontakty/",
+      "https://top-na-dengi.com/igra-bez-riska/",
+      "https://top-na-dengi.com/o-sajte/",
+      "https://top-na-dengi.com/usloviya/",
+      "https://top-na-dengi.com/obrabotka-dannyh/"
+    ]
+  },
+  "nadengitop.com": {
+    "home": [
+      "https://nadengitop.com/"
+    ],
+    "pages": [
+      "https://nadengitop.com/luchshie-sloty/",
+      "https://nadengitop.com/reyting-luchshih/",
+      "https://nadengitop.com/luchshee-na-telefon/",
+      "https://nadengitop.com/bonus-kazino/"
+    ],
+    "service": [
+      "https://nadengitop.com/obratnaya-svyaz/",
+      "https://nadengitop.com/zashchita-igroka/",
+      "https://nadengitop.com/o-kompanii/",
+      "https://nadengitop.com/polzovatelskoe-soglashenie/",
+      "https://nadengitop.com/zashchita-dannyh/"
+    ]
+  },
+  "ratingcasino-rf.com": {
+    "home": [
+      "https://ratingcasino-rf.com/"
+    ],
+    "pages": [
+      "https://ratingcasino-rf.com/luchshie-sloty/",
+      "https://ratingcasino-rf.com/minimalnyy-depozit/",
+      "https://ratingcasino-rf.com/populyarnye-kazino/",
+      "https://ratingcasino-rf.com/po-vyplatam/"
+    ],
+    "service": [
+      "https://ratingcasino-rf.com/obratnaya-svyaz/",
+      "https://ratingcasino-rf.com/kontrol-igry/",
+      "https://ratingcasino-rf.com/redakciya/",
+      "https://ratingcasino-rf.com/usloviya/",
+      "https://ratingcasino-rf.com/konfidencialnost/"
+    ]
+  },
+  "mindep-casino.com": {
+    "home": [
+      "https://mindep-casino.com/"
+    ],
+    "pages": [
+      "https://mindep-casino.com/avtomaty-na-realnye-s-vyvodom/",
+      "https://mindep-casino.com/bez-pasporta/",
+      "https://mindep-casino.com/mobilnoe-kazino-na-dengi/",
+      "https://mindep-casino.com/spisok-kazino/"
+    ],
+    "service": [
+      "https://mindep-casino.com/svyaz/",
+      "https://mindep-casino.com/bezopasnaya-igra/",
+      "https://mindep-casino.com/redakciya/",
+      "https://mindep-casino.com/usloviya/",
+      "https://mindep-casino.com/politika-konfidencialnosti/"
+    ]
+  },
+  "casinomindep.com": {
+    "home": [
+      "https://casinomindep.com/"
+    ],
+    "pages": [
+      "https://casinomindep.com/sloty-na-realnye-dengi/",
+      "https://casinomindep.com/top-kazino-na-dengi/",
+      "https://casinomindep.com/novye-kazino/",
+      "https://casinomindep.com/s-litsenziey/"
+    ],
+    "service": [
+      "https://casinomindep.com/napisat-nam/",
+      "https://casinomindep.com/otvetstvennaya-igra/",
+      "https://casinomindep.com/o-nas/",
+      "https://casinomindep.com/usloviya/",
+      "https://casinomindep.com/politika-konfidencialnosti/"
+    ]
+  },
+  "casino-top-ru.com": {
+    "home": [
+      "https://casino-top-ru.com/"
+    ],
+    "pages": [
+      "https://casino-top-ru.com/popolnenie-sms/",
+      "https://casino-top-ru.com/kazino-sberbank/",
+      "https://casino-top-ru.com/top-kazino/",
+      "https://casino-top-ru.com/reyting-na-realnye-dengi/"
+    ],
+    "service": [
+      "https://casino-top-ru.com/svyaz/",
+      "https://casino-top-ru.com/otvetstvennaya-igra/",
+      "https://casino-top-ru.com/o-nas/",
+      "https://casino-top-ru.com/pravila/",
+      "https://casino-top-ru.com/obrabotka-dannyh/"
+    ]
+  },
+  "nadengicasino-rf.com": {
+    "home": [
+      "https://nadengicasino-rf.com/"
+    ],
+    "pages": [
+      "https://nadengicasino-rf.com/luchshie-avtomaty/",
+      "https://nadengicasino-rf.com/novye-kazino/",
+      "https://nadengicasino-rf.com/mobilnoe-kazino/",
+      "https://nadengicasino-rf.com/vyvod-tinkoff/"
+    ],
+    "service": [
+      "https://nadengicasino-rf.com/pomoshch/",
+      "https://nadengicasino-rf.com/bezopasnaya-igra/",
+      "https://nadengicasino-rf.com/o-nas/",
+      "https://nadengicasino-rf.com/soglashenie/",
+      "https://nadengicasino-rf.com/zashchita-dannyh/"
+    ]
+  },
+  "rucasino-top.com": {
+    "home": [
+      "https://rucasino-top.com/"
+    ],
+    "pages": [
+      "https://rucasino-top.com/avtomaty-na-dengi/",
+      "https://rucasino-top.com/bez-pasporta/",
+      "https://rucasino-top.com/popolnenie-sms/",
+      "https://rucasino-top.com/top-2027/"
+    ],
+    "service": [
+      "https://rucasino-top.com/obratnaya-svyaz/",
+      "https://rucasino-top.com/bezopasnaya-igra/",
+      "https://rucasino-top.com/o-proekte/",
+      "https://rucasino-top.com/pravila/",
+      "https://rucasino-top.com/politika-konfidencialnosti/"
+    ]
+  },
+  "avtomaty-nadengi.com": {
+    "home": [
+      "https://avtomaty-nadengi.com/"
+    ],
+    "pages": [
+      "https://avtomaty-nadengi.com/depozit-50/",
+      "https://avtomaty-nadengi.com/nadezhnye-kazino/",
+      "https://avtomaty-nadengi.com/luchshie-kazino-na-dengi/",
+      "https://avtomaty-nadengi.com/vyvod-na-kartu/"
+    ],
+    "service": [
+      "https://avtomaty-nadengi.com/kontakty/",
+      "https://avtomaty-nadengi.com/bezopasnaya-igra/",
+      "https://avtomaty-nadengi.com/o-proekte/",
+      "https://avtomaty-nadengi.com/usloviya/",
+      "https://avtomaty-nadengi.com/privacy/"
+    ]
+  },
+  "top-avtomaty.com": {
+    "home": [
+      "https://top-avtomaty.com/"
+    ],
+    "pages": [
+      "https://top-avtomaty.com/na-android/",
+      "https://top-avtomaty.com/reyting-onlayn-kazino-rossii/",
+      "https://top-avtomaty.com/luchshie-kazino-na-dengi/",
+      "https://top-avtomaty.com/igrayushchie-kazino/"
+    ],
+    "service": [
+      "https://top-avtomaty.com/svyaz/",
+      "https://top-avtomaty.com/otvetstvennaya-igra/",
+      "https://top-avtomaty.com/o-nas/",
+      "https://top-avtomaty.com/usloviya-ispolzovaniya/",
+      "https://top-avtomaty.com/konfidencialnost/"
+    ]
+  },
+  "casino-rf.com": {
+    "home": [
+      "https://casino-rf.com/"
+    ],
+    "pages": [
+      "https://casino-rf.com/igrovye-avtomaty-igrat-na-dengi/",
+      "https://casino-rf.com/bystryy-vyvod/",
+      "https://casino-rf.com/novye-kazino/",
+      "https://casino-rf.com/kazino-onlayn-na-dengi-2027/"
+    ],
+    "service": [
+      "https://casino-rf.com/napisat-nam/",
+      "https://casino-rf.com/kontrol-igry/",
+      "https://casino-rf.com/o-sajte/",
+      "https://casino-rf.com/usloviya-ispolzovaniya/",
+      "https://casino-rf.com/zashchita-dannyh/"
+    ]
+  },
+  "avtomaty-top-ru.com": {
+    "home": [
+      "https://avtomaty-top-ru.com/"
+    ],
+    "pages": [
+      "https://avtomaty-top-ru.com/reyting-na-realnye-dengi/",
+      "https://avtomaty-top-ru.com/spisok-kazino/",
+      "https://avtomaty-top-ru.com/mobilnoe-na-dengi-bez-pasporta/",
+      "https://avtomaty-top-ru.com/igrovoy-avtomat-na-dengi-sberbank/"
+    ],
+    "service": [
+      "https://avtomaty-top-ru.com/obratnaya-svyaz/",
+      "https://avtomaty-top-ru.com/kontrol-igry/",
+      "https://avtomaty-top-ru.com/redakciya/",
+      "https://avtomaty-top-ru.com/usloviya-ispolzovaniya/",
+      "https://avtomaty-top-ru.com/obrabotka-dannyh/"
+    ]
+  },
+  "topavtomaty.com": {
+    "home": [
+      "https://topavtomaty.com/"
+    ],
+    "pages": [
+      "https://topavtomaty.com/depozit-100/",
+      "https://topavtomaty.com/reyting-kazino-onlayn-2027/",
+      "https://topavtomaty.com/luchshie-kazino-na-dengi/",
+      "https://topavtomaty.com/bez-pasporta/"
+    ],
+    "service": [
+      "https://topavtomaty.com/obratnaya-svyaz/",
+      "https://topavtomaty.com/bezopasnaya-igra/",
+      "https://topavtomaty.com/o-nas/",
+      "https://topavtomaty.com/polzovatelskoe-soglashenie/",
+      "https://topavtomaty.com/obrabotka-dannyh/"
+    ]
   }
 }

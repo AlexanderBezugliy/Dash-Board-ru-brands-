@@ -15084,6 +15084,1266 @@
           }
         ]
       }
+    },
+    {
+      "domain": "reitingcasino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "cazrank-rf.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "casino-reiting.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "top10-kazino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "top10cazlist.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "top10caz-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "luchshie-cazino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "bestcasino-rf.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "nadengi-casino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "topcasino-rf.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "topcasino-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "casinotop-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "vivod-casino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "fastcaz-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "topcasino-2027.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "bestcasino-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "na-dengi-casino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "top-na-dengi.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "nadengitop.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "ratingcasino-rf.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "mindep-casino.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "casinomindep.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "casino-top-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "nadengicasino-rf.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "rucasino-top.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "avtomaty-nadengi.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "top-avtomaty.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "casino-rf.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "avtomaty-top-ru.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
+    },
+    {
+      "domain": "topavtomaty.com",
+      "http": {
+        "code": null,
+        "alive": null,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": null,
+        "noindex": false,
+        "pages_total": 0,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": []
+      }
     }
   ]
 }
