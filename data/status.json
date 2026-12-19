@@ -17943,16 +17943,30 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 1,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
-        "pages": [],
-        "missing": [],
+        "checked_at": "2026-12-19T17:16:16.441Z",
+        "pages": [
+          "https://casino-top-ru.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://casino-top-ru.com/",
+          "https://casino-top-ru.com/popolnenie-sms/",
+          "https://casino-top-ru.com/kazino-sberbank/",
+          "https://casino-top-ru.com/top-kazino/",
+          "https://casino-top-ru.com/reyting-na-realnye-dengi/",
+          "https://casino-top-ru.com/svyaz/",
+          "https://casino-top-ru.com/otvetstvennaya-igra/",
+          "https://casino-top-ru.com/o-nas/",
+          "https://casino-top-ru.com/pravila/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://casino-top-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie"
+        }
       },
       "google": {
         "indexed": null,
