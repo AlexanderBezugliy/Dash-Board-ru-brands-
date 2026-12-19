@@ -18462,13 +18462,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:26:31.556Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://top-avtomaty.com/",
+          "https://top-avtomaty.com/na-android/",
+          "https://top-avtomaty.com/reyting-onlayn-kazino-rossii/",
+          "https://top-avtomaty.com/luchshie-kazino-na-dengi/",
+          "https://top-avtomaty.com/igrayushchie-kazino/",
+          "https://top-avtomaty.com/svyaz/",
+          "https://top-avtomaty.com/otvetstvennaya-igra/",
+          "https://top-avtomaty.com/o-nas/",
+          "https://top-avtomaty.com/usloviya-ispolzovaniya/",
+          "https://top-avtomaty.com/konfidencialnost/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
