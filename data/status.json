@@ -18838,13 +18838,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:37:04.614Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://topavtomaty.com/",
+          "https://topavtomaty.com/depozit-100/",
+          "https://topavtomaty.com/reyting-kazino-onlayn-2027/",
+          "https://topavtomaty.com/luchshie-kazino-na-dengi/",
+          "https://topavtomaty.com/bez-pasporta/",
+          "https://topavtomaty.com/obratnaya-svyaz/",
+          "https://topavtomaty.com/bezopasnaya-igra/",
+          "https://topavtomaty.com/o-nas/",
+          "https://topavtomaty.com/polzovatelskoe-soglashenie/",
+          "https://topavtomaty.com/obrabotka-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
