@@ -15876,13 +15876,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:31:53.125Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://luchshie-cazino.com/",
+          "https://luchshie-cazino.com/luchshie-sloty/",
+          "https://luchshie-cazino.com/kripto-kazino/",
+          "https://luchshie-cazino.com/ruletka/",
+          "https://luchshie-cazino.com/luchshee-na-telefon/",
+          "https://luchshie-cazino.com/obratnaya-svyaz/",
+          "https://luchshie-cazino.com/zashchita-igroka/",
+          "https://luchshie-cazino.com/o-kompanii/",
+          "https://luchshie-cazino.com/soglashenie/",
+          "https://luchshie-cazino.com/konfidencialnost/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
