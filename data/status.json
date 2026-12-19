@@ -16911,13 +16911,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:47:15.207Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://topcasino-2027.com/",
+          "https://topcasino-2027.com/luchshie-sloty/",
+          "https://topcasino-2027.com/reyting-na-dengi/",
+          "https://topcasino-2027.com/bez-pasporta/",
+          "https://topcasino-2027.com/popolnenie-sms/",
+          "https://topcasino-2027.com/obratnaya-svyaz/",
+          "https://topcasino-2027.com/bezopasnaya-igra/",
+          "https://topcasino-2027.com/o-nas/",
+          "https://topcasino-2027.com/usloviya-ispolzovaniya/",
+          "https://topcasino-2027.com/privacy/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
