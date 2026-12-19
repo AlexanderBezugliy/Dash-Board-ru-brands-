@@ -16263,13 +16263,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:35:53.456Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://topcasino-rf.com/",
+          "https://topcasino-rf.com/vyvod-na-kartu/",
+          "https://topcasino-rf.com/popolnenie-mir/",
+          "https://topcasino-rf.com/kazino-igrat/",
+          "https://topcasino-rf.com/bitkoin-kazino/",
+          "https://topcasino-rf.com/kontakty/",
+          "https://topcasino-rf.com/igra-bez-riska/",
+          "https://topcasino-rf.com/o-nas/",
+          "https://topcasino-rf.com/usloviya-ispolzovaniya/",
+          "https://topcasino-rf.com/privacy/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
