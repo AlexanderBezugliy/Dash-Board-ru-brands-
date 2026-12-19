@@ -15618,13 +15618,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:27:24.146Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://top10cazlist.com/",
+          "https://top10cazlist.com/luchshie-avtomaty/",
+          "https://top10cazlist.com/reyting-na-dengi/",
+          "https://top10cazlist.com/bez-pasporta/",
+          "https://top10cazlist.com/popolnenie-s-telefona/",
+          "https://top10cazlist.com/kontakty/",
+          "https://top10cazlist.com/otvetstvennaya-igra/",
+          "https://top10cazlist.com/o-proekte/",
+          "https://top10cazlist.com/usloviya-ispolzovaniya/",
+          "https://top10cazlist.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
