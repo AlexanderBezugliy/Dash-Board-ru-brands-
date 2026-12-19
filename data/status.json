@@ -15360,13 +15360,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:24:40.383Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://casino-reiting.com/",
+          "https://casino-reiting.com/avtomaty-na-dengi/",
+          "https://casino-reiting.com/bonus-kazino/",
+          "https://casino-reiting.com/vyvod-na-sber/",
+          "https://casino-reiting.com/kazino-igrat/",
+          "https://casino-reiting.com/napisat-nam/",
+          "https://casino-reiting.com/igra-bez-riska/",
+          "https://casino-reiting.com/redakciya/",
+          "https://casino-reiting.com/usloviya/",
+          "https://casino-reiting.com/zashchita-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
