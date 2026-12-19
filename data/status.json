@@ -15102,13 +15102,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:22:48.773Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://reitingcasino.com/",
+          "https://reitingcasino.com/igrovye-avtomaty/",
+          "https://reitingcasino.com/bystryy-vyvod/",
+          "https://reitingcasino.com/mobilnoe-kazino/",
+          "https://reitingcasino.com/kazino-na-dengi/",
+          "https://reitingcasino.com/svyaz/",
+          "https://reitingcasino.com/kontrol-igry/",
+          "https://reitingcasino.com/o-proekte/",
+          "https://reitingcasino.com/soglashenie/",
+          "https://reitingcasino.com/konfidencialnost/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
