@@ -17169,13 +17169,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:54:04.970Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://na-dengi-casino.com/",
+          "https://na-dengi-casino.com/top-kazino/",
+          "https://na-dengi-casino.com/vyvod-na-sber/",
+          "https://na-dengi-casino.com/minimalnyy-depozit/",
+          "https://na-dengi-casino.com/mobilnoe-kazino/",
+          "https://na-dengi-casino.com/svyaz/",
+          "https://na-dengi-casino.com/igra-bez-riska/",
+          "https://na-dengi-casino.com/redakciya/",
+          "https://na-dengi-casino.com/soglashenie/",
+          "https://na-dengi-casino.com/zashchita-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
