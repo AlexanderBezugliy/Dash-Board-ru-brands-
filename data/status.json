@@ -17040,13 +17040,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:48:28.502Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://bestcasino-ru.com/",
+          "https://bestcasino-ru.com/reyting-avtomatov/",
+          "https://bestcasino-ru.com/popolnenie-megafon/",
+          "https://bestcasino-ru.com/depozit-50/",
+          "https://bestcasino-ru.com/realnye-dengi/",
+          "https://bestcasino-ru.com/obratnaya-svyaz/",
+          "https://bestcasino-ru.com/bezopasnaya-igra/",
+          "https://bestcasino-ru.com/o-kompanii/",
+          "https://bestcasino-ru.com/usloviya/",
+          "https://bestcasino-ru.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
