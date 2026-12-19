@@ -16134,13 +16134,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:34:56.812Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://nadengi-casino.com/",
+          "https://nadengi-casino.com/top-kazino/",
+          "https://nadengi-casino.com/avtomaty-na-realnye-dengi/",
+          "https://nadengi-casino.com/bonus-kazino/",
+          "https://nadengi-casino.com/luchshee-na-telefon/",
+          "https://nadengi-casino.com/kontakty/",
+          "https://nadengi-casino.com/zashchita-igroka/",
+          "https://nadengi-casino.com/o-kompanii/",
+          "https://nadengi-casino.com/usloviya/",
+          "https://nadengi-casino.com/zashchita-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
