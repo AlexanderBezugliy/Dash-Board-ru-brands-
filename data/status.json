@@ -17814,13 +17814,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:01:55.266Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://casinomindep.com/",
+          "https://casinomindep.com/sloty-na-realnye-dengi/",
+          "https://casinomindep.com/top-kazino-na-dengi/",
+          "https://casinomindep.com/novye-kazino/",
+          "https://casinomindep.com/s-litsenziey/",
+          "https://casinomindep.com/napisat-nam/",
+          "https://casinomindep.com/otvetstvennaya-igra/",
+          "https://casinomindep.com/o-nas/",
+          "https://casinomindep.com/usloviya/",
+          "https://casinomindep.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
