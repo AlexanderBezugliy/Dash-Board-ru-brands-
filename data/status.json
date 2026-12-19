@@ -17556,13 +17556,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:56:33.634Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://ratingcasino-rf.com/",
+          "https://ratingcasino-rf.com/luchshie-sloty/",
+          "https://ratingcasino-rf.com/minimalnyy-depozit/",
+          "https://ratingcasino-rf.com/populyarnye-kazino/",
+          "https://ratingcasino-rf.com/po-vyplatam/",
+          "https://ratingcasino-rf.com/obratnaya-svyaz/",
+          "https://ratingcasino-rf.com/kontrol-igry/",
+          "https://ratingcasino-rf.com/redakciya/",
+          "https://ratingcasino-rf.com/usloviya/",
+          "https://ratingcasino-rf.com/konfidencialnost/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
