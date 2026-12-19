@@ -16650,16 +16650,30 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 1,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
-        "pages": [],
-        "missing": [],
+        "checked_at": "2026-12-19T16:45:19.241Z",
+        "pages": [
+          "https://vivod-casino.com/polzovatelskoe-soglashenie/"
+        ],
+        "missing": [
+          "https://vivod-casino.com/",
+          "https://vivod-casino.com/reyting-kazino/",
+          "https://vivod-casino.com/avtomaty-za-registraciyu/",
+          "https://vivod-casino.com/avtomaty-sberbank/",
+          "https://vivod-casino.com/bonus-za-registraciyu/",
+          "https://vivod-casino.com/napisat-nam/",
+          "https://vivod-casino.com/bezopasnaya-igra/",
+          "https://vivod-casino.com/o-kompanii/",
+          "https://vivod-casino.com/privacy/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://vivod-casino.com/polzovatelskoe-soglashenie/": "Условия использования: правовые рамки и соглашение"
+        }
       },
       "google": {
         "indexed": null,
