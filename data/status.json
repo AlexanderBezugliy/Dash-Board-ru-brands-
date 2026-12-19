@@ -16005,13 +16005,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:33:26.584Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://bestcasino-rf.com/",
+          "https://bestcasino-rf.com/igrovye-avtomaty/",
+          "https://bestcasino-rf.com/kazino-s-vyvodom/",
+          "https://bestcasino-rf.com/novye-kazino/",
+          "https://bestcasino-rf.com/popolnenie-mts/",
+          "https://bestcasino-rf.com/kontakty/",
+          "https://bestcasino-rf.com/bezopasnaya-igra/",
+          "https://bestcasino-rf.com/o-nas/",
+          "https://bestcasino-rf.com/usloviya-ispolzovaniya/",
+          "https://bestcasino-rf.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
