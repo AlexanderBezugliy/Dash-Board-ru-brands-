@@ -15489,13 +15489,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:27:01.332Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://top10-kazino.com/",
+          "https://top10-kazino.com/momentalnyy-vyvod/",
+          "https://top10-kazino.com/novye-kazino-2027/",
+          "https://top10-kazino.com/popolnenie-tinkoff/",
+          "https://top10-kazino.com/mobilnoe-kazino/",
+          "https://top10-kazino.com/pomoshch/",
+          "https://top10-kazino.com/otvetstvennaya-igra/",
+          "https://top10-kazino.com/o-nas/",
+          "https://top10-kazino.com/polzovatelskoe-soglashenie/",
+          "https://top10-kazino.com/privacy/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
