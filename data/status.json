@@ -18333,13 +18333,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:26:17.613Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-nadengi.com/",
+          "https://avtomaty-nadengi.com/depozit-50/",
+          "https://avtomaty-nadengi.com/nadezhnye-kazino/",
+          "https://avtomaty-nadengi.com/luchshie-kazino-na-dengi/",
+          "https://avtomaty-nadengi.com/vyvod-na-kartu/",
+          "https://avtomaty-nadengi.com/kontakty/",
+          "https://avtomaty-nadengi.com/bezopasnaya-igra/",
+          "https://avtomaty-nadengi.com/o-proekte/",
+          "https://avtomaty-nadengi.com/usloviya/",
+          "https://avtomaty-nadengi.com/privacy/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
