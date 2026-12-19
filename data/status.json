@@ -17427,13 +17427,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T16:54:48.934Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://nadengitop.com/",
+          "https://nadengitop.com/luchshie-sloty/",
+          "https://nadengitop.com/reyting-luchshih/",
+          "https://nadengitop.com/luchshee-na-telefon/",
+          "https://nadengitop.com/bonus-kazino/",
+          "https://nadengitop.com/obratnaya-svyaz/",
+          "https://nadengitop.com/zashchita-igroka/",
+          "https://nadengitop.com/o-kompanii/",
+          "https://nadengitop.com/polzovatelskoe-soglashenie/",
+          "https://nadengitop.com/zashchita-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
