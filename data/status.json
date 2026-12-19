@@ -18193,13 +18193,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:21:22.074Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://rucasino-top.com/",
+          "https://rucasino-top.com/avtomaty-na-dengi/",
+          "https://rucasino-top.com/bez-pasporta/",
+          "https://rucasino-top.com/popolnenie-sms/",
+          "https://rucasino-top.com/top-2027/",
+          "https://rucasino-top.com/obratnaya-svyaz/",
+          "https://rucasino-top.com/bezopasnaya-igra/",
+          "https://rucasino-top.com/o-proekte/",
+          "https://rucasino-top.com/pravila/",
+          "https://rucasino-top.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
