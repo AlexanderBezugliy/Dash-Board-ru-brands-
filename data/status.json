@@ -18591,13 +18591,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:36:41.708Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://casino-rf.com/",
+          "https://casino-rf.com/igrovye-avtomaty-igrat-na-dengi/",
+          "https://casino-rf.com/bystryy-vyvod/",
+          "https://casino-rf.com/novye-kazino/",
+          "https://casino-rf.com/kazino-onlayn-na-dengi-2027/",
+          "https://casino-rf.com/napisat-nam/",
+          "https://casino-rf.com/kontrol-igry/",
+          "https://casino-rf.com/o-sajte/",
+          "https://casino-rf.com/usloviya-ispolzovaniya/",
+          "https://casino-rf.com/zashchita-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
