@@ -18720,13 +18720,24 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 0,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
+        "checked_at": "2026-12-19T17:37:22.550Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-top-ru.com/",
+          "https://avtomaty-top-ru.com/reyting-na-realnye-dengi/",
+          "https://avtomaty-top-ru.com/spisok-kazino/",
+          "https://avtomaty-top-ru.com/mobilnoe-na-dengi-bez-pasporta/",
+          "https://avtomaty-top-ru.com/igrovoy-avtomat-na-dengi-sberbank/",
+          "https://avtomaty-top-ru.com/obratnaya-svyaz/",
+          "https://avtomaty-top-ru.com/kontrol-igry/",
+          "https://avtomaty-top-ru.com/redakciya/",
+          "https://avtomaty-top-ru.com/usloviya-ispolzovaniya/",
+          "https://avtomaty-top-ru.com/obrabotka-dannyh/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {}
