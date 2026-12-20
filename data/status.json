@@ -13322,14 +13322,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 4,
+        "indexed": 2,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T03:47:47.660Z",
+        "checked_at": "2026-12-20T23:30:30.165Z",
         "pages": [
-          "https://nadezhnyecasino.com/napisat-nam/",
-          "https://nadezhnyecasino.com/bezopasnaya-igra/",
           "https://nadezhnyecasino.com/o-proekte/",
           "https://nadezhnyecasino.com/polzovatelskoe-soglashenie/"
         ],
@@ -13339,14 +13337,19 @@
           "https://nadezhnyecasino.com/sloty-na-realnye-dengi/",
           "https://nadezhnyecasino.com/kazino-sberbank/",
           "https://nadezhnyecasino.com/vyvod-tinkoff/",
+          "https://nadezhnyecasino.com/napisat-nam/",
+          "https://nadezhnyecasino.com/bezopasnaya-igra/",
           "https://nadezhnyecasino.com/privacy/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://nadezhnyecasino.com/napisat-nam/",
+          "https://nadezhnyecasino.com/bezopasnaya-igra/"
+        ],
+        "previous_checked_at": "2026-12-15T03:47:47.660Z",
         "titles": {
-          "https://nadezhnyecasino.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям",
           "https://nadezhnyecasino.com/o-proekte/": "О нас — о сайте и компании независимого справочника",
-          "https://nadezhnyecasino.com/polzovatelskoe-soglashenie/": "Условия использования — пользовательское соглашение сайта"
+          "https://nadezhnyecasino.com/polzovatelskoe-soglashenie/": "Условия использования — пользовательское соглашение сайта",
+          "https://nadezhnyecasino.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям"
         }
       },
       "google": {
