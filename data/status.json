@@ -5969,38 +5969,39 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 6,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T02:43:09.955Z",
+        "checked_at": "2026-12-20T22:13:36.223Z",
         "pages": [
           "https://godnykazik.com/",
           "https://godnykazik.com/top-onlayn-kazino/",
           "https://godnykazik.com/luchshie-mobilnye-kazino/",
-          "https://godnykazik.com/reyting-litsenzionnyh-kazino/",
           "https://godnykazik.com/svyaz/",
           "https://godnykazik.com/o-proekte/",
-          "https://godnykazik.com/usloviya-ispolzovaniya/"
+          "https://godnykazik.com/politika-konfidencialnosti/"
         ],
         "missing": [
           "https://godnykazik.com/na-realnye-dengi-na-kartu/",
+          "https://godnykazik.com/reyting-litsenzionnyh-kazino/",
           "https://godnykazik.com/otvetstvennaya-igra/",
-          "https://godnykazik.com/politika-konfidencialnosti/"
+          "https://godnykazik.com/usloviya-ispolzovaniya/"
         ],
         "dropped": [
-          "https://godnykazik.com/politika-konfidencialnosti/"
+          "https://godnykazik.com/reyting-litsenzionnyh-kazino/",
+          "https://godnykazik.com/usloviya-ispolzovaniya/"
         ],
-        "previous_checked_at": "2026-12-14T14:21:42.425Z",
+        "previous_checked_at": "2026-12-15T02:43:09.955Z",
         "titles": {
           "https://godnykazik.com/": "Самые надежные онлайн казино 2026 на рубли: ТОП проверенных",
           "https://godnykazik.com/luchshie-mobilnye-kazino/": "Лучшие мобильные онлайн казино: рейтинг лучших для слотов",
           "https://godnykazik.com/o-proekte/": "О справочнике Самые Надежные Казино: кто и как пишет обзоры",
-          "https://godnykazik.com/reyting-litsenzionnyh-kazino/": "Рейтинг лицензионных казино: ТОП лучших лицензированных",
-          "https://godnykazik.com/svyaz/": "Контакты редакции Самых Надежных Казино: вопросы и правки",
+          "https://godnykazik.com/politika-konfidencialnosti/": "Политика конфиденциальности сайта: данные посетителей, cookie",
           "https://godnykazik.com/top-onlayn-kazino/": "ТОП онлайн казино россии: российские слоты, где играть сейчас",
-          "https://godnykazik.com/usloviya-ispolzovaniya/": "Соглашение посетителя Самых Надежных Казино: правила сайта",
-          "https://godnykazik.com/politika-konfidencialnosti/": "Политика конфиденциальности сайта: данные посетителей, cookie"
+          "https://godnykazik.com/svyaz/": "Контакты редакции Самых Надежных Казино: вопросы и правки",
+          "https://godnykazik.com/reyting-litsenzionnyh-kazino/": "Рейтинг лицензионных казино: ТОП лучших лицензированных",
+          "https://godnykazik.com/usloviya-ispolzovaniya/": "Соглашение посетителя Самых Надежных Казино: правила сайта"
         }
       },
       "google": {
