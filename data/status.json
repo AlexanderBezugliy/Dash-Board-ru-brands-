@@ -12008,15 +12008,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 0,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T04:04:57.618Z",
-        "pages": [
-          "https://ru-topcasino.com/redakciya/",
-          "https://ru-topcasino.com/soglashenie/"
-        ],
+        "checked_at": "2026-12-20T23:59:30.410Z",
+        "pages": [],
         "missing": [
           "https://ru-topcasino.com/",
           "https://ru-topcasino.com/kazino-onlayn-na-dengi/",
@@ -12025,10 +12022,15 @@
           "https://ru-topcasino.com/bystryy-vyvod/",
           "https://ru-topcasino.com/pomoshch/",
           "https://ru-topcasino.com/igra-bez-riska/",
+          "https://ru-topcasino.com/redakciya/",
+          "https://ru-topcasino.com/soglashenie/",
           "https://ru-topcasino.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://ru-topcasino.com/redakciya/",
+          "https://ru-topcasino.com/soglashenie/"
+        ],
+        "previous_checked_at": "2026-12-15T04:04:57.618Z",
         "titles": {
           "https://ru-topcasino.com/redakciya/": "О нас: чем занимается компания и кто ведёт сайт",
           "https://ru-topcasino.com/soglashenie/": "Условия использования: пользовательское соглашение"
