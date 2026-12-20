@@ -6523,37 +6523,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 6,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T02:57:34.850Z",
+        "checked_at": "2026-12-20T22:24:18.302Z",
         "pages": [
           "https://topslotru.com/luchshie-mobilnye-kazino/",
           "https://topslotru.com/luchshie-sloty/",
-          "https://topslotru.com/luchshee-mobilnoe-kazino/"
+          "https://topslotru.com/pomoshch/",
+          "https://topslotru.com/zashchita-igroka/",
+          "https://topslotru.com/o-nas/",
+          "https://topslotru.com/privacy/"
         ],
         "missing": [
           "https://topslotru.com/",
           "https://topslotru.com/top-kazino-otzyvy/",
-          "https://topslotru.com/pomoshch/",
-          "https://topslotru.com/zashchita-igroka/",
-          "https://topslotru.com/o-nas/",
-          "https://topslotru.com/soglashenie/",
-          "https://topslotru.com/privacy/"
+          "https://topslotru.com/luchshee-mobilnoe-kazino/",
+          "https://topslotru.com/soglashenie/"
         ],
         "dropped": [
-          "https://topslotru.com/zashchita-igroka/",
-          "https://topslotru.com/o-nas/",
-          "https://topslotru.com/privacy/"
+          "https://topslotru.com/luchshee-mobilnoe-kazino/"
         ],
-        "previous_checked_at": "2026-12-14T14:44:00.687Z",
+        "previous_checked_at": "2026-12-15T02:57:34.850Z",
         "titles": {
           "https://topslotru.com/luchshie-mobilnye-kazino/": "Мобильные казино онлайн: пополнение, новые и честные",
           "https://topslotru.com/luchshie-sloty/": "Лучшие слоты 2026: игровые автоматы на сайтах казино",
+          "https://topslotru.com/pomoshch/": "Связаться с ТОП Лучших Слотов: вопросы и замечания",
+          "https://topslotru.com/privacy/": "Политика конфиденциальности сайта: данные и cookie",
           "https://topslotru.com/zashchita-igroka/": "Разумная игра на слотах: лимиты, перерывы, поддержка",
-          "https://topslotru.com/o-nas/": "О ресурсе ТОП Лучших Слотов: как готовятся обзоры",
-          "https://topslotru.com/privacy/": "Политика конфиденциальности сайта: данные и cookie"
+          "https://topslotru.com/o-nas/": "О ресурсе ТОП Лучших Слотов: как готовятся обзоры"
         }
       },
       "google": {
