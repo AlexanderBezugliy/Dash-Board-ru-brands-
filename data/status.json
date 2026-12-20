@@ -13709,14 +13709,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 5,
+        "indexed": 3,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T03:05:59.625Z",
+        "checked_at": "2026-12-20T22:41:26.206Z",
         "pages": [
-          "https://bestcasinostop.com/napisat-nam/",
-          "https://bestcasinostop.com/zashchita-igroka/",
           "https://bestcasinostop.com/o-kompanii/",
           "https://bestcasinostop.com/pravila/",
           "https://bestcasinostop.com/privacy/"
@@ -13726,15 +13724,20 @@
           "https://bestcasinostop.com/kazino-spisok-2027/",
           "https://bestcasinostop.com/horoshaya-otdacha/",
           "https://bestcasinostop.com/igrat-na-realnye-dengi/",
-          "https://bestcasinostop.com/po-vyplatam/"
+          "https://bestcasinostop.com/po-vyplatam/",
+          "https://bestcasinostop.com/napisat-nam/",
+          "https://bestcasinostop.com/zashchita-igroka/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://bestcasinostop.com/napisat-nam/",
+          "https://bestcasinostop.com/zashchita-igroka/"
+        ],
+        "previous_checked_at": "2026-12-15T03:05:59.625Z",
         "titles": {
-          "https://bestcasinostop.com/napisat-nam/": "Контакты — поддержка и помощь по вопросам к редакции",
-          "https://bestcasinostop.com/o-kompanii/": "О нас: кто стоит за сайтом и для чего он создан",
           "https://bestcasinostop.com/pravila/": "Условия использования: правовые положения и соглашение",
           "https://bestcasinostop.com/privacy/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://bestcasinostop.com/o-kompanii/": "О нас: кто стоит за сайтом и для чего он создан",
+          "https://bestcasinostop.com/napisat-nam/": "Контакты — поддержка и помощь по вопросам к редакции",
           "https://bestcasinostop.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь игроку"
         }
       },
