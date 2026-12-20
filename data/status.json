@@ -12654,12 +12654,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T03:19:05.505Z",
-        "pages": [],
+        "checked_at": "2026-12-20T22:55:25.450Z",
+        "pages": [
+          "https://chestnyecasino.com/o-sajte/"
+        ],
         "missing": [
           "https://chestnyecasino.com/",
           "https://chestnyecasino.com/top-10-kazino/",
@@ -12668,13 +12670,14 @@
           "https://chestnyecasino.com/igrovye-avtomaty-igrat-na-dengi/",
           "https://chestnyecasino.com/svyaz/",
           "https://chestnyecasino.com/otvetstvennaya-igra/",
-          "https://chestnyecasino.com/o-sajte/",
           "https://chestnyecasino.com/soglashenie/",
           "https://chestnyecasino.com/konfidencialnost/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://chestnyecasino.com/o-sajte/": "О нас: независимый справочник по онлайн-казино"
+        }
       },
       "google": {
         "indexed": null,
