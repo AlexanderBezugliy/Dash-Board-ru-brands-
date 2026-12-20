@@ -13592,27 +13592,28 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 0,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T03:50:56.216Z",
-        "pages": [
-          "https://novyecasinotop.com/kontakty/"
-        ],
+        "checked_at": "2026-12-20T23:41:30.627Z",
+        "pages": [],
         "missing": [
           "https://novyecasinotop.com/",
           "https://novyecasinotop.com/reyting-internet-kazino/",
           "https://novyecasinotop.com/luchshie-sloty-na-dengi/",
           "https://novyecasinotop.com/samoe-chestnoe-kazino/",
           "https://novyecasinotop.com/ruletka/",
+          "https://novyecasinotop.com/kontakty/",
           "https://novyecasinotop.com/igra-bez-riska/",
           "https://novyecasinotop.com/o-kompanii/",
           "https://novyecasinotop.com/soglashenie/",
           "https://novyecasinotop.com/zashchita-dannyh/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://novyecasinotop.com/kontakty/"
+        ],
+        "previous_checked_at": "2026-12-15T03:50:56.216Z",
         "titles": {
           "https://novyecasinotop.com/kontakty/": "Контакты редакции — как написать и получить ответ на вопрос"
         }
