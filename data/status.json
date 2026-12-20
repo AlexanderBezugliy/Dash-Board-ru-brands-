@@ -4830,7 +4830,7 @@
         "indexed": 1,
         "total": 10,
         "home": true,
-        "error": null,
+        "error": "Bright Data: HTTP 200, yandex 502, Challenge resolve failed: max checkbox click tries reached, resolve_fail_cf_max_tries, пустое тело",
         "checked_at": "2026-12-15T00:48:55.108Z",
         "pages": [
           "https://casinorubli.com/"
