@@ -4563,36 +4563,41 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 4,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T02:16:35.899Z",
+        "checked_at": "2026-12-20T21:41:12.884Z",
         "pages": [
           "https://topslotycash.com/",
           "https://topslotycash.com/luchshie-kazino-na-dengi/",
           "https://topslotycash.com/top-onlayn-kazino/",
-          "https://topslotycash.com/svyaz/",
+          "https://topslotycash.com/svyaz/"
+        ],
+        "missing": [
+          "https://topslotycash.com/kazino-sberbank/",
+          "https://topslotycash.com/top-litsenzionnyh-kazino/",
           "https://topslotycash.com/zashchita-igroka/",
           "https://topslotycash.com/redakciya/",
           "https://topslotycash.com/usloviya/",
           "https://topslotycash.com/konfidencialnost/"
         ],
-        "missing": [
-          "https://topslotycash.com/kazino-sberbank/",
-          "https://topslotycash.com/top-litsenzionnyh-kazino/"
+        "dropped": [
+          "https://topslotycash.com/zashchita-igroka/",
+          "https://topslotycash.com/redakciya/",
+          "https://topslotycash.com/usloviya/",
+          "https://topslotycash.com/konfidencialnost/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-15T02:16:35.899Z",
         "titles": {
           "https://topslotycash.com/": "Слоты на реальные деньги онлайн: играть на карту в 2026",
-          "https://topslotycash.com/konfidencialnost/": "Политика приватности: какие данные сайт собирает и хранит",
           "https://topslotycash.com/luchshie-kazino-na-dengi/": "Лучшие казино на деньги: играть в ТОП 10 честных казино",
-          "https://topslotycash.com/redakciya/": "О проекте Слоты на Реальные Деньги и работе редакции",
           "https://topslotycash.com/svyaz/": "Связаться с редакцией Слотов на Реальные Деньги: вопросы",
           "https://topslotycash.com/top-onlayn-kazino/": "ТОП казино онлайн на рубли: слоты 2026 с игрой в руб",
+          "https://topslotycash.com/zashchita-igroka/": "Ответственная игра без риска: лимиты, пауза и помощь",
+          "https://topslotycash.com/redakciya/": "О проекте Слоты на Реальные Деньги и работе редакции",
           "https://topslotycash.com/usloviya/": "Условия сайта: как пользоваться обзорами и подборками",
-          "https://topslotycash.com/zashchita-igroka/": "Ответственная игра без риска: лимиты, пауза и помощь"
+          "https://topslotycash.com/konfidencialnost/": "Политика приватности: какие данные сайт собирает и хранит"
         }
       },
       "google": {
