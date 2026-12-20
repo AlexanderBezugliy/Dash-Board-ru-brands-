@@ -5257,37 +5257,42 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T01:56:08.070Z",
+        "checked_at": "2026-12-20T21:28:41.323Z",
         "pages": [
           "https://topcasinorf.com/",
           "https://topcasinorf.com/kazino-na-telefon/",
           "https://topcasinorf.com/top-onlayn-kazino/",
           "https://topcasinorf.com/skachat-igrovye-avtomaty/",
+          "https://topcasinorf.com/soglashenie/"
+        ],
+        "missing": [
+          "https://topcasinorf.com/samoe-populyarnoe-kazino/",
           "https://topcasinorf.com/pomoshch/",
           "https://topcasinorf.com/bezopasnaya-igra/",
           "https://topcasinorf.com/o-proekte/",
-          "https://topcasinorf.com/soglashenie/",
           "https://topcasinorf.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://topcasinorf.com/samoe-populyarnoe-kazino/"
+        "dropped": [
+          "https://topcasinorf.com/pomoshch/",
+          "https://topcasinorf.com/bezopasnaya-igra/",
+          "https://topcasinorf.com/o-proekte/",
+          "https://topcasinorf.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-15T01:56:08.070Z",
         "titles": {
           "https://topcasinorf.com/": "Казино на деньги без паспорта: играть онлайн в 2026 году",
-          "https://topcasinorf.com/bezopasnaya-igra/": "Ответственная игра: личный бюджет, паузы и адреса помощи",
           "https://topcasinorf.com/kazino-na-telefon/": "Казино на телефон: онлайн-игра с баланса в 2026 году",
-          "https://topcasinorf.com/o-proekte/": "ТОП Лучших Казино: о ресурсе и подходе редакции к обзорам",
-          "https://topcasinorf.com/politika-konfidencialnosti/": "Политика конфиденциальности ТОП Лучших Казино и cookie",
-          "https://topcasinorf.com/pomoshch/": "Написать в ТОП Лучших Казино: вопросы, правки, отзывы",
-          "https://topcasinorf.com/skachat-igrovye-avtomaty/": "Скачать игровые автоматы: приложение казино без верификации",
+          "https://topcasinorf.com/soglashenie/": "Соглашение читателя: правила использования материалов сайта",
           "https://topcasinorf.com/top-onlayn-kazino/": "Рейтинг честных онлайн казино: сайты с приложениями 2026",
-          "https://topcasinorf.com/soglashenie/": "Соглашение читателя: правила использования материалов сайта"
+          "https://topcasinorf.com/skachat-igrovye-avtomaty/": "Скачать игровые автоматы: приложение казино без верификации",
+          "https://topcasinorf.com/pomoshch/": "Написать в ТОП Лучших Казино: вопросы, правки, отзывы",
+          "https://topcasinorf.com/bezopasnaya-igra/": "Ответственная игра: личный бюджет, паузы и адреса помощи",
+          "https://topcasinorf.com/o-proekte/": "ТОП Лучших Казино: о ресурсе и подходе редакции к обзорам",
+          "https://topcasinorf.com/politika-konfidencialnosti/": "Политика конфиденциальности ТОП Лучших Казино и cookie"
         }
       },
       "google": {
