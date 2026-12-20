@@ -3021,37 +3021,44 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T01:30:28.119Z",
+        "checked_at": "2026-12-20T20:05:52.766Z",
         "pages": [
           "https://popcasinoru.com/",
           "https://popcasinoru.com/top-onlayn-kazino/",
           "https://popcasinoru.com/reyting-na-realnye-dengi/",
           "https://popcasinoru.com/bez-pasporta/",
-          "https://popcasinoru.com/sloty-onlayn-na-dengi/",
+          "https://popcasinoru.com/sloty-onlayn-na-dengi/"
+        ],
+        "missing": [
           "https://popcasinoru.com/pomoshch/",
           "https://popcasinoru.com/bezopasnaya-igra/",
           "https://popcasinoru.com/o-kompanii/",
           "https://popcasinoru.com/polzovatelskoe-soglashenie/",
           "https://popcasinoru.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://popcasinoru.com/pomoshch/",
+          "https://popcasinoru.com/bezopasnaya-igra/",
+          "https://popcasinoru.com/o-kompanii/",
+          "https://popcasinoru.com/polzovatelskoe-soglashenie/",
+          "https://popcasinoru.com/privacy/"
+        ],
+        "previous_checked_at": "2026-12-15T01:30:28.119Z",
         "titles": {
           "https://popcasinoru.com/": "Популярные казино 2026: сайты для игроков на рубли",
-          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, ТОП 2026",
-          "https://popcasinoru.com/o-kompanii/": "О ресурсе Популярные Казино: чем занимается проект",
-          "https://popcasinoru.com/polzovatelskoe-soglashenie/": "Правила пользования сайтом и его материалами",
-          "https://popcasinoru.com/pomoshch/": "Связаться с редакцией справочника: вопросы, правки, жалобы",
-          "https://popcasinoru.com/privacy/": "Конфиденциальность читателей: данные, cookie и защита",
           "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги для игры в 2026",
           "https://popcasinoru.com/sloty-onlayn-na-dengi/": "Слоты онлайн на деньги: играть на карту от 100 руб",
           "https://popcasinoru.com/top-onlayn-kazino/": "ТОП лучших казино на деньги: рейтинг и ТОП 10",
-          "https://popcasinoru.com/bezopasnaya-igra/": "Ответственная игра: лимиты, пауза и поддержка"
+          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, ТОП 2026",
+          "https://popcasinoru.com/pomoshch/": "Связаться с редакцией справочника: вопросы, правки, жалобы",
+          "https://popcasinoru.com/bezopasnaya-igra/": "Ответственная игра: лимиты, пауза и поддержка",
+          "https://popcasinoru.com/o-kompanii/": "О ресурсе Популярные Казино: чем занимается проект",
+          "https://popcasinoru.com/polzovatelskoe-soglashenie/": "Правила пользования сайтом и его материалами",
+          "https://popcasinoru.com/privacy/": "Конфиденциальность читателей: данные, cookie и защита"
         }
       },
       "google": {
