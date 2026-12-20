@@ -5836,30 +5836,33 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T02:44:08.953Z",
+        "checked_at": "2026-12-20T22:16:05.818Z",
         "pages": [
           "https://igrocaz.com/",
           "https://igrocaz.com/novoe-onlayn/",
           "https://igrocaz.com/obratnaya-svyaz/",
-          "https://igrocaz.com/otvetstvennaya-igra/",
           "https://igrocaz.com/redakciya/",
+          "https://igrocaz.com/polzovatelskoe-soglashenie/",
           "https://igrocaz.com/privacy/"
         ],
         "missing": [
           "https://igrocaz.com/realnye-dengi-za-registratsiyu/",
           "https://igrocaz.com/spisok-novyh-kazino/",
           "https://igrocaz.com/kazino-na-dengi-kivi/",
-          "https://igrocaz.com/polzovatelskoe-soglashenie/"
+          "https://igrocaz.com/otvetstvennaya-igra/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://igrocaz.com/otvetstvennaya-igra/"
+        ],
+        "previous_checked_at": "2026-12-15T02:44:08.953Z",
         "titles": {
           "https://igrocaz.com/": "igrocaz.com",
           "https://igrocaz.com/novoe-onlayn/": "Новое казино онлайн 2026: российское для начинающих",
           "https://igrocaz.com/obratnaya-svyaz/": "Обратная связь с редакцией Играющих казино: вопросы и поправки",
-          "https://igrocaz.com/otvetstvennaya-igra/": "Контроль игры: личный бюджет, лимиты и пауза, куда обратиться",
+          "https://igrocaz.com/polzovatelskoe-soglashenie/": "Правила пользования сайтом и его обзорами, подборками и рейтингами",
           "https://igrocaz.com/privacy/": "Конфиденциальность посетителей: какие сведения сайт получает",
-          "https://igrocaz.com/redakciya/": "Справочник Играющие казино: кто ведёт ресурс и как работает"
+          "https://igrocaz.com/redakciya/": "Справочник Играющие казино: кто ведёт ресурс и как работает",
+          "https://igrocaz.com/otvetstvennaya-igra/": "Контроль игры: личный бюджет, лимиты и пауза, куда обратиться"
         }
       },
       "google": {
