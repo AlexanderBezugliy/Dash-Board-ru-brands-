@@ -11080,11 +11080,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 14,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T03:28:29.167Z",
+        "checked_at": "2026-12-20T23:14:28.554Z",
         "pages": [
           "https://lacasino-hub.com/bonusy/",
           "https://lacasino-hub.com/lichnyj-kabinet/",
@@ -11093,27 +11093,30 @@
           "https://lacasino-hub.com/podderzhka/",
           "https://lacasino-hub.com/otvetstvennaya-igra/",
           "https://lacasino-hub.com/o-sajte/",
-          "https://lacasino-hub.com/usloviya/",
-          "https://lacasino-hub.com/konfidencialnost/"
+          "https://lacasino-hub.com/usloviya/"
         ],
         "missing": [
           "https://lacasino-hub.com/",
           "https://lacasino-hub.com/igrovye-avtomaty/",
           "https://lacasino-hub.com/rabochee-zerkalo/",
           "https://lacasino-hub.com/metody-oplaty/",
-          "https://lacasino-hub.com/faq/"
+          "https://lacasino-hub.com/faq/",
+          "https://lacasino-hub.com/konfidencialnost/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://lacasino-hub.com/konfidencialnost/"
+        ],
+        "previous_checked_at": "2026-12-15T03:28:29.167Z",
         "titles": {
           "https://lacasino-hub.com/bonusy/": "La Казино — бонусы, промокоды и акции для игроков",
-          "https://lacasino-hub.com/depozit/": "La Казино: пополнение счёта от 300 ₽ через СБП",
-          "https://lacasino-hub.com/konfidencialnost/": "Политика конфиденциальности La Казино: защита данных",
           "https://lacasino-hub.com/lichnyj-kabinet/": "La Казино: вход в личный кабинет на рабочем сайте",
           "https://lacasino-hub.com/o-sajte/": "О проекте La Казино: что это за площадка и для кого",
           "https://lacasino-hub.com/otvetstvennaya-igra/": "Ответственная игра на La Казино: лимиты и самоконтроль",
+          "https://lacasino-hub.com/podderzhka/": "Связь со службой поддержки La Казино: чат и почта",
           "https://lacasino-hub.com/sozdat-akkaunt/": "La Казино: регистрация за 2 минуты и бонус новичку",
-          "https://lacasino-hub.com/usloviya/": "Условия использования La Казино: правила для игроков"
+          "https://lacasino-hub.com/usloviya/": "Условия использования La Казино: правила для игроков",
+          "https://lacasino-hub.com/depozit/": "La Казино: пополнение счёта от 300 ₽ через СБП",
+          "https://lacasino-hub.com/konfidencialnost/": "Политика конфиденциальности La Казино: защита данных"
         }
       },
       "google": {
