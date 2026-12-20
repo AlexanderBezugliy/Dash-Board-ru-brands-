@@ -9526,15 +9526,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 0,
         "total": 14,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T04:03:34.072Z",
-        "pages": [
-          "https://riobetcasino-hub.com/kontakty/",
-          "https://riobetcasino-hub.com/usloviya/"
-        ],
+        "checked_at": "2026-12-20T23:56:48.844Z",
+        "pages": [],
         "missing": [
           "https://riobetcasino-hub.com/",
           "https://riobetcasino-hub.com/promokody/",
@@ -9545,12 +9542,17 @@
           "https://riobetcasino-hub.com/aktualnoe-zerkalo/",
           "https://riobetcasino-hub.com/vyvod/",
           "https://riobetcasino-hub.com/faq/",
+          "https://riobetcasino-hub.com/kontakty/",
           "https://riobetcasino-hub.com/igra-bez-riska/",
           "https://riobetcasino-hub.com/o-sajte/",
+          "https://riobetcasino-hub.com/usloviya/",
           "https://riobetcasino-hub.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://riobetcasino-hub.com/kontakty/",
+          "https://riobetcasino-hub.com/usloviya/"
+        ],
+        "previous_checked_at": "2026-12-15T04:03:34.072Z",
         "titles": {
           "https://riobetcasino-hub.com/kontakty/": "Связаться с Riobet Казино: чат и почта поддержки",
           "https://riobetcasino-hub.com/usloviya/": "Условия использования сайта: правила и ограничения"
