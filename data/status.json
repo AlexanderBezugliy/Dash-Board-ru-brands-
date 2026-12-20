@@ -5683,7 +5683,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T01:39:29.199Z",
+        "checked_at": "2026-12-20T20:33:08.132Z",
         "pages": [
           "https://ruskaz.com/",
           "https://ruskaz.com/top-kazino-na-dengi/",
@@ -5691,27 +5691,27 @@
           "https://ruskaz.com/top-kazino-rossiya/",
           "https://ruskaz.com/napisat-nam/",
           "https://ruskaz.com/otvetstvennaya-igra/",
-          "https://ruskaz.com/o-proekte/",
+          "https://ruskaz.com/soglashenie/",
           "https://ruskaz.com/privacy/"
         ],
         "missing": [
           "https://ruskaz.com/kazino-popolnenie-ot-50-rubley/",
-          "https://ruskaz.com/soglashenie/"
+          "https://ruskaz.com/o-proekte/"
         ],
         "dropped": [
-          "https://ruskaz.com/soglashenie/"
+          "https://ruskaz.com/o-proekte/"
         ],
-        "previous_checked_at": "2026-12-14T13:31:06.905Z",
+        "previous_checked_at": "2026-12-15T01:39:29.199Z",
         "titles": {
           "https://ruskaz.com/": "ТОП казино россии 2026: рейтинг на деньги и мелкие ставки",
           "https://ruskaz.com/igrovye-apparaty-na-dengi/": "Игровые аппараты на деньги — лучшие онлайн от 10 рублей",
-          "https://ruskaz.com/o-proekte/": "О справочнике ТОП Казино России: как работает редакция",
           "https://ruskaz.com/otvetstvennaya-igra/": "Осознанная игра: лимиты, перерывы и поддержка при зависимости",
           "https://ruskaz.com/privacy/": "Защита данных читателей: сведения, cookie и сроки хранения",
+          "https://ruskaz.com/soglashenie/": "Правила пользования сайтом ТОП Казино России и материалами",
           "https://ruskaz.com/top-kazino-na-dengi/": "Интернет казино на деньги: играть с телефона в 2026 году",
           "https://ruskaz.com/top-kazino-rossiya/": "ТОП казино россия на сегодня: лицензированные площадки",
           "https://ruskaz.com/napisat-nam/": "Связь с редакцией ТОП Казино России: вопросы и поправки",
-          "https://ruskaz.com/soglashenie/": "Правила пользования сайтом ТОП Казино России и материалами"
+          "https://ruskaz.com/o-proekte/": "О справочнике ТОП Казино России: как работает редакция"
         }
       },
       "google": {
