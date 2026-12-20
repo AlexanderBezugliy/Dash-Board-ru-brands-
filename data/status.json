@@ -10498,12 +10498,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 3,
         "total": 14,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T03:48:50.912Z",
-        "pages": [],
+        "checked_at": "2026-12-20T23:36:47.503Z",
+        "pages": [
+          "https://normcasino-vip.com/sposoby-oplaty/",
+          "https://normcasino-vip.com/otvetstvennaya-igra/",
+          "https://normcasino-vip.com/o-nas/"
+        ],
         "missing": [
           "https://normcasino-vip.com/",
           "https://normcasino-vip.com/promokody/",
@@ -10512,17 +10516,17 @@
           "https://normcasino-vip.com/katalog-igr/",
           "https://normcasino-vip.com/sport/",
           "https://normcasino-vip.com/rabochee-zerkalo/",
-          "https://normcasino-vip.com/sposoby-oplaty/",
           "https://normcasino-vip.com/faq/",
           "https://normcasino-vip.com/svyaz/",
-          "https://normcasino-vip.com/otvetstvennaya-igra/",
-          "https://normcasino-vip.com/o-nas/",
           "https://normcasino-vip.com/polzovatelskoe-soglashenie/",
           "https://normcasino-vip.com/konfidencialnost/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://normcasino-vip.com/o-nas/": "О нас — Norm Казино: что за площадка и чем она живёт",
+          "https://normcasino-vip.com/sposoby-oplaty/": "Norm Казино: оплата картой Сбербанка и другие методы"
+        }
       },
       "google": {
         "indexed": null,
