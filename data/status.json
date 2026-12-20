@@ -6936,13 +6936,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 4,
+        "indexed": 5,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T02:40:47.350Z",
+        "checked_at": "2026-12-20T22:05:27.238Z",
         "pages": [
           "https://casinotop10ru.com/obratnaya-svyaz/",
+          "https://casinotop10ru.com/otvetstvennaya-igra/",
           "https://casinotop10ru.com/o-proekte/",
           "https://casinotop10ru.com/usloviya/",
           "https://casinotop10ru.com/konfidencialnost/"
@@ -6952,8 +6953,7 @@
           "https://casinotop10ru.com/vyvod-bez-verifikatsii/",
           "https://casinotop10ru.com/reyting-saytov-kazino/",
           "https://casinotop10ru.com/s-vyvodom/",
-          "https://casinotop10ru.com/reyting-kazino-2026-goda/",
-          "https://casinotop10ru.com/otvetstvennaya-igra/"
+          "https://casinotop10ru.com/reyting-kazino-2026-goda/"
         ],
         "dropped": [],
         "previous_checked_at": null,
