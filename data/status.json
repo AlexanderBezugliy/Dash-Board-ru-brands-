@@ -4404,16 +4404,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T00:35:13.864Z",
+        "checked_at": "2026-12-20T18:45:43.511Z",
         "pages": [
           "https://bezverif.com/",
           "https://bezverif.com/luchshie-sloty-na-dengi/",
           "https://bezverif.com/luchshie-mobilnye-kazino/",
-          "https://bezverif.com/pomoshch/",
           "https://bezverif.com/bezopasnaya-igra/",
           "https://bezverif.com/redakciya/",
           "https://bezverif.com/usloviya-ispolzovaniya/",
@@ -4421,19 +4420,22 @@
         ],
         "missing": [
           "https://bezverif.com/igrat-na-realnye-dengi/",
-          "https://bezverif.com/novye-kazino-na-dengi/"
+          "https://bezverif.com/novye-kazino-na-dengi/",
+          "https://bezverif.com/pomoshch/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://bezverif.com/pomoshch/"
+        ],
+        "previous_checked_at": "2026-12-15T00:35:13.864Z",
         "titles": {
           "https://bezverif.com/": "Казино без верификации 2026: ТОП для новичков",
           "https://bezverif.com/bezopasnaya-igra/": "Игра без риска для жизни: лимиты, пауза и помощь",
           "https://bezverif.com/konfidencialnost/": "Политика конфиденциальности: данные и файлы cookie",
           "https://bezverif.com/luchshie-mobilnye-kazino/": "Лучшие мобильные казино на телефоне",
           "https://bezverif.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на рубли в 2026 году",
-          "https://bezverif.com/pomoshch/": "Как написать редакции: вопросы, уточнения и поправки",
           "https://bezverif.com/redakciya/": "О проекте Казино без Верификации и его редакции",
-          "https://bezverif.com/usloviya-ispolzovaniya/": "Условия использования сайта и его материалов"
+          "https://bezverif.com/usloviya-ispolzovaniya/": "Условия использования сайта и его материалов",
+          "https://bezverif.com/pomoshch/": "Как написать редакции: вопросы, уточнения и поправки"
         }
       },
       "google": {
