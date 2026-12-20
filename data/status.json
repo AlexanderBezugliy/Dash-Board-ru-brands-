@@ -13176,31 +13176,35 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 4,
+        "indexed": 0,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T02:58:34.852Z",
-        "pages": [
-          "https://avtomatnadengi.com/kontakty/",
-          "https://avtomatnadengi.com/zashchita-igroka/",
-          "https://avtomatnadengi.com/o-nas/",
-          "https://avtomatnadengi.com/obrabotka-dannyh/"
-        ],
+        "checked_at": "2026-12-20T22:24:40.870Z",
+        "pages": [],
         "missing": [
           "https://avtomatnadengi.com/",
           "https://avtomatnadengi.com/reyting-luchshih-kazino/",
           "https://avtomatnadengi.com/momentalnyy-vyvod/",
           "https://avtomatnadengi.com/kazino-na-telefon/",
           "https://avtomatnadengi.com/reyting-chestnyh-kazino/",
-          "https://avtomatnadengi.com/polzovatelskoe-soglashenie/"
+          "https://avtomatnadengi.com/kontakty/",
+          "https://avtomatnadengi.com/zashchita-igroka/",
+          "https://avtomatnadengi.com/o-nas/",
+          "https://avtomatnadengi.com/polzovatelskoe-soglashenie/",
+          "https://avtomatnadengi.com/obrabotka-dannyh/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://avtomatnadengi.com/kontakty/",
+          "https://avtomatnadengi.com/zashchita-igroka/",
+          "https://avtomatnadengi.com/o-nas/",
+          "https://avtomatnadengi.com/obrabotka-dannyh/"
+        ],
+        "previous_checked_at": "2026-12-15T02:58:34.852Z",
         "titles": {
           "https://avtomatnadengi.com/kontakty/": "Контакты редакции — поддержка и помощь читателям",
-          "https://avtomatnadengi.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
-          "https://avtomatnadengi.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь игроку"
+          "https://avtomatnadengi.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
+          "https://avtomatnadengi.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie"
         }
       },
       "google": {
