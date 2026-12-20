@@ -5515,37 +5515,44 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 5,
         "total": 10,
-        "home": true,
+        "home": false,
         "error": null,
-        "checked_at": "2026-12-15T00:57:35.597Z",
+        "checked_at": "2026-12-20T19:38:24.403Z",
         "pages": [
-          "https://gidkaz.com/",
           "https://gidkaz.com/reytingi-luchshih-kazino/",
           "https://gidkaz.com/luchshie-avtomaty-na-dengi/",
           "https://gidkaz.com/top-chestnyh/",
           "https://gidkaz.com/top-onlayn-kazino/",
+          "https://gidkaz.com/o-kompanii/"
+        ],
+        "missing": [
+          "https://gidkaz.com/",
           "https://gidkaz.com/pomoshch/",
           "https://gidkaz.com/kontrol-igry/",
-          "https://gidkaz.com/o-kompanii/",
           "https://gidkaz.com/usloviya-ispolzovaniya/",
           "https://gidkaz.com/obrabotka-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://gidkaz.com/",
+          "https://gidkaz.com/pomoshch/",
+          "https://gidkaz.com/kontrol-igry/",
+          "https://gidkaz.com/usloviya-ispolzovaniya/",
+          "https://gidkaz.com/obrabotka-dannyh/"
+        ],
+        "previous_checked_at": "2026-12-15T00:57:35.597Z",
         "titles": {
-          "https://gidkaz.com/": "Рейтинг интернет казино 2026: рубли, надежные и популярные",
-          "https://gidkaz.com/kontrol-igry/": "Здоровый подход к азарту: личные лимиты, паузы и поддержка",
           "https://gidkaz.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы 2026 на рубли без обмана",
-          "https://gidkaz.com/o-kompanii/": "О ресурсе Рейтинг интернет казино: принципы работы редакции",
-          "https://gidkaz.com/obrabotka-dannyh/": "Обработка данных посетителей: cookie, сроки и защита сведений",
-          "https://gidkaz.com/pomoshch/": "Контакты редакции: вопросы, замечания и уточнения по материалам",
           "https://gidkaz.com/reytingi-luchshih-kazino/": "Рейтинги лучших казино по отзывам игроков на деньги",
           "https://gidkaz.com/top-chestnyh/": "ТОП честных онлайн казино: ТОП 10 для новичков",
           "https://gidkaz.com/top-onlayn-kazino/": "Рейтинг интернет казино онлайн: ТОП 10 лучших на деньги",
-          "https://gidkaz.com/usloviya-ispolzovaniya/": "Правила пользования сайтом и порядок работы с его материалами"
+          "https://gidkaz.com/o-kompanii/": "О ресурсе Рейтинг интернет казино: принципы работы редакции",
+          "https://gidkaz.com/": "Рейтинг интернет казино 2026: рубли, надежные и популярные",
+          "https://gidkaz.com/pomoshch/": "Контакты редакции: вопросы, замечания и уточнения по материалам",
+          "https://gidkaz.com/kontrol-igry/": "Здоровый подход к азарту: личные лимиты, паузы и поддержка",
+          "https://gidkaz.com/usloviya-ispolzovaniya/": "Правила пользования сайтом и порядок работы с его материалами",
+          "https://gidkaz.com/obrabotka-dannyh/": "Обработка данных посетителей: cookie, сроки и защита сведений"
         }
       },
       "google": {
