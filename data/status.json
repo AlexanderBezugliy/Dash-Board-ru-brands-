@@ -12406,29 +12406,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 9,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:40:36.688Z",
+        "checked_at": "2026-12-21T12:39:39.584Z",
         "pages": [
-          "https://topcasinorub.com/o-sajte/"
-        ],
-        "missing": [
           "https://topcasinorub.com/",
-          "https://topcasinorub.com/kazino-na-realnye-dengi/",
           "https://topcasinorub.com/nadezhnoe-kazino-onlayn/",
           "https://topcasinorub.com/bez-verifikatsii/",
           "https://topcasinorub.com/igrovye-avtomaty-igrat/",
           "https://topcasinorub.com/pomoshch/",
           "https://topcasinorub.com/otvetstvennaya-igra/",
+          "https://topcasinorub.com/o-sajte/",
           "https://topcasinorub.com/soglashenie/",
           "https://topcasinorub.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://topcasinorub.com/kazino-na-realnye-dengi/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://topcasinorub.com/o-sajte/": "О нас — кто ведёт сайт и зачем нужен этот справочник"
+          "https://topcasinorub.com/": "ТОП лучших казино на деньги 2026 — ТОП 10 для новичков",
+          "https://topcasinorub.com/bez-verifikatsii/": "Казино без верификации — рейтинг на телефон и андроид",
+          "https://topcasinorub.com/konfidencialnost/": "Политика конфиденциальности — защита данных и cookie",
+          "https://topcasinorub.com/nadezhnoe-kazino-onlayn/": "Надежное казино онлайн — какое выбрать, обзор и честные площадки",
+          "https://topcasinorub.com/o-sajte/": "О нас — кто ведёт сайт и зачем нужен этот справочник",
+          "https://topcasinorub.com/otvetstvennaya-igra/": "Ответственная игра — лимиты, самоисключение и помощь игроку",
+          "https://topcasinorub.com/pomoshch/": "Контакты редакции — поддержка и помощь читателям",
+          "https://topcasinorub.com/soglashenie/": "Условия использования — пользовательское соглашение сайта"
         }
       },
       "google": {
