@@ -4314,36 +4314,40 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:55:37.141Z",
+        "checked_at": "2026-12-21T20:57:53.599Z",
         "pages": [
           "https://cashspinru.com/",
           "https://cashspinru.com/na-realnye-dengi/",
-          "https://cashspinru.com/luchshie-kazino-na-dengi/",
           "https://cashspinru.com/obratnaya-svyaz/",
           "https://cashspinru.com/igra-bez-riska/",
-          "https://cashspinru.com/o-sajte/",
+          "https://cashspinru.com/o-sajte/"
+        ],
+        "missing": [
+          "https://cashspinru.com/luchshie-kazino-na-dengi/",
+          "https://cashspinru.com/novoe-kazino/",
+          "https://cashspinru.com/popolnenie-ot-200-po-kodu/",
           "https://cashspinru.com/soglashenie/",
           "https://cashspinru.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://cashspinru.com/novoe-kazino/",
-          "https://cashspinru.com/popolnenie-ot-200-po-kodu/"
+        "dropped": [
+          "https://cashspinru.com/luchshie-kazino-na-dengi/",
+          "https://cashspinru.com/soglashenie/",
+          "https://cashspinru.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-20T18:55:37.141Z",
         "titles": {
-          "https://cashspinru.com/": "Казино играть 2026: на рубли, для новичков и официальный сайт",
-          "https://cashspinru.com/igra-bez-riska/": "Разумный подход к азарту: личный бюджет, паузы и где найти помощь",
+          "https://cashspinru.com/": "cashspinru.com",
+          "https://cashspinru.com/igra-bez-riska/": "Ответственная игра: бюджет, перерывы и куда обращаться за помощью",
+          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги — слоты для андроид и айфон",
+          "https://cashspinru.com/o-sajte/": "О справочнике Казино Play: кто его ведёт и для чего он нужен",
+          "https://cashspinru.com/obratnaya-svyaz/": "Написать редакции Казино Play: вопросы, уточнения и жалобы",
           "https://cashspinru.com/luchshie-kazino-na-dengi/": "Лучшие казино онлайн на деньги: рубли, отзывы и вывод на карту",
-          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги: слоты на рубли без впн",
-          "https://cashspinru.com/o-sajte/": "О проекте Казино Play: как работает независимая редакция",
-          "https://cashspinru.com/politika-konfidencialnosti/": "Обработка данных на сайте: что фиксируется, cookie и защита",
           "https://cashspinru.com/soglashenie/": "Соглашение для читателей: правила работы с материалами Казино Play",
-          "https://cashspinru.com/obratnaya-svyaz/": "Связаться с редакцией Казино Play: вопросы, уточнения и правки"
+          "https://cashspinru.com/politika-konfidencialnosti/": "Обработка данных на сайте: что фиксируется, cookie и защита"
         }
       },
       "google": {
