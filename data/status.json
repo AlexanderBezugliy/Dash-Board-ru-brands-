@@ -669,34 +669,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 6,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:09:46.430Z",
+        "checked_at": "2026-12-21T19:19:18.324Z",
         "pages": [
           "https://cazlist.com/",
           "https://cazlist.com/vyvod-sber/",
           "https://cazlist.com/bezdepositnyy-bonus/",
+          "https://cazlist.com/bitkoin-kazino/",
+          "https://cazlist.com/svyaz/",
           "https://cazlist.com/kontrol-igry/",
-          "https://cazlist.com/o-sajte/",
           "https://cazlist.com/politika-konfidencialnosti/"
         ],
         "missing": [
           "https://cazlist.com/depozit-50/",
-          "https://cazlist.com/bitkoin-kazino/",
-          "https://cazlist.com/svyaz/",
+          "https://cazlist.com/o-sajte/",
           "https://cazlist.com/polzovatelskoe-soglashenie/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://cazlist.com/o-sajte/"
+        ],
+        "previous_checked_at": "2026-12-20T18:09:46.430Z",
         "titles": {
-          "https://cazlist.com/": "Список казино онлайн 2026: новые казино и ТОП список рейтинг",
-          "https://cazlist.com/bezdepositnyy-bonus/": "Бездепозитный бонус казино: лучшие казино, новые казино 2026",
-          "https://cazlist.com/o-sajte/": "О проекте ТОП казино: кто ведёт справочник и зачем он нужен",
+          "https://cazlist.com/": "Список казино онлайн: новые и проверенные площадки 2026",
+          "https://cazlist.com/bezdepositnyy-bonus/": "Бездепозитный бонус казино на реальные деньги — 2026",
+          "https://cazlist.com/bitkoin-kazino/": "Биткоин казино на русском языке — с моментальным выводом",
+          "https://cazlist.com/kontrol-igry/": "Игра без вреда: самоконтроль, лимиты и где искать помощь",
+          "https://cazlist.com/svyaz/": "Как связаться с редакцией ТОП казино — форма и почта",
+          "https://cazlist.com/vyvod-sber/": "Казино с выводом на карту сбербанка — на деньги и с телефона",
           "https://cazlist.com/politika-konfidencialnosti/": "Политика конфиденциальности сайта ТОП казино",
-          "https://cazlist.com/vyvod-sber/": "Казино с выводом на карту сбербанка на деньги, мир, быстрый",
-          "https://cazlist.com/kontrol-igry/": "Безопасная игра: лимиты, перерывы и помощь игроку"
+          "https://cazlist.com/o-sajte/": "О проекте ТОП казино: кто ведёт справочник и зачем он нужен"
         }
       },
       "google": {
