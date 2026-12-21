@@ -806,16 +806,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 6,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-16T13:32:38.344Z",
+        "checked_at": "2026-12-21T14:44:58.005Z",
         "pages": [
           "https://freshcaz.com/",
           "https://freshcaz.com/popolnenie-sber/",
           "https://freshcaz.com/horoshaya-otdacha/",
-          "https://freshcaz.com/otvetstvennaya-igra/",
           "https://freshcaz.com/redakciya/",
           "https://freshcaz.com/soglashenie/",
           "https://freshcaz.com/zashchita-dannyh/"
@@ -823,18 +822,21 @@
         "missing": [
           "https://freshcaz.com/po-vyplatam/",
           "https://freshcaz.com/avtomaty-top-10/",
-          "https://freshcaz.com/kontakty/"
+          "https://freshcaz.com/kontakty/",
+          "https://freshcaz.com/otvetstvennaya-igra/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://freshcaz.com/otvetstvennaya-igra/"
+        ],
+        "previous_checked_at": "2026-12-16T13:32:38.344Z",
         "titles": {
-          "https://freshcaz.com/": "freshcaz.com",
-          "https://freshcaz.com/horoshaya-otdacha/": "Игровые автоматы с хорошей отдачей: с высокой, с большой",
-          "https://freshcaz.com/otvetstvennaya-igra/": "Контроль игры: лимиты, перерывы и самоисключение",
-          "https://freshcaz.com/popolnenie-sber/": "Казино, где можно пополнить баланс через Сбер карта и СБП",
-          "https://freshcaz.com/redakciya/": "О проекте Новые Казино: зачем нужен справочник",
-          "https://freshcaz.com/soglashenie/": "Пользовательское соглашение сайта Новые Казино",
-          "https://freshcaz.com/zashchita-dannyh/": "Политика конфиденциальности Новые Казино"
+          "https://freshcaz.com/": "Новые казино 2026 — онлайн на деньги, ТОП и рейтинг",
+          "https://freshcaz.com/horoshaya-otdacha/": "Игровые автоматы с хорошей отдачей — высокий процент и ТОП",
+          "https://freshcaz.com/popolnenie-sber/": "Казино, где можно пополнить баланс через Сбер картой или СБП",
+          "https://freshcaz.com/redakciya/": "Редакция Новые Казино — кто готовит обзоры и подборки",
+          "https://freshcaz.com/soglashenie/": "Пользовательское соглашение — правила работы с материалами",
+          "https://freshcaz.com/zashchita-dannyh/": "Политика конфиденциальности Новые Казино",
+          "https://freshcaz.com/otvetstvennaya-igra/": "Контроль игры: лимиты, перерывы и самоисключение"
         }
       },
       "google": {
