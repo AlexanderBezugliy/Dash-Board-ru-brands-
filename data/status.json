@@ -14020,27 +14020,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 6,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:32:40.900Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-21T12:29:11.852Z",
+        "pages": [
           "https://top-rtp.com/",
-          "https://top-rtp.com/top-2027/",
-          "https://top-rtp.com/depozit-ot-100/",
-          "https://top-rtp.com/top-litsenzionnyh-kazino/",
           "https://top-rtp.com/novoe-kazino/",
           "https://top-rtp.com/napisat-nam/",
           "https://top-rtp.com/zashchita-igroka/",
           "https://top-rtp.com/o-proekte/",
-          "https://top-rtp.com/polzovatelskoe-soglashenie/",
           "https://top-rtp.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://top-rtp.com/top-2027/",
+          "https://top-rtp.com/depozit-ot-100/",
+          "https://top-rtp.com/top-litsenzionnyh-kazino/",
+          "https://top-rtp.com/polzovatelskoe-soglashenie/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://top-rtp.com/": "Какие казино дают выиграть онлайн: на что смотреть в 2026",
+          "https://top-rtp.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям",
+          "https://top-rtp.com/novoe-kazino/": "Новое казино 2026 — что проверить у свежей площадки",
+          "https://top-rtp.com/obrabotka-dannyh/": "Политика конфиденциальности — защита данных и cookie",
+          "https://top-rtp.com/zashchita-igroka/": "Ответственная игра — лимиты, самоисключение и помощь"
+        }
       },
       "google": {
         "indexed": null,
