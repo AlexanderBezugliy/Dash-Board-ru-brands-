@@ -8952,31 +8952,39 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 7,
         "total": 14,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:46:58.539Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-21T12:43:20.018Z",
+        "pages": [
           "https://vodka-casino-online.com/",
-          "https://vodka-casino-online.com/vhod/",
-          "https://vodka-casino-online.com/registraciya/",
           "https://vodka-casino-online.com/bonusy/",
-          "https://vodka-casino-online.com/app/",
-          "https://vodka-casino-online.com/katalog-igr/",
           "https://vodka-casino-online.com/zerkalo/",
-          "https://vodka-casino-online.com/kak-vyvesti-dengi/",
           "https://vodka-casino-online.com/faq/",
-          "https://vodka-casino-online.com/svyaz/",
-          "https://vodka-casino-online.com/bezopasnaya-igra/",
           "https://vodka-casino-online.com/o-nas/",
           "https://vodka-casino-online.com/usloviya/",
           "https://vodka-casino-online.com/politika-konfidencialnosti/"
         ],
+        "missing": [
+          "https://vodka-casino-online.com/vhod/",
+          "https://vodka-casino-online.com/registraciya/",
+          "https://vodka-casino-online.com/app/",
+          "https://vodka-casino-online.com/katalog-igr/",
+          "https://vodka-casino-online.com/kak-vyvesti-dengi/",
+          "https://vodka-casino-online.com/svyaz/",
+          "https://vodka-casino-online.com/bezopasnaya-igra/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://vodka-casino-online.com/": "Vodka Casino: официальный сайт казино онлайн 2027, бонус и слоты",
+          "https://vodka-casino-online.com/bonusy/": "Vodka Casino: бонусы и промокоды для новых и постоянных игроков",
+          "https://vodka-casino-online.com/o-nas/": "О платформе Vodka Casino: кто мы и чем отличаемся",
+          "https://vodka-casino-online.com/politika-konfidencialnosti/": "Политика конфиденциальности Vodka Casino: защита ваших данных",
+          "https://vodka-casino-online.com/usloviya/": "Правила и условия использования сайта Vodka Casino",
+          "https://vodka-casino-online.com/zerkalo/": "Vodka Casino: рабочее зеркало на сегодня, актуальная ссылка"
+        }
       },
       "google": {
         "indexed": null,
