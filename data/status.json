@@ -1516,11 +1516,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:16:21.019Z",
+        "checked_at": "2026-12-21T19:35:59.785Z",
         "pages": [
           "https://rucazrank.com/",
           "https://rucazrank.com/avtomaty-mir/",
@@ -1528,25 +1528,28 @@
           "https://rucazrank.com/sms-popolnenie/",
           "https://rucazrank.com/yumani/",
           "https://rucazrank.com/svyaz/",
-          "https://rucazrank.com/igra-bez-riska/",
           "https://rucazrank.com/o-kompanii/",
           "https://rucazrank.com/usloviya-ispolzovaniya/",
           "https://rucazrank.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://rucazrank.com/igra-bez-riska/"
+        ],
+        "dropped": [
+          "https://rucazrank.com/igra-bez-riska/"
+        ],
+        "previous_checked_at": "2026-12-20T18:16:21.019Z",
         "titles": {
-          "https://rucazrank.com/": "Рейтинг казино россии: российских интернет казино 2026",
-          "https://rucazrank.com/avtomaty-mir/": "Игровые автоматы с выводом на карту мир на деньги 2026",
-          "https://rucazrank.com/igra-bez-riska/": "Ответственная игра: границы, паузы и помощь",
-          "https://rucazrank.com/kakoe-luchshe/": "В какое казино лучше играть онлайн в России",
-          "https://rucazrank.com/konfidencialnost/": "Какие данные собирает сайт и как их защищает",
-          "https://rucazrank.com/o-kompanii/": "О проекте: кто ведёт справочник и для кого он",
-          "https://rucazrank.com/sms-popolnenie/": "Пополнение казино онлайн через смс: оплата и отзывы",
+          "https://rucazrank.com/": "Рейтинг казино россии: лицензионные русские площадки 2026",
+          "https://rucazrank.com/avtomaty-mir/": "Игровые автоматы с выводом на карту мир: на реальные деньги",
+          "https://rucazrank.com/kakoe-luchshe/": "В какое казино лучше играть онлайн в России: с высоким RTP",
+          "https://rucazrank.com/konfidencialnost/": "Политика конфиденциальности: как обрабатываются данные",
+          "https://rucazrank.com/o-kompanii/": "О ресурсе: кто готовит обзоры казино и как это устроено",
+          "https://rucazrank.com/sms-popolnenie/": "Пополнение казино онлайн через смс — оплата и отзывы",
+          "https://rucazrank.com/svyaz/": "Связаться с редакцией — контакты обзорного справочника",
+          "https://rucazrank.com/yumani/": "Казино с пополнением юмани — кошелёк для быстрой оплаты",
           "https://rucazrank.com/usloviya-ispolzovaniya/": "Правила пользования сайтом и его материалами",
-          "https://rucazrank.com/yumani/": "Казино с пополнением юмани: лимиты и вывод",
-          "https://rucazrank.com/svyaz/": "Как написать в редакцию: контакты проекта"
+          "https://rucazrank.com/igra-bez-riska/": "Ответственная игра: границы, паузы и помощь"
         }
       },
       "google": {
