@@ -4850,29 +4850,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 7,
         "total": 10,
         "home": true,
-        "error": "Bright Data: HTTP 200, yandex 502, Challenge resolve failed: max checkbox click tries reached, resolve_fail_cf_max_tries, пустое тело",
-        "checked_at": "2026-12-15T00:48:55.108Z",
+        "error": null,
+        "checked_at": "2026-12-21T11:57:06.304Z",
         "pages": [
-          "https://casinorubli.com/"
-        ],
-        "missing": [
+          "https://casinorubli.com/",
           "https://casinorubli.com/chestnye-onlayn-kazino/",
           "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/",
           "https://casinorubli.com/reyting-chestnyh-kazino/",
-          "https://casinorubli.com/top-onlayn-kazino/",
           "https://casinorubli.com/obratnaya-svyaz/",
-          "https://casinorubli.com/otvetstvennaya-igra/",
           "https://casinorubli.com/o-kompanii/",
-          "https://casinorubli.com/soglashenie/",
+          "https://casinorubli.com/soglashenie/"
+        ],
+        "missing": [
+          "https://casinorubli.com/top-onlayn-kazino/",
+          "https://casinorubli.com/otvetstvennaya-igra/",
           "https://casinorubli.com/obrabotka-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://casinorubli.com/": "Казино на рубли без паспорта: депозиты и вывод без обмана"
+          "https://casinorubli.com/": "Казино на рубли без паспорта — как играть без обмана",
+          "https://casinorubli.com/chestnye-onlayn-kazino/": "Честные онлайн казино: какое выбрать и есть ли выплата в 2026",
+          "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/": "Мобильное казино на деньги без паспорта и без верификации",
+          "https://casinorubli.com/o-kompanii/": "О проекте ТОП Казино без Паспорта: кто ведёт справочник",
+          "https://casinorubli.com/reyting-chestnyh-kazino/": "Рейтинг честных казино 2026: ТОП русских по честности",
+          "https://casinorubli.com/soglashenie/": "Пользовательское соглашение: правила работы с материалами сайта"
         }
       },
       "google": {
