@@ -11724,31 +11724,39 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 7,
         "total": 14,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T05:04:07.698Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-21T13:24:18.876Z",
+        "pages": [
           "https://volkcasino-app.com/",
           "https://volkcasino-app.com/mobilnoe-prilozhenie/",
-          "https://volkcasino-app.com/vhod/",
-          "https://volkcasino-app.com/kak-zaregistrirovatsya/",
           "https://volkcasino-app.com/promokody/",
           "https://volkcasino-app.com/zerkalo/",
-          "https://volkcasino-app.com/sposoby-oplaty/",
           "https://volkcasino-app.com/vyvod-sredstv/",
-          "https://volkcasino-app.com/voprosy/",
           "https://volkcasino-app.com/svyaz/",
+          "https://volkcasino-app.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://volkcasino-app.com/vhod/",
+          "https://volkcasino-app.com/kak-zaregistrirovatsya/",
+          "https://volkcasino-app.com/sposoby-oplaty/",
+          "https://volkcasino-app.com/voprosy/",
           "https://volkcasino-app.com/igra-bez-riska/",
           "https://volkcasino-app.com/o-proekte/",
-          "https://volkcasino-app.com/polzovatelskoe-soglashenie/",
-          "https://volkcasino-app.com/konfidencialnost/"
+          "https://volkcasino-app.com/polzovatelskoe-soglashenie/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://volkcasino-app.com/": "Волк Казино: официальный сайт, рабочее зеркало 2026",
+          "https://volkcasino-app.com/konfidencialnost/": "Волк Казино | политика конфиденциальности и защита данных",
+          "https://volkcasino-app.com/promokody/": "Волк Казино: бонусы, промокоды и акции — турниры 2026",
+          "https://volkcasino-app.com/svyaz/": "Связаться с Волк Казино — поддержка и контакты",
+          "https://volkcasino-app.com/vyvod-sredstv/": "Волк Казино — быстрый вывод денег на карту Мир",
+          "https://volkcasino-app.com/zerkalo/": "Волк Казино: актуальное рабочее зеркало на сегодня"
+        }
       },
       "google": {
         "indexed": null,
