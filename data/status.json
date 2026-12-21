@@ -2780,33 +2780,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 5,
+        "indexed": 0,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-20T18:44:08.736Z",
-        "pages": [
+        "checked_at": "2026-12-21T20:46:25.988Z",
+        "pages": [],
+        "missing": [
+          "https://avtomaty777ru.com/",
+          "https://avtomaty777ru.com/kazino-onlayn-na-dengi-2026/",
+          "https://avtomaty777ru.com/top-onlayn-kazino/",
+          "https://avtomaty777ru.com/mobilnye-kazino/",
+          "https://avtomaty777ru.com/luchshee-kazino-na-dengi/",
           "https://avtomaty777ru.com/pomoshch/",
           "https://avtomaty777ru.com/otvetstvennaya-igra/",
           "https://avtomaty777ru.com/o-nas/",
           "https://avtomaty777ru.com/polzovatelskoe-soglashenie/",
           "https://avtomaty777ru.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://avtomaty777ru.com/",
-          "https://avtomaty777ru.com/kazino-onlayn-na-dengi-2026/",
-          "https://avtomaty777ru.com/top-onlayn-kazino/",
-          "https://avtomaty777ru.com/mobilnye-kazino/",
-          "https://avtomaty777ru.com/luchshee-kazino-na-dengi/"
+        "dropped": [
+          "https://avtomaty777ru.com/pomoshch/",
+          "https://avtomaty777ru.com/otvetstvennaya-igra/",
+          "https://avtomaty777ru.com/o-nas/",
+          "https://avtomaty777ru.com/polzovatelskoe-soglashenie/",
+          "https://avtomaty777ru.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-20T18:44:08.736Z",
         "titles": {
-          "https://avtomaty777ru.com/o-nas/": "О справочнике Автоматы 777: чем занимается редакция",
+          "https://avtomaty777ru.com/pomoshch/": "Автоматы 777: как написать в редакцию и задать вопрос",
           "https://avtomaty777ru.com/otvetstvennaya-igra/": "Игра без риска: лимиты, паузы и поддержка для игроков",
-          "https://avtomaty777ru.com/politika-konfidencialnosti/": "Автоматы 777: как мы храним и защищаем данные посетителей",
+          "https://avtomaty777ru.com/o-nas/": "О справочнике Автоматы 777: чем занимается редакция",
           "https://avtomaty777ru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта Автоматы 777",
-          "https://avtomaty777ru.com/pomoshch/": "Автоматы 777: как написать в редакцию и задать вопрос"
+          "https://avtomaty777ru.com/politika-konfidencialnosti/": "Автоматы 777: как мы храним и защищаем данные посетителей"
         }
       },
       "google": {
