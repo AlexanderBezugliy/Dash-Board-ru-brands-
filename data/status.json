@@ -12938,28 +12938,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 7,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:17:03.571Z",
+        "checked_at": "2026-12-21T12:00:09.989Z",
         "pages": [
-          "https://rucasinospisok.com/o-proekte/"
-        ],
-        "missing": [
           "https://rucasinospisok.com/",
           "https://rucasinospisok.com/luchshie-avtomaty-na-dengi/",
-          "https://rucasinospisok.com/kazino-ot-100-rubley/",
           "https://rucasinospisok.com/igrayushchie-kazino/",
           "https://rucasinospisok.com/mobilnoe-kazino-na-dengi/",
           "https://rucasinospisok.com/svyaz/",
+          "https://rucasinospisok.com/o-proekte/",
+          "https://rucasinospisok.com/usloviya-ispolzovaniya/"
+        ],
+        "missing": [
+          "https://rucasinospisok.com/kazino-ot-100-rubley/",
           "https://rucasinospisok.com/kontrol-igry/",
-          "https://rucasinospisok.com/usloviya-ispolzovaniya/",
           "https://rucasinospisok.com/zashchita-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://rucasinospisok.com/": "Казино лучшие: список и ТОП на 2026 год",
+          "https://rucasinospisok.com/igrayushchie-kazino/": "Играющие казино онлайн — слоты и автоматы на рубли",
+          "https://rucasinospisok.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги — сайты для мобильного",
+          "https://rucasinospisok.com/mobilnoe-kazino-na-dengi/": "Мобильное казино на деньги — версия для iOS и Android",
+          "https://rucasinospisok.com/svyaz/": "Контакты редакции — поддержка и помощь читателям",
+          "https://rucasinospisok.com/usloviya-ispolzovaniya/": "Условия использования — пользовательское соглашение",
           "https://rucasinospisok.com/o-proekte/": "О нас — кто ведёт сайт и зачем он нужен читателю"
         }
       },
