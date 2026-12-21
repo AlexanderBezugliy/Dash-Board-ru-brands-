@@ -382,36 +382,41 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 6,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T05:21:45.733Z",
+        "checked_at": "2026-12-21T13:47:48.165Z",
         "pages": [
           "https://obzorcaz.com/",
           "https://obzorcaz.com/kriptokazino/",
-          "https://obzorcaz.com/na-android/",
+          "https://obzorcaz.com/vyvod-na-kartu/",
           "https://obzorcaz.com/svyaz/",
           "https://obzorcaz.com/zashchita-igroka/",
-          "https://obzorcaz.com/o-nas/",
-          "https://obzorcaz.com/pravila/",
           "https://obzorcaz.com/politika-konfidencialnosti/"
         ],
         "missing": [
-          "https://obzorcaz.com/vyvod-na-kartu/",
-          "https://obzorcaz.com/popolnenie-s-telefona/"
+          "https://obzorcaz.com/popolnenie-s-telefona/",
+          "https://obzorcaz.com/na-android/",
+          "https://obzorcaz.com/o-nas/",
+          "https://obzorcaz.com/pravila/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://obzorcaz.com/na-android/",
+          "https://obzorcaz.com/o-nas/",
+          "https://obzorcaz.com/pravila/"
+        ],
+        "previous_checked_at": "2026-12-15T05:21:45.733Z",
         "titles": {
-          "https://obzorcaz.com/": "Рейтинг лучших казино на реальные деньги 2026",
+          "https://obzorcaz.com/": "Рейтинг лучших казино на реальные деньги по отзывам игроков",
+          "https://obzorcaz.com/politika-konfidencialnosti/": "Политика приватности — как сайт обращается с данными",
+          "https://obzorcaz.com/svyaz/": "Связаться с редакцией — контакты и обратная связь",
+          "https://obzorcaz.com/vyvod-na-kartu/": "Казино с выводом на карту Сбербанка — быстро и онлайн",
+          "https://obzorcaz.com/zashchita-igroka/": "Осознанная игра — лимиты, пауза и где получить поддержку",
           "https://obzorcaz.com/kriptokazino/": "Крипто казино: играть без верификации, рейтинг 2026",
           "https://obzorcaz.com/na-android/": "Казино на андроид: онлайн, казино на реальные деньги",
           "https://obzorcaz.com/o-nas/": "О проекте: кто стоит за справочником и зачем он нужен",
-          "https://obzorcaz.com/politika-konfidencialnosti/": "Как проект обращается с вашими данными и cookies",
-          "https://obzorcaz.com/pravila/": "Пользовательское соглашение — правила работы с сайтом",
-          "https://obzorcaz.com/zashchita-igroka/": "Безопасная игра: лимиты, пауза и самоисключение",
-          "https://obzorcaz.com/svyaz/": "Связаться с редакцией — контакты и обратная связь"
+          "https://obzorcaz.com/pravila/": "Пользовательское соглашение — правила работы с сайтом"
         }
       },
       "google": {
