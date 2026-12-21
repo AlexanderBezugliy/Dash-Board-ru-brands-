@@ -15152,30 +15152,41 @@
       "yandex": {
         "indexed": 5,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T05:32:49.691Z",
+        "checked_at": "2026-12-21T14:16:20.864Z",
         "pages": [
-          "https://newcasino-ru.com/svyaz/",
-          "https://newcasino-ru.com/igra-bez-riska/",
-          "https://newcasino-ru.com/o-nas/",
-          "https://newcasino-ru.com/usloviya-ispolzovaniya/",
-          "https://newcasino-ru.com/obrabotka-dannyh/"
-        ],
-        "missing": [
           "https://newcasino-ru.com/",
           "https://newcasino-ru.com/top-kazino-na-dengi/",
           "https://newcasino-ru.com/igrovye-apparaty/",
           "https://newcasino-ru.com/reyting-litsenzionnyh-kazino/",
           "https://newcasino-ru.com/vyvod-bez-verifikatsii/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://newcasino-ru.com/svyaz/",
+          "https://newcasino-ru.com/igra-bez-riska/",
+          "https://newcasino-ru.com/o-nas/",
+          "https://newcasino-ru.com/usloviya-ispolzovaniya/",
+          "https://newcasino-ru.com/obrabotka-dannyh/"
+        ],
+        "dropped": [
+          "https://newcasino-ru.com/svyaz/",
+          "https://newcasino-ru.com/igra-bez-riska/",
+          "https://newcasino-ru.com/o-nas/",
+          "https://newcasino-ru.com/usloviya-ispolzovaniya/",
+          "https://newcasino-ru.com/obrabotka-dannyh/"
+        ],
+        "previous_checked_at": "2026-12-15T05:32:49.691Z",
         "titles": {
+          "https://newcasino-ru.com/": "newcasino-ru.com",
+          "https://newcasino-ru.com/igrovye-apparaty/": "Игровые аппараты онлайн: легальные, от 50 рублей",
+          "https://newcasino-ru.com/reyting-litsenzionnyh-kazino/": "Рейтинг лицензионных казино — лучшие по версии обзора",
+          "https://newcasino-ru.com/top-kazino-na-dengi/": "ТОП интернет казино — обзор и ТОП 10 для игры онлайн",
+          "https://newcasino-ru.com/vyvod-bez-verifikatsii/": "Казино без верификации при выводе: отзывы и без обмана",
           "https://newcasino-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://newcasino-ru.com/o-nas/": "О нас: кто ведёт сайт и для чего он создан",
-          "https://newcasino-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
-          "https://newcasino-ru.com/usloviya-ispolzovaniya/": "Условия использования сайта и пользовательское соглашение"
+          "https://newcasino-ru.com/usloviya-ispolzovaniya/": "Условия использования сайта и пользовательское соглашение",
+          "https://newcasino-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie"
         }
       },
       "google": {
