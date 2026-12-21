@@ -13483,27 +13483,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 6,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:29:11.319Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-21T12:21:55.512Z",
+        "pages": [
           "https://slotdengi.com/",
-          "https://slotdengi.com/reyting-kazino-2027/",
-          "https://slotdengi.com/nadezhnye-kazino-2027/",
-          "https://slotdengi.com/bez-pasporta/",
           "https://slotdengi.com/novoe-onlayn/",
           "https://slotdengi.com/napisat-nam/",
           "https://slotdengi.com/kontrol-igry/",
           "https://slotdengi.com/redakciya/",
-          "https://slotdengi.com/soglashenie/",
           "https://slotdengi.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://slotdengi.com/reyting-kazino-2027/",
+          "https://slotdengi.com/nadezhnye-kazino-2027/",
+          "https://slotdengi.com/bez-pasporta/",
+          "https://slotdengi.com/soglashenie/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://slotdengi.com/": "Слоты на деньги: играть в игровые версии для андроид",
+          "https://slotdengi.com/napisat-nam/": "Контакты — связь со службой поддержки и помощь читателям",
+          "https://slotdengi.com/novoe-onlayn/": "Новое казино онлайн — новинка 2026 для начинающих",
+          "https://slotdengi.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://slotdengi.com/redakciya/": "О нас — кто стоит за сайтом и зачем нужен ресурс"
+        }
       },
       "google": {
         "indexed": null,
