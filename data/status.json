@@ -1930,13 +1930,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
-        "home": true,
+        "home": false,
         "error": null,
-        "checked_at": "2026-12-15T05:29:12.532Z",
+        "checked_at": "2026-12-21T14:08:15.908Z",
         "pages": [
-          "https://avtomatyru.com/",
           "https://avtomatyru.com/vyvod-tinkoff/",
           "https://avtomatyru.com/avtomaty-sms/",
           "https://avtomatyru.com/spisok-chestnyh/",
@@ -1947,20 +1946,23 @@
           "https://avtomatyru.com/konfidencialnost/"
         ],
         "missing": [
+          "https://avtomatyru.com/",
           "https://avtomatyru.com/top-3/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://avtomatyru.com/"
+        ],
+        "previous_checked_at": "2026-12-15T05:29:12.532Z",
         "titles": {
-          "https://avtomatyru.com/": "Игровые автоматы на деньги: лучшие, с выводом на карту 2026",
-          "https://avtomatyru.com/avtomaty-sms/": "Игровые автоматы пополнение через смс на карту и на деньги",
-          "https://avtomatyru.com/konfidencialnost/": "Обработка данных на сайте: что собираем и зачем",
-          "https://avtomatyru.com/kontakty/": "Написать в редакцию Игровые автоматы на деньги: контакты",
-          "https://avtomatyru.com/kontrol-igry/": "Ответственная игра: свой лимит, перерыв и поддержка",
+          "https://avtomatyru.com/avtomaty-sms/": "Игровые автоматы — пополнение через смс на деньги",
+          "https://avtomatyru.com/konfidencialnost/": "Приватность читателей: какие данные собирает сайт",
+          "https://avtomatyru.com/kontakty/": "Контакты редакции: как написать авторам справочника",
+          "https://avtomatyru.com/kontrol-igry/": "Безопасная игра: личные лимиты, самоисключение и помощь",
+          "https://avtomatyru.com/redakciya/": "Что за ресурс: редакция и принципы подготовки обзоров",
+          "https://avtomatyru.com/spisok-chestnyh/": "Список честных казино онлайн — без обмана и с контролем",
+          "https://avtomatyru.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф без комиссии",
           "https://avtomatyru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта: правила использования",
-          "https://avtomatyru.com/redakciya/": "О редакции Игровые автоматы на деньги: наш подход",
-          "https://avtomatyru.com/spisok-chestnyh/": "Список честных казино онлайн: лучших казино без обмана",
-          "https://avtomatyru.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф онлайн с выводом денег"
+          "https://avtomatyru.com/": "Игровые автоматы на деньги: лучшие, с выводом на карту 2026"
         }
       },
       "google": {
