@@ -17875,27 +17875,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
-        "total": 10,
-        "home": false,
-        "error": null,
-        "checked_at": "2026-12-19T17:00:35.330Z",
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": "Bright Data: HTTP 200, yandex 502, reject element found, reject_element, пустое тело",
+        "checked_at": "2026-12-21T16:19:36.574Z",
         "pages": [],
-        "missing": [
-          "https://mindep-casino.com/",
-          "https://mindep-casino.com/avtomaty-na-realnye-s-vyvodom/",
-          "https://mindep-casino.com/bez-pasporta/",
-          "https://mindep-casino.com/mobilnoe-kazino-na-dengi/",
-          "https://mindep-casino.com/spisok-kazino/",
-          "https://mindep-casino.com/svyaz/",
-          "https://mindep-casino.com/bezopasnaya-igra/",
-          "https://mindep-casino.com/redakciya/",
-          "https://mindep-casino.com/usloviya/",
-          "https://mindep-casino.com/politika-konfidencialnosti/"
-        ],
+        "missing": [],
         "dropped": [],
-        "previous_checked_at": null,
-        "titles": {}
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
