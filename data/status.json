@@ -13891,14 +13891,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 1,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:33:29.463Z",
-        "pages": [],
+        "checked_at": "2026-12-21T12:32:57.387Z",
+        "pages": [
+          "https://top10avtomaty.com/"
+        ],
         "missing": [
-          "https://top10avtomaty.com/",
           "https://top10avtomaty.com/reyting-na-realnye-dengi/",
           "https://top10avtomaty.com/samye-nadezhnye/",
           "https://top10avtomaty.com/spisok-kazino-novye/",
@@ -13911,7 +13912,9 @@
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://top10avtomaty.com/": "Игровые автоматы: ТОП 10 казино ком на 2026 год"
+        }
       },
       "google": {
         "indexed": null,
