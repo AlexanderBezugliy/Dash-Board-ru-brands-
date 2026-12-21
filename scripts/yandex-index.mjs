@@ -52,13 +52,49 @@ async function readDomains() {
   return raw.domains.map((domain) => normalizeDomain(domain))
 }
 
-function selectedDomains(all) {
-  const asked = process.argv.slice(2).map((item) => normalizeDomain(item)).filter(Boolean)
+export const RESUME_MAX_AGE_MS = 24 * 60 * 60 * 1000
+export const MAX_RESUME_PASSES = 4
+
+function parseArgs(argv) {
+  const flags = new Set()
+  const asked = []
+  for (const item of argv) {
+    if (item === "--resume" || item === "--list-remaining") {
+      flags.add(item)
+      continue
+    }
+    const domain = normalizeDomain(item)
+    if (domain) asked.push(domain)
+  }
+  return {
+    resume: flags.has("--resume") || process.env.YANDEX_RESUME === "true",
+    listRemaining: flags.has("--list-remaining"),
+    asked,
+  }
+}
+
+function selectedDomains(all, asked) {
   if (asked.length === 0) return all
   const known = new Set(all)
   const missing = asked.filter((domain) => !known.has(domain))
   if (missing.length) throw new Error(`Нет в списке: ${missing.join(", ")}`)
   return asked
+}
+
+export function needsResumeCheck(yandex, now = Date.now(), maxAgeMs = RESUME_MAX_AGE_MS) {
+  if (!yandex || typeof yandex !== "object") return true
+  if (yandex.error) return true
+  const checkedAt = Date.parse(yandex.checked_at || "")
+  if (!Number.isFinite(checkedAt)) return true
+  return now - checkedAt > maxAgeMs
+}
+
+export function domainsNeedingResume(domains, previous, now = Date.now(), maxAgeMs = RESUME_MAX_AGE_MS) {
+  const pending = domains.filter((domain) => needsResumeCheck(previous.get(domain), now, maxAgeMs))
+  return orderByOldestCheck(
+    pending,
+    new Map(pending.map((domain) => [domain, previous.get(domain)?.checked_at || ""])),
+  )
 }
 
 async function mapPool(items, limit, worker) {
@@ -154,23 +190,39 @@ async function publishStatus(domain, record) {
   }
 }
 
+async function loadPrevious() {
+  const statusPath = join(root, "data", "status.json")
+  const raw = JSON.parse(await readFile(statusPath, "utf8"))
+  if (!Array.isArray(raw?.domains)) throw new Error("В data/status.json нет domains.")
+  return {
+    statusPath,
+    previous: new Map(
+      raw.domains
+        .filter((item) => item && typeof item.domain === "string")
+        .map((item) => [normalizeDomain(item.domain), item.yandex]),
+    ),
+  }
+}
+
 async function main() {
   await loadEnvFile()
+  const args = parseArgs(process.argv.slice(2))
+  const { statusPath, previous } = await loadPrevious()
+  const allDomains = await readDomains()
+  if (args.listRemaining) {
+    for (const domain of domainsNeedingResume(allDomains, previous)) console.log(domain)
+    return
+  }
   const expectedRaw = JSON.parse(await readFile(join(root, "data", "yandex-pages.json"), "utf8"))
   const expectedByDomain = new Map(Object.entries(expectedRaw))
   const apiKey = process.env.BRIGHTDATA_API_KEY?.trim() ?? ""
   if (!apiKey) throw new Error("Нет BRIGHTDATA_API_KEY")
-  const statusPath = join(root, "data", "status.json")
-  const raw = JSON.parse(await readFile(statusPath, "utf8"))
-  if (!Array.isArray(raw?.domains)) throw new Error("В data/status.json нет domains.")
-  const previous = new Map(
-    raw.domains
-      .filter((item) => item && typeof item.domain === "string")
-      .map((item) => [normalizeDomain(item.domain), item.yandex]),
-  )
-  const explicit = process.argv.slice(2).some((item) => normalizeDomain(item))
-  let domains = selectedDomains(await readDomains())
-  if (!explicit) {
+  const explicit = args.asked.length > 0
+  let domains = selectedDomains(allDomains, args.asked)
+  if (!explicit && args.resume) {
+    domains = domainsNeedingResume(domains, previous)
+    console.log(`Продолжение: ${domains.length} доменов без свежей успешной проверки`)
+  } else if (!explicit) {
     domains = orderByOldestCheck(
       domains,
       new Map([...previous].map(([domain, yandex]) => [domain, yandex?.checked_at || ""])),

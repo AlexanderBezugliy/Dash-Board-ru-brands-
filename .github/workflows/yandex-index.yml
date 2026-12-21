@@ -10,9 +10,20 @@ on:
         description: "Домены через запятую. Пусто — проверить все."
         required: false
         type: string
+      resume:
+        description: "true — продолжить только с доменов без свежей успешной проверки."
+        required: false
+        type: string
+        default: "false"
+      pass:
+        description: "Номер прохода общего цикла."
+        required: false
+        type: string
+        default: "1"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   # Ручной запуск выбранных доменов не ждёт общий прогон и не отменяет его.
@@ -41,9 +52,12 @@ jobs:
         env:
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           DOMAINS: ${{ inputs.domains }}
+          YANDEX_RESUME: ${{ inputs.resume == 'true' && 'true' || 'false' }}
         run: |
           if [ -n "$DOMAINS" ]; then
             node scripts/yandex-index.mjs ${DOMAINS//,/ }
+          elif [ "$YANDEX_RESUME" = "true" ]; then
+            node scripts/yandex-index.mjs --resume
           else
             node scripts/yandex-index.mjs
           fi
@@ -59,3 +73,26 @@ jobs:
           fi
           git commit -m "Update Yandex index"
           git push origin HEAD:main
+
+  continue:
+    needs: check
+    if: always() && (github.event.inputs.domains == null || github.event.inputs.domains == '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Continue remaining domains
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECK_RESULT: ${{ needs.check.result }}
+          PASS: ${{ inputs.pass || '1' }}
+        run: node scripts/yandex-continue.mjs
