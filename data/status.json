@@ -11326,33 +11326,42 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 11,
         "total": 14,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:54:50.710Z",
+        "checked_at": "2026-12-21T13:03:10.090Z",
         "pages": [
-          "https://volk-casino-online.com/kontakty/"
-        ],
-        "missing": [
           "https://volk-casino-online.com/",
           "https://volk-casino-online.com/lichnyj-kabinet/",
           "https://volk-casino-online.com/kak-zaregistrirovatsya/",
-          "https://volk-casino-online.com/promo/",
           "https://volk-casino-online.com/skachat-apk/",
-          "https://volk-casino-online.com/stavki-na-sport/",
-          "https://volk-casino-online.com/rabochee-zerkalo/",
           "https://volk-casino-online.com/sposoby-oplaty/",
           "https://volk-casino-online.com/vyvod/",
+          "https://volk-casino-online.com/kontakty/",
           "https://volk-casino-online.com/otvetstvennaya-igra/",
           "https://volk-casino-online.com/o-sajte/",
           "https://volk-casino-online.com/usloviya/",
           "https://volk-casino-online.com/privacy/"
         ],
+        "missing": [
+          "https://volk-casino-online.com/promo/",
+          "https://volk-casino-online.com/stavki-na-sport/",
+          "https://volk-casino-online.com/rabochee-zerkalo/"
+        ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://volk-casino-online.com/kontakty/": "Связаться с поддержкой Volk Casino: чат и почта 24/7"
+          "https://volk-casino-online.com/": "Volk Casino: официальный сайт онлайн, бонус до 500% — 2026",
+          "https://volk-casino-online.com/kak-zaregistrirovatsya/": "Volk Casino: регистрация на официальном сайте и бонус",
+          "https://volk-casino-online.com/kontakty/": "Связаться с поддержкой Volk Casino: чат и почта 24/7",
+          "https://volk-casino-online.com/lichnyj-kabinet/": "Volk Casino: вход в личный кабинет, авторизация без сбоев",
+          "https://volk-casino-online.com/o-sajte/": "Что такое Volk Casino — обзор платформы и клуба «Стая»",
+          "https://volk-casino-online.com/otvetstvennaya-igra/": "Ответственная игра в Volk Casino — лимиты и самоконтроль",
+          "https://volk-casino-online.com/skachat-apk/": "Volk Casino: скачать приложение APK для Android",
+          "https://volk-casino-online.com/sposoby-oplaty/": "Volk Casino: способы оплаты — карты, СБП и кошельки",
+          "https://volk-casino-online.com/usloviya/": "Условия использования Volk Casino — правила и ограничения",
+          "https://volk-casino-online.com/vyvod/": "Volk Casino: быстрый вывод средств на карту Мир"
         }
       },
       "google": {
