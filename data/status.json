@@ -19169,15 +19169,30 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 1,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
-        "pages": [],
-        "missing": [],
+        "checked_at": "2026-12-21T17:46:03.314Z",
+        "pages": [
+          "https://luchshie-avtomaty.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://luchshie-avtomaty.com/",
+          "https://luchshie-avtomaty.com/bez-pasporta/",
+          "https://luchshie-avtomaty.com/bystryy-vyvod/",
+          "https://luchshie-avtomaty.com/reyting-kazino/",
+          "https://luchshie-avtomaty.com/luchshie-kazino-na-dengi/",
+          "https://luchshie-avtomaty.com/napisat-nam/",
+          "https://luchshie-avtomaty.com/igra-bez-riska/",
+          "https://luchshie-avtomaty.com/o-proekte/",
+          "https://luchshie-avtomaty.com/soglashenie/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://luchshie-avtomaty.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie"
+        }
       },
       "google": {
         "indexed": null,
