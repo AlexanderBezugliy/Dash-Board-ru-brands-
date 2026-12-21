@@ -4453,38 +4453,41 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:45:43.511Z",
+        "checked_at": "2026-12-21T20:55:05.755Z",
         "pages": [
           "https://bezverif.com/",
-          "https://bezverif.com/luchshie-sloty-na-dengi/",
-          "https://bezverif.com/luchshie-mobilnye-kazino/",
+          "https://bezverif.com/igrat-na-realnye-dengi/",
+          "https://bezverif.com/novye-kazino-na-dengi/",
+          "https://bezverif.com/pomoshch/",
           "https://bezverif.com/bezopasnaya-igra/",
           "https://bezverif.com/redakciya/",
           "https://bezverif.com/usloviya-ispolzovaniya/",
           "https://bezverif.com/konfidencialnost/"
         ],
         "missing": [
-          "https://bezverif.com/igrat-na-realnye-dengi/",
-          "https://bezverif.com/novye-kazino-na-dengi/",
-          "https://bezverif.com/pomoshch/"
+          "https://bezverif.com/luchshie-sloty-na-dengi/",
+          "https://bezverif.com/luchshie-mobilnye-kazino/"
         ],
         "dropped": [
-          "https://bezverif.com/pomoshch/"
+          "https://bezverif.com/luchshie-sloty-na-dengi/",
+          "https://bezverif.com/luchshie-mobilnye-kazino/"
         ],
-        "previous_checked_at": "2026-12-15T00:35:13.864Z",
+        "previous_checked_at": "2026-12-20T18:45:43.511Z",
         "titles": {
-          "https://bezverif.com/": "Казино без верификации 2026: ТОП для новичков",
-          "https://bezverif.com/bezopasnaya-igra/": "Игра без риска для жизни: лимиты, пауза и помощь",
-          "https://bezverif.com/konfidencialnost/": "Политика конфиденциальности: данные и файлы cookie",
-          "https://bezverif.com/luchshie-mobilnye-kazino/": "Лучшие мобильные казино на телефоне",
-          "https://bezverif.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на рубли в 2026 году",
-          "https://bezverif.com/redakciya/": "О проекте Казино без Верификации и его редакции",
+          "https://bezverif.com/": "Казино без верификации: ТОП и рейтинг для телефона в 2026",
+          "https://bezverif.com/bezopasnaya-igra/": "Игра без вреда: свой бюджет, перерывы и самоисключение",
+          "https://bezverif.com/igrat-na-realnye-dengi/": "Казино онлайн играть на деньги: рубли, блэкджек и ТОП 2026",
+          "https://bezverif.com/konfidencialnost/": "Политика конфиденциальности: как сайт работает с данными",
+          "https://bezverif.com/novye-kazino-na-dengi/": "Новые казино на деньги: как отличить надёжную площадку",
+          "https://bezverif.com/pomoshch/": "Связь с редакцией справочника: письмо, вопрос или поправка",
+          "https://bezverif.com/redakciya/": "Об издании Казино без Верификации: задачи и подход к обзорам",
           "https://bezverif.com/usloviya-ispolzovaniya/": "Условия использования сайта и его материалов",
-          "https://bezverif.com/pomoshch/": "Как написать редакции: вопросы, уточнения и поправки"
+          "https://bezverif.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на рубли в 2026 году",
+          "https://bezverif.com/luchshie-mobilnye-kazino/": "Лучшие мобильные казино на телефоне"
         }
       },
       "google": {
