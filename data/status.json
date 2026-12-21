@@ -242,11 +242,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T05:24:24.236Z",
+        "checked_at": "2026-12-21T13:59:37.103Z",
         "pages": [
           "https://topkazik.com/",
           "https://topkazik.com/chestnye/",
@@ -254,25 +254,28 @@
           "https://topkazik.com/avtomaty-mts/",
           "https://topkazik.com/bonus-za-registratsiyu/",
           "https://topkazik.com/kontakty/",
-          "https://topkazik.com/bezopasnaya-igra/",
+          "https://topkazik.com/bezopasnaya-igra/"
+        ],
+        "missing": [
+          "https://topkazik.com/o-nas/",
+          "https://topkazik.com/pravila/",
+          "https://topkazik.com/zashchita-dannyh/"
+        ],
+        "dropped": [
           "https://topkazik.com/o-nas/",
           "https://topkazik.com/pravila/"
         ],
-        "missing": [
-          "https://topkazik.com/zashchita-dannyh/"
-        ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-15T05:24:24.236Z",
         "titles": {
-          "https://topkazik.com/": "ТОП 10 казино: рейтинг 2026 онлайн на деньги в России",
+          "https://topkazik.com/avtomaty-bystryy-vyvod/": "Игровые автоматы с быстрым выводом на карту Мир",
           "https://topkazik.com/avtomaty-mts/": "Игровые автоматы, которые оплачиваются с телефона МТС",
           "https://topkazik.com/bezopasnaya-igra/": "Безопасная игра: лимиты, самоисключение и помощь игроку",
           "https://topkazik.com/bonus-za-registratsiyu/": "Казино с бонусом за регистрацию без депозита — ТОП",
           "https://topkazik.com/chestnye/": "Честные казино онлайн — какое выбрать из лучших",
           "https://topkazik.com/kontakty/": "Контакты редакции TopKazik.com — связаться с нами",
+          "https://topkazik.com/": "ТОП 10 казино: рейтинг 2026 онлайн на деньги в России",
           "https://topkazik.com/o-nas/": "О проекте TopKazik.com — независимый обзор казино",
-          "https://topkazik.com/pravila/": "Правила пользования сайтом TopKazik.com — условия",
-          "https://topkazik.com/avtomaty-bystryy-vyvod/": "Игровые автоматы с быстрым выводом на карту Мир"
+          "https://topkazik.com/pravila/": "Правила пользования сайтом TopKazik.com — условия"
         }
       },
       "google": {
