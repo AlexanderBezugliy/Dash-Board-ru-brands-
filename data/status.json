@@ -12805,30 +12805,33 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 6,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:28:52.307Z",
+        "checked_at": "2026-12-21T12:19:11.047Z",
         "pages": [
           "https://rucasinotop10.com/",
+          "https://rucasinotop10.com/pomoshch/",
+          "https://rucasinotop10.com/igra-bez-riska/",
+          "https://rucasinotop10.com/o-proekte/",
+          "https://rucasinotop10.com/usloviya-ispolzovaniya/",
           "https://rucasinotop10.com/obrabotka-dannyh/"
         ],
         "missing": [
           "https://rucasinotop10.com/chestnoe-kazino/",
           "https://rucasinotop10.com/luchshie-avtomaty-na-dengi/",
           "https://rucasinotop10.com/vyvod-sber/",
-          "https://rucasinotop10.com/mobilnoe-kazino/",
-          "https://rucasinotop10.com/pomoshch/",
-          "https://rucasinotop10.com/igra-bez-riska/",
-          "https://rucasinotop10.com/o-proekte/",
-          "https://rucasinotop10.com/usloviya-ispolzovaniya/"
+          "https://rucasinotop10.com/mobilnoe-kazino/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://rucasinotop10.com/": "ТОП 10 казино онлайн — рейтинг лучших интернет казино 2026",
-          "https://rucasinotop10.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie"
+          "https://rucasinotop10.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
+          "https://rucasinotop10.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://rucasinotop10.com/pomoshch/": "Контакты редакции — поддержка и помощь читателям",
+          "https://rucasinotop10.com/usloviya-ispolzovaniya/": "Условия использования: правовые нормы и пользовательское соглашение"
         }
       },
       "google": {
