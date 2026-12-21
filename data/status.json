@@ -3625,29 +3625,34 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-20T19:02:38.188Z",
+        "checked_at": "2026-12-21T21:03:41.668Z",
         "pages": [
-          "https://casino100rub.com/napisat-nam/",
+          "https://casino100rub.com/top-kazino-na-dengi/",
+          "https://casino100rub.com/luchshie-sloty-na-dengi/",
           "https://casino100rub.com/zashchita-igroka/",
           "https://casino100rub.com/redakciya/",
-          "https://casino100rub.com/usloviya-ispolzovaniya/",
-          "https://casino100rub.com/politika-konfidencialnosti/"
+          "https://casino100rub.com/usloviya-ispolzovaniya/"
         ],
         "missing": [
           "https://casino100rub.com/",
           "https://casino100rub.com/nadezhnye-kazino-2026/",
-          "https://casino100rub.com/top-kazino-na-dengi/",
           "https://casino100rub.com/top-2026/",
-          "https://casino100rub.com/luchshie-sloty-na-dengi/"
+          "https://casino100rub.com/napisat-nam/",
+          "https://casino100rub.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://casino100rub.com/napisat-nam/",
+          "https://casino100rub.com/politika-konfidencialnosti/"
+        ],
+        "previous_checked_at": "2026-12-20T19:02:38.188Z",
         "titles": {
-          "https://casino100rub.com/politika-konfidencialnosti/": "Политика конфиденциальности: данные посетителей и cookie",
-          "https://casino100rub.com/redakciya/": "О ресурсе Автоматы от 100 Рублей: чем занимается редакция",
+          "https://casino100rub.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на деньги — какие лучше выбрать и играть",
+          "https://casino100rub.com/redakciya/": "Редакция Автоматов от 100 Рублей — чем занимается справочник",
+          "https://casino100rub.com/top-kazino-na-dengi/": "ТОП казино на деньги — лучшие площадки для игры в России",
+          "https://casino100rub.com/zashchita-igroka/": "Защита игрока: личный бюджет, паузы, самоисключение и поддержка",
           "https://casino100rub.com/usloviya-ispolzovaniya/": "Условия пользования сайтом Автоматы от 100 Рублей",
-          "https://casino100rub.com/zashchita-igroka/": "Ответственная игра: бюджет, лимиты, пауза и куда обратиться",
-          "https://casino100rub.com/napisat-nam/": "Связь с редакцией Автоматы от 100 Рублей: вопросы и отзывы"
+          "https://casino100rub.com/napisat-nam/": "Связь с редакцией Автоматы от 100 Рублей: вопросы и отзывы",
+          "https://casino100rub.com/politika-konfidencialnosti/": "Политика конфиденциальности: данные посетителей и cookie"
         }
       },
       "google": {
