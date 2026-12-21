@@ -5023,10 +5023,11 @@
       "yandex": {
         "indexed": 9,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:50:59.751Z",
+        "checked_at": "2026-12-21T20:57:10.081Z",
         "pages": [
+          "https://bonuscazhub.com/",
           "https://bonuscazhub.com/luchshie-avtomaty-na-dengi/",
           "https://bonuscazhub.com/top-onlayn-kazino/",
           "https://bonuscazhub.com/luchshee-na-realnye-dengi/",
@@ -5034,24 +5035,26 @@
           "https://bonuscazhub.com/obratnaya-svyaz/",
           "https://bonuscazhub.com/bezopasnaya-igra/",
           "https://bonuscazhub.com/o-nas/",
-          "https://bonuscazhub.com/usloviya/",
-          "https://bonuscazhub.com/privacy/"
+          "https://bonuscazhub.com/usloviya/"
         ],
         "missing": [
-          "https://bonuscazhub.com/"
+          "https://bonuscazhub.com/privacy/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://bonuscazhub.com/privacy/"
+        ],
+        "previous_checked_at": "2026-12-20T18:50:59.751Z",
         "titles": {
-          "https://bonuscazhub.com/bezopasnaya-igra/": "Безопасная игра: личный лимит, перерыв и куда обратиться",
+          "https://bonuscazhub.com/": "Бонусы казино: как выбрать лучшее казино по условиям",
+          "https://bonuscazhub.com/bezopasnaya-igra/": "Осознанная игра: лимиты, пауза и поддержка при зависимости",
           "https://bonuscazhub.com/luchshee-na-realnye-dengi/": "Лучшее онлайн казино на реальные деньги: отзывы и без обмана",
-          "https://bonuscazhub.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги: россия, сайты, мобильный",
-          "https://bonuscazhub.com/obratnaya-svyaz/": "Написать редакции Бонусы Казино: вопросы и уточнения",
-          "https://bonuscazhub.com/privacy/": "Приватность на сайте Бонусы Казино: данные и cookie",
-          "https://bonuscazhub.com/top-onlayn-kazino/": "Рейтинг новых онлайн казино 2026: как читать список",
-          "https://bonuscazhub.com/top-populyarnye-kazino/": "ТОП популярные казино 2026: слоты и отзывы игроков",
+          "https://bonuscazhub.com/o-nas/": "О проекте Бонусы Казино — задачи и принципы справочника",
+          "https://bonuscazhub.com/obratnaya-svyaz/": "Контакты редакции Бонусов Казино — письмо и уточнения",
+          "https://bonuscazhub.com/top-onlayn-kazino/": "Рейтинг новых онлайн казино — как читать список площадок",
+          "https://bonuscazhub.com/top-populyarnye-kazino/": "ТОП популярные казино 2026 — слоты и выбор по отзывам",
           "https://bonuscazhub.com/usloviya/": "Правила использования сайта — условия работы с обзорами",
-          "https://bonuscazhub.com/o-nas/": "О проекте Бонусы Казино: чем занимается редакция"
+          "https://bonuscazhub.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги: россия, сайты, мобильный",
+          "https://bonuscazhub.com/privacy/": "Приватность на сайте Бонусы Казино: данные и cookie"
         }
       },
       "google": {
