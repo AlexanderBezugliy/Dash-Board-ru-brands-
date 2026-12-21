@@ -14257,14 +14257,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 0,
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-15T04:12:25.856Z",
-        "pages": [
-          "https://rucasinosbonus.com/o-proekte/"
-        ],
+        "checked_at": "2026-12-21T00:01:13.342Z",
+        "pages": [],
         "missing": [
           "https://rucasinosbonus.com/",
           "https://rucasinosbonus.com/luchshee-rossiyskoe/",
@@ -14273,11 +14271,14 @@
           "https://rucasinosbonus.com/avtomaty-tinkoff/",
           "https://rucasinosbonus.com/kontakty/",
           "https://rucasinosbonus.com/igra-bez-riska/",
+          "https://rucasinosbonus.com/o-proekte/",
           "https://rucasinosbonus.com/soglashenie/",
           "https://rucasinosbonus.com/privacy/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://rucasinosbonus.com/o-proekte/"
+        ],
+        "previous_checked_at": "2026-12-15T04:12:25.856Z",
         "titles": {
           "https://rucasinosbonus.com/o-proekte/": "О нас: кто ведёт сайт и зачем он компании читателей"
         }
