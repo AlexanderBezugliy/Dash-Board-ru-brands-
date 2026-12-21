@@ -14792,27 +14792,32 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 3,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-15T04:17:59.742Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-21T12:14:36.940Z",
+        "pages": [
           "https://rucasinostop.com/",
+          "https://rucasinostop.com/obratnaya-svyaz/",
+          "https://rucasinostop.com/usloviya-ispolzovaniya/"
+        ],
+        "missing": [
           "https://rucasinostop.com/avtomaty-na-kartu/",
           "https://rucasinostop.com/top-nadezhnyh-kazino/",
           "https://rucasinostop.com/na-android/",
           "https://rucasinostop.com/bez-verifikatsii/",
-          "https://rucasinostop.com/obratnaya-svyaz/",
           "https://rucasinostop.com/zashchita-igroka/",
           "https://rucasinostop.com/o-nas/",
-          "https://rucasinostop.com/usloviya-ispolzovaniya/",
           "https://rucasinostop.com/zashchita-dannyh/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://rucasinostop.com/": "rucasinostop.com",
+          "https://rucasinostop.com/obratnaya-svyaz/": "Контакты редакции — служба поддержки и помощь читателям",
+          "https://rucasinostop.com/usloviya-ispolzovaniya/": "Условия использования сайта — пользовательское соглашение"
+        }
       },
       "google": {
         "indexed": null,
