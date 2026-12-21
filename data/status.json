@@ -19419,15 +19419,30 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
+        "indexed": 1,
+        "total": 10,
+        "home": false,
         "error": null,
-        "checked_at": null,
-        "pages": [],
-        "missing": [],
+        "checked_at": "2026-12-21T17:36:49.491Z",
+        "pages": [
+          "https://caziknadengi.com/o-nas/"
+        ],
+        "missing": [
+          "https://caziknadengi.com/",
+          "https://caziknadengi.com/horoshaya-otdacha/",
+          "https://caziknadengi.com/igrovoy-avtomat-na-dengi-sberbank/",
+          "https://caziknadengi.com/spisok-kazino-rossii/",
+          "https://caziknadengi.com/bez-pasporta/",
+          "https://caziknadengi.com/kontakty/",
+          "https://caziknadengi.com/bezopasnaya-igra/",
+          "https://caziknadengi.com/pravila/",
+          "https://caziknadengi.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://caziknadengi.com/o-nas/": "О нас: кто ведёт справочник и зачем он нужен"
+        }
       },
       "google": {
         "indexed": null,
