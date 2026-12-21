@@ -1659,36 +1659,38 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:18:21.599Z",
+        "checked_at": "2026-12-21T19:41:43.734Z",
         "pages": [
           "https://slotvyvod.com/",
           "https://slotvyvod.com/spisok-luchshih/",
           "https://slotvyvod.com/horoshaya-otdacha-reyting/",
           "https://slotvyvod.com/svyaz/",
-          "https://slotvyvod.com/zashchita-igroka/",
           "https://slotvyvod.com/o-proekte/",
           "https://slotvyvod.com/soglashenie/",
           "https://slotvyvod.com/obrabotka-dannyh/"
         ],
         "missing": [
           "https://slotvyvod.com/depozit-100/",
-          "https://slotvyvod.com/top-10-avtomatov/"
+          "https://slotvyvod.com/top-10-avtomatov/",
+          "https://slotvyvod.com/zashchita-igroka/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://slotvyvod.com/zashchita-igroka/"
+        ],
+        "previous_checked_at": "2026-12-20T18:18:21.599Z",
         "titles": {
-          "https://slotvyvod.com/": "Игровые автоматы с выводом денег на карту онлайн 2026",
-          "https://slotvyvod.com/horoshaya-otdacha-reyting/": "Рейтинг казино онлайн с хорошей отдачей: ТОП по выплатам",
-          "https://slotvyvod.com/o-proekte/": "О проекте Автоматы с выводом: чем занимается редакция",
-          "https://slotvyvod.com/obrabotka-dannyh/": "Обработка данных на Автоматах с выводом: политика сайта",
-          "https://slotvyvod.com/spisok-luchshih/": "Список лучших онлайн казино: интернет казино на деньги",
-          "https://slotvyvod.com/svyaz/": "Написать в редакцию Автоматов с выводом: контакты",
-          "https://slotvyvod.com/zashchita-igroka/": "Играть без риска: лимиты, паузы и помощь при зависимости",
-          "https://slotvyvod.com/soglashenie/": "Пользовательское соглашение сайта Автоматы с выводом"
+          "https://slotvyvod.com/": "Игровые автоматы с выводом денег на карту от 100 рублей",
+          "https://slotvyvod.com/horoshaya-otdacha-reyting/": "Рейтинг казино онлайн с хорошей отдачей — ТОП по выплатам",
+          "https://slotvyvod.com/o-proekte/": "О справочнике «Автоматы с выводом» — кто ведёт ресурс и зачем",
+          "https://slotvyvod.com/obrabotka-dannyh/": "Политика конфиденциальности — как обрабатываются данные посетителей",
+          "https://slotvyvod.com/spisok-luchshih/": "Список лучших онлайн казино на деньги — обзор лицензионных",
+          "https://slotvyvod.com/svyaz/": "Написать редакции «Автоматов с выводом» — контакты справочника",
+          "https://slotvyvod.com/soglashenie/": "Пользовательское соглашение сайта Автоматы с выводом",
+          "https://slotvyvod.com/zashchita-igroka/": "Играть без риска: лимиты, паузы и помощь при зависимости"
         }
       },
       "google": {
