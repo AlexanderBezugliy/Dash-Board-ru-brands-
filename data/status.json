@@ -529,37 +529,39 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-20T18:33:21.263Z",
+        "checked_at": "2026-12-21T20:46:10.371Z",
         "pages": [
           "https://allkazino.com/",
           "https://allkazino.com/avtomaty-sber/",
           "https://allkazino.com/bez-pasporta/",
           "https://allkazino.com/minimalnyy-depozit/",
-          "https://allkazino.com/reyting-avtomatov/",
           "https://allkazino.com/kontakty/",
           "https://allkazino.com/igra-bez-riska/",
           "https://allkazino.com/o-proekte/",
           "https://allkazino.com/usloviya-ispolzovaniya/"
         ],
         "missing": [
+          "https://allkazino.com/reyting-avtomatov/",
           "https://allkazino.com/privacy/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://allkazino.com/reyting-avtomatov/"
+        ],
+        "previous_checked_at": "2026-12-20T18:33:21.263Z",
         "titles": {
-          "https://allkazino.com/": "Казино на деньги онлайн: рейтинг и ТОП 2026",
+          "https://allkazino.com/": "Казино на деньги онлайн — рейтинг и ТОП с выводом на 2026 год",
+          "https://allkazino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка — на реальные деньги",
           "https://allkazino.com/bez-pasporta/": "Казино без паспорта на деньги — с быстрым выводом",
-          "https://allkazino.com/igra-bez-riska/": "Игра без риска: лимиты, паузы и самоисключение",
+          "https://allkazino.com/igra-bez-riska/": "Игра без риска — как держать азарт под контролем",
           "https://allkazino.com/kontakty/": "Связь с AllKazino.com — контакты для читателей и вопросов",
-          "https://allkazino.com/minimalnyy-depozit/": "ТОП казино с минимальным депозитом: онлайн, на деньги",
+          "https://allkazino.com/minimalnyy-depozit/": "ТОП казино с минимальным депозитом — на реальные деньги в руб",
           "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник",
-          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей",
           "https://allkazino.com/usloviya-ispolzovaniya/": "Условия использования AllKazino.com — правила для посетителей",
-          "https://allkazino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка на деньги"
+          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей"
         }
       },
       "google": {
