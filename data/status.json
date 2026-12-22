@@ -20503,6 +20503,1176 @@
           }
         ]
       }
+    },
+    {
+      "domain": "reiting-casino.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://reiting-casino.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://reiting-casino.com/apparaty/",
+            "slot": "apparaty",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://reiting-casino.com/best-no-passport/",
+            "slot": "best-no-passport",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://reiting-casino.com/withdraw-alfa/",
+            "slot": "withdraw-alfa",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://reiting-casino.com/top-2027/",
+            "slot": "top-2027",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "casreiting.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://casreiting.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casreiting.com/luchshie-sloty/",
+            "slot": "luchshie-sloty",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casreiting.com/spisok-novye/",
+            "slot": "spisok-novye",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casreiting.com/topup-yumani/",
+            "slot": "topup-yumani",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casreiting.com/populyarnye/",
+            "slot": "populyarnye",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "avtomaty-russia.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://avtomaty-russia.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-russia.com/topup-sber/",
+            "slot": "topup-sber",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-russia.com/top-online-2027/",
+            "slot": "top-online-2027",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-russia.com/reyting-dengi-2027/",
+            "slot": "reyting-dengi-2027",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-russia.com/bez-verif-vyvod/",
+            "slot": "bez-verif-vyvod",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "avtomaty-ru.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://avtomaty-ru.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-ru.com/spisok-novye/",
+            "slot": "spisok-novye",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-ru.com/top-rossii/",
+            "slot": "top-rossii",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-ru.com/realnye-dengi/",
+            "slot": "realnye-dengi",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://avtomaty-ru.com/no-passport/",
+            "slot": "no-passport",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "online-top-casino.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://online-top-casino.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://online-top-casino.com/avtomaty-realnye/",
+            "slot": "avtomaty-realnye",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://online-top-casino.com/igrat-dengi/",
+            "slot": "igrat-dengi",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://online-top-casino.com/no-passport/",
+            "slot": "no-passport",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://online-top-casino.com/topup-sms/",
+            "slot": "topup-sms",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "top-casino-ru.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://top-casino-ru.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://top-casino-ru.com/avtomaty-card/",
+            "slot": "avtomaty-card",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://top-casino-ru.com/topup-sbp/",
+            "slot": "topup-sbp",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://top-casino-ru.com/best-casinos/",
+            "slot": "best-casinos",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://top-casino-ru.com/reyting-no-passport/",
+            "slot": "reyting-no-passport",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "rucasinobest.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://rucasinobest.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinobest.com/avtomaty-realnye-karta/",
+            "slot": "avtomaty-realnye-karta",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinobest.com/spisok/",
+            "slot": "spisok",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinobest.com/no-passport/",
+            "slot": "no-passport",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinobest.com/russkoe/",
+            "slot": "russkoe",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "momentvyvod.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://momentvyvod.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://momentvyvod.com/avtomaty-luchshie/",
+            "slot": "avtomaty-luchshie",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://momentvyvod.com/spisok-novye/",
+            "slot": "spisok-novye",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://momentvyvod.com/top-saitov-2027/",
+            "slot": "top-saitov-2027",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://momentvyvod.com/best-casinos/",
+            "slot": "best-casinos",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "casinosites-top.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://casinosites-top.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casinosites-top.com/sloty-onlayn/",
+            "slot": "sloty-onlayn",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casinosites-top.com/igrat-realnye-dengi/",
+            "slot": "igrat-realnye-dengi",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casinosites-top.com/avtomaty-sber/",
+            "slot": "avtomaty-sber",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://casinosites-top.com/no-passport/",
+            "slot": "no-passport",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
+    },
+    {
+      "domain": "rucasinos-top.com",
+      "http": {
+        "code": 200,
+        "alive": false,
+        "error": null
+      },
+      "ru": {
+        "code": null,
+        "state": "pending",
+        "error": null
+      },
+      "rkn": {
+        "listed": null,
+        "error": "реестр РКН не получен"
+      },
+      "yandex": {
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": null,
+        "checked_at": null,
+        "pages": [],
+        "missing": [],
+        "dropped": [],
+        "previous_checked_at": null
+      },
+      "google": {
+        "indexed": null,
+        "coverageState": null,
+        "verdict": null,
+        "lastCrawlTime": null,
+        "error": "нет доступа",
+        "noindex": false,
+        "pages_total": 5,
+        "pages_indexed": 0,
+        "pages_checked": 0,
+        "checked_at": null,
+        "pages": [
+          {
+            "url": "https://rucasinos-top.com/",
+            "slot": "home",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinos-top.com/luchshie-sloty/",
+            "slot": "luchshie-sloty",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinos-top.com/topup-alfa/",
+            "slot": "topup-alfa",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinos-top.com/bez-verif-docs/",
+            "slot": "bez-verif-docs",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          },
+          {
+            "url": "https://rucasinos-top.com/top-dengi/",
+            "slot": "top-dengi",
+            "indexed": null,
+            "coverageState": null,
+            "verdict": null,
+            "lastCrawlTime": null,
+            "pageFetchState": null,
+            "googleCanonical": null,
+            "userCanonical": null,
+            "checked_at": null,
+            "error": "нет доступа",
+            "stale": false,
+            "status_from": null
+          }
+        ]
+      }
     }
   ]
 }
