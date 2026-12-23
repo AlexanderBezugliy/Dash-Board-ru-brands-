@@ -50,7 +50,7 @@ jobs:
 
       - name: Check Yandex index
         env:
-          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          YANDEX_ACCOUNTS_JSON: ${{ secrets.YANDEX_ACCOUNTS_JSON }}
           DOMAINS: ${{ inputs.domains }}
           YANDEX_RESUME: ${{ inputs.resume == 'true' && 'true' || 'false' }}
         run: |

@@ -4,6 +4,7 @@ dist-ssr
 .env
 .env.local
 .env.*.local
+data/yandex-accounts.json
 data/status.json.tmp
 
 .DS_Store

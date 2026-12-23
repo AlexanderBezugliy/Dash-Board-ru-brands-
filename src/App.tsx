@@ -28,7 +28,7 @@ export default function App() {
   async function checkSelected() {
     if (selected.size === 0 || checking) return
     setChecking(true)
-    setCheckNote("Проверяем выбранные домены. Это занимает несколько минут.")
+    setCheckNote("Проверяем выбранные домены через Вебмастер.")
     try {
       const response = await fetch("/api/yandex-index", {
         method: "POST",

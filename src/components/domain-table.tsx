@@ -77,7 +77,7 @@ function YandexPages({ row }: { row: DomainCheck }) {
   if (!row.yandex.checkedAt && rows.length === 0) {
     return (
       <p className="text-sm text-gray-500 dark:text-gray-400">
-        {row.yandex.error ?? "Выдача Яндекса ещё не проверялась."}
+        {row.yandex.error ?? "Страницы в поиске Яндекса ещё не проверялись."}
       </p>
     )
   }
@@ -87,7 +87,7 @@ function YandexPages({ row }: { row: DomainCheck }) {
         <p className="mb-2 text-sm text-gray-500 dark:text-gray-400">{row.yandex.error}</p>
       ) : null}
       <table className="w-full text-left text-sm">
-        <caption className="sr-only">Страницы {row.domain} в выдаче Яндекса</caption>
+        <caption className="sr-only">Страницы {row.domain} в поиске Яндекса</caption>
         <thead>
           <tr className="text-gray-500 dark:text-gray-400">
             <th scope="col" className="py-1 pr-3 font-normal">страница</th>

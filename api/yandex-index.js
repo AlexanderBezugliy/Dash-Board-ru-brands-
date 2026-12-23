@@ -64,5 +64,5 @@ export default async function handler(request, response) {
     response.status(502).send("GitHub не запустил проверку.")
     return
   }
-  response.status(200).send("Проверка запущена. Дата у отмеченных доменов обновится, когда каждый из них будет проверен.")
+  response.status(200).send("Проверка через Вебмастер запущена. Дата у отмеченных доменов обновится, когда каждый из них будет проверен.")
 }

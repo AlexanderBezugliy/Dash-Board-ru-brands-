@@ -3,7 +3,8 @@ import { readFile, rename, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { promisify } from "node:util"
 import { fileURLToPath, pathToFileURL } from "node:url"
-import { droppedSince, searchYandexSite, yandexRecord } from "./yandex-serp.mjs"
+import { droppedSince, yandexRecord } from "./yandex-serp.mjs"
+import { fetchInSearchPages, loadWebmasterAccounts, loadWebmasterIndex } from "./yandex-webmaster.mjs"
 
 const git = promisify(execFile)
 
@@ -215,8 +216,8 @@ async function main() {
   }
   const expectedRaw = JSON.parse(await readFile(join(root, "data", "yandex-pages.json"), "utf8"))
   const expectedByDomain = new Map(Object.entries(expectedRaw))
-  const apiKey = process.env.BRIGHTDATA_API_KEY?.trim() ?? ""
-  if (!apiKey) throw new Error("Нет BRIGHTDATA_API_KEY")
+  const accounts = await loadWebmasterAccounts()
+  const webmasterHosts = await loadWebmasterIndex(accounts)
   const explicit = args.asked.length > 0
   let domains = selectedDomains(allDomains, args.asked)
   if (!explicit && args.resume) {
@@ -229,7 +230,7 @@ async function main() {
     )
   }
 
-  console.log(`Яндекс site: ${domains.length} ${domains.length === 1 ? domains[0] : "доменов"}`)
+  console.log(`Яндекс Вебмастер: ${domains.length} ${domains.length === 1 ? domains[0] : "доменов"}`)
   let writeChain = Promise.resolve()
   function saveDomain(domain, record) {
     writeChain = writeChain.then(async () => {
@@ -246,16 +247,16 @@ async function main() {
   }
   async function checkOne(domain) {
     try {
-      const result = await searchYandexSite(domain, { apiKey })
+      const foundPages = await fetchInSearchPages(webmasterHosts.get(domain))
       const checkedAt = new Date().toISOString()
-      const found = result.pages.map((page) => page.url)
+      const found = foundPages.map((page) => page.url)
       const record = yandexRecord(found, checkedAt, null, expectedUrls(expectedByDomain.get(domain)))
       const prev = previous.get(domain)
       const hadList = Array.isArray(prev?.pages) && prev.checked_at
       record.dropped = hadList ? droppedSince(prev.pages, record.pages) : []
       record.previous_checked_at = record.dropped.length ? prev.checked_at : null
       const titles = {}
-      for (const page of result.pages) {
+      for (const page of foundPages) {
         if (page.title) titles[page.url] = page.title
       }
       const prevTitles = prev?.titles && typeof prev.titles === "object" ? prev.titles : {}
@@ -269,7 +270,7 @@ async function main() {
       await saveDomain(domain, record)
       return record
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Bright Data не ответил"
+      const message = error instanceof Error ? error.message : "Вебмастер не ответил"
       console.error(`Яндекс ${domain}: ${message}`)
       const record = keepPrevious(previous.get(domain), message, new Date().toISOString())
       await saveDomain(domain, record)
@@ -281,18 +282,18 @@ async function main() {
     return Boolean(record?.error) && (!Array.isArray(record.pages) || record.pages.length === 0)
   }
 
-  let found = await mapPool(domains, 1, async (domain) => [domain, await checkOne(domain)])
+  let found = await mapPool(domains, 3, async (domain) => [domain, await checkOne(domain)])
   const again = found.filter(([, record]) => missedData(record)).map(([domain]) => domain)
   if (again.length) {
     console.log(`Повтор без данных: ${again.length}`)
     await new Promise((resolve) => setTimeout(resolve, 15000))
-    const retried = await mapPool(again, 1, async (domain) => [domain, await checkOne(domain)])
+    const retried = await mapPool(again, 3, async (domain) => [domain, await checkOne(domain)])
     const byRetry = new Map(retried)
     found = found.map(([domain, record]) => [domain, byRetry.get(domain) || record])
   }
   const byDomain = new Map(found)
   const homes = [...byDomain.values()].filter((item) => item.home === true).length
-  console.log(`Записано ${byDomain.size}. Главная в выдаче у ${homes}.`)
+  console.log(`Записано ${byDomain.size}. Главная в поиске у ${homes}.`)
 }
 
 const isDirectRun = process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url

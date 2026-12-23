@@ -330,7 +330,7 @@ export function yandexGroups(row: DomainCheck): {
 export function yandexLabel(row: DomainCheck): string {
   const info = row.yandex
   if (!info.checkedAt && info.pages.length === 0 && !info.error) return "ожидание"
-  if (info.error && info.pages.length === 0 && info.missing.length === 0) return "нет ответа"
+  if (info.error && info.pages.length === 0 && info.missing.length === 0) return info.error
   if (info.indexed !== null && info.total) return `${info.indexed}/${info.total}`
   if (info.home === false) return "✗ главная"
   return formatIndexed(info.indexed ?? info.pages.length)
