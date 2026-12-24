@@ -2,7 +2,6 @@ import sitesDocument from "../data/sites.json" with { type: "json" }
 
 const REPO = "AlexanderBezugliy/Dash-Board-ru-brands-"
 const WORKFLOW = "yandex-index.yml"
-const MAX_DOMAINS = 30
 
 function domainName(value) {
   return String(value || "")
@@ -40,10 +39,6 @@ export default async function handler(request, response) {
   const selected = [...new Set(asked)].filter((domain) => known.has(domain))
   if (selected.length === 0) {
     response.status(400).send("Выберите домен из списка")
-    return
-  }
-  if (selected.length > MAX_DOMAINS) {
-    response.status(400).send(`За один раз можно отметить не больше ${MAX_DOMAINS} доменов.`)
     return
   }
 

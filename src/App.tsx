@@ -25,6 +25,21 @@ export default function App() {
     })
   }
 
+  function toggleVisible() {
+    const visibleDomains = visible.map((row) => row.domain)
+    const allVisibleSelected =
+      visibleDomains.length > 0 && visibleDomains.every((domain) => selected.has(domain))
+    setSelected((current) => {
+      const next = new Set(current)
+      if (allVisibleSelected) {
+        for (const domain of visibleDomains) next.delete(domain)
+      } else {
+        for (const domain of visibleDomains) next.add(domain)
+      }
+      return next
+    })
+  }
+
   async function checkSelected() {
     if (selected.size === 0 || checking) return
     setChecking(true)
@@ -79,8 +94,12 @@ export default function App() {
               {checking ? "Проверяем…" : "Проверить индексацию сейчас"}
             </button>
             {selected.size === 0 ? (
-              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">Отметьте домен галочкой в таблице.</p>
-            ) : null}
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                Отметьте домены галочкой в таблице или выберите все сверху.
+              </p>
+            ) : (
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">Выбрано {selected.size}.</p>
+            )}
             {checkNote ? <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">{checkNote}</p> : null}
           </div>
           <div className="flex items-end gap-3">
@@ -119,6 +138,7 @@ export default function App() {
             query={query}
             selected={selected}
             onToggle={toggleSelected}
+            onToggleAll={toggleVisible}
           />
         </div>
       </div>

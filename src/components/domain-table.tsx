@@ -1,5 +1,33 @@
-import { Fragment, useState } from "react"
+import { Fragment, useEffect, useRef, useState } from "react"
 import { rowHasProblem, yandexGroups, yandexLabel, type DomainCheck } from "@/lib/records"
+
+function SelectAllCheckbox({
+  checked,
+  indeterminate,
+  disabled,
+  onChange,
+}: {
+  checked: boolean
+  indeterminate: boolean
+  disabled: boolean
+  onChange: () => void
+}) {
+  const ref = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    if (ref.current) ref.current.indeterminate = indeterminate
+  }, [indeterminate])
+  return (
+    <input
+      ref={ref}
+      type="checkbox"
+      checked={checked}
+      disabled={disabled}
+      aria-label={checked ? "Снять выбор со всех доменов в списке" : "Выбрать все домены в списке"}
+      onChange={onChange}
+      className="size-4 accent-blue-600 disabled:cursor-not-allowed disabled:opacity-40"
+    />
+  )
+}
 
 function toneClass(tone: "plain" | "quiet" | "stamp" | "alive" | "alarm"): string {
   if (tone === "alive") return "text-alive"
@@ -126,13 +154,18 @@ export function DomainTable({
   query,
   selected,
   onToggle,
+  onToggleAll,
 }: {
   rows: DomainCheck[]
   query: string
   selected: ReadonlySet<string>
   onToggle: (domain: string) => void
+  onToggleAll: () => void
 }) {
   const [openDomain, setOpenDomain] = useState<string | null>(null)
+  const visibleSelected = rows.filter((row) => selected.has(row.domain)).length
+  const allVisibleSelected = rows.length > 0 && visibleSelected === rows.length
+  const someVisibleSelected = visibleSelected > 0 && !allVisibleSelected
   return (
     <div className="min-h-0 flex-1 overflow-auto">
       <table className="w-full min-w-[920px] border-collapse text-left">
@@ -140,7 +173,12 @@ export function DomainTable({
         <thead className="sticky top-0 z-10 bg-white dark:bg-gray-900">
           <tr className="border-b border-gray-200 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
             <th scope="col" className="w-10 px-3 py-3 font-normal">
-              <span className="sr-only">Выбор</span>
+              <SelectAllCheckbox
+                checked={allVisibleSelected}
+                indeterminate={someVisibleSelected}
+                disabled={rows.length === 0}
+                onChange={onToggleAll}
+              />
             </th>
             <th scope="col" className="px-4 py-3 font-normal">
               Домен
