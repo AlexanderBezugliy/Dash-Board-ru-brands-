@@ -3448,7 +3448,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-23T12:44:00.714Z",
+        "checked_at": "2026-12-24T22:50:36.896Z",
         "pages": [
           "https://topnadengi.com/",
           "https://topnadengi.com/sloty-na-dengi/",
@@ -3463,10 +3463,8 @@
           "https://topnadengi.com/spisok-kazino-novye/",
           "https://topnadengi.com/o-sajte/"
         ],
-        "dropped": [
-          "https://topnadengi.com/o-sajte/"
-        ],
-        "previous_checked_at": "2026-12-20T21:37:47.686Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://topnadengi.com/sloty-na-dengi/": "Слоты на деньги — играть с карты Сбербанка или Киви",
           "https://topnadengi.com/svyaz/": "Связаться с редакцией ТОП Казино — вопросы и замечания",
@@ -3475,8 +3473,7 @@
           "https://topnadengi.com/zashchita-igroka/": "Ответственная игра: границы, паузы и где получить помощь",
           "https://topnadengi.com/privacy/": "Политика конфиденциальности — как сайт хранит данные посетителей",
           "https://topnadengi.com/top-onlayn-kazino/": "ТОП рейтинг онлайн казино по выплатам — ТОП-20 надёжных",
-          "https://topnadengi.com/": "ТОП казино на реальные деньги — онлайн, рубли, 2026",
-          "https://topnadengi.com/o-sajte/": "О нас: чем занимается независимый справочник по казино"
+          "https://topnadengi.com/": "ТОП казино на реальные деньги — онлайн, рубли, 2026"
         }
       },
       "google": {
