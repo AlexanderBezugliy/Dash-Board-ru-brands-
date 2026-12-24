@@ -6935,7 +6935,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-23T12:44:01.186Z",
+        "checked_at": "2026-12-24T22:51:11.398Z",
         "pages": [
           "https://casinotop10ru.com/",
           "https://casinotop10ru.com/otvetstvennaya-igra/"
@@ -6950,20 +6950,11 @@
           "https://casinotop10ru.com/usloviya/",
           "https://casinotop10ru.com/konfidencialnost/"
         ],
-        "dropped": [
-          "https://casinotop10ru.com/obratnaya-svyaz/",
-          "https://casinotop10ru.com/o-proekte/",
-          "https://casinotop10ru.com/usloviya/",
-          "https://casinotop10ru.com/konfidencialnost/"
-        ],
-        "previous_checked_at": "2026-12-20T22:05:27.238Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://casinotop10ru.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, перерывы и где найти поддержку",
-          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России — 2026",
-          "https://casinotop10ru.com/obratnaya-svyaz/": "Написать в редакцию ТОП 10 Казино: вопросы, замечания, уточнения",
-          "https://casinotop10ru.com/o-proekte/": "О справочнике ТОП 10 Казино: чем занимается редакция и как работает",
-          "https://casinotop10ru.com/usloviya/": "Условия пользования сайтом ТОП 10 Казино и его материалами",
-          "https://casinotop10ru.com/konfidencialnost/": "Политика конфиденциальности ТОП 10 Казино: данные и cookie"
+          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России — 2026"
         }
       },
       "google": {
