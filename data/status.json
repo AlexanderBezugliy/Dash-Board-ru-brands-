@@ -17976,15 +17976,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:40.189Z",
+        "checked_at": "2026-12-25T14:18:37.241Z",
         "pages": [
-          "https://fastcaz-ru.com/redakciya/"
-        ],
-        "missing": [
           "https://fastcaz-ru.com/",
           "https://fastcaz-ru.com/reyting-kazino/",
           "https://fastcaz-ru.com/oplata-megafon/",
@@ -17992,13 +17989,24 @@
           "https://fastcaz-ru.com/luchshee-na-telefon/",
           "https://fastcaz-ru.com/svyaz/",
           "https://fastcaz-ru.com/otvetstvennaya-igra/",
+          "https://fastcaz-ru.com/redakciya/",
           "https://fastcaz-ru.com/usloviya-ispolzovaniya/",
           "https://fastcaz-ru.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://fastcaz-ru.com/redakciya/": "О нас: кто стоит за сайтом Fastcaz RU"
+          "https://fastcaz-ru.com/redakciya/": "О нас: кто стоит за сайтом Fastcaz RU",
+          "https://fastcaz-ru.com/novye-kazino/": "Новые казино на деньги: на что смотреть перед игрой",
+          "https://fastcaz-ru.com/": "Казино с быстрым выводом средств на карту Сбербанка",
+          "https://fastcaz-ru.com/svyaz/": "Контакты и связь с редакцией Fastcaz RU",
+          "https://fastcaz-ru.com/reyting-kazino/": "Рейтинг онлайн казино по отзывам и репутации",
+          "https://fastcaz-ru.com/otvetstvennaya-igra/": "Ответственная игра: лимиты и самоисключение игроку",
+          "https://fastcaz-ru.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://fastcaz-ru.com/usloviya-ispolzovaniya/": "Условия использования сайта и пользовательское соглашение",
+          "https://fastcaz-ru.com/oplata-megafon/": "Игровые автоматы с пополнением через мегафон без верификации",
+          "https://fastcaz-ru.com/luchshee-na-telefon/": "Лучшие мобильные онлайн казино: слоты и рейтинг"
         }
       },
       "google": {
