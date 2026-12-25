@@ -21922,14 +21922,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 0,
         "total": 10,
         "home": false,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-22T11:46:20.919Z",
-        "pages": [
-          "https://avtomaty-russia.com/o-proekte/"
-        ],
+        "error": null,
+        "checked_at": "2026-12-25T14:19:31.040Z",
+        "pages": [],
         "missing": [
           "https://avtomaty-russia.com/",
           "https://avtomaty-russia.com/popolnenie-sber/",
@@ -21938,11 +21936,14 @@
           "https://avtomaty-russia.com/bez-verifikatsii-vyvod/",
           "https://avtomaty-russia.com/obratnaya-svyaz/",
           "https://avtomaty-russia.com/otvetstvennaya-igra/",
+          "https://avtomaty-russia.com/o-proekte/",
           "https://avtomaty-russia.com/polzovatelskoe-soglashenie/",
           "https://avtomaty-russia.com/konfidencialnost/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://avtomaty-russia.com/o-proekte/"
+        ],
+        "previous_checked_at": "2026-12-22T11:46:20.919Z",
         "titles": {
           "https://avtomaty-russia.com/o-proekte/": "О нас — независимый справочник по игровым автоматам"
         }
