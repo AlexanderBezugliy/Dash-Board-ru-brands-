@@ -22442,15 +22442,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:25.461Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:37.996Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://rucasinobest.com/",
+          "https://rucasinobest.com/avtomaty-realnye-na-kartu/",
+          "https://rucasinobest.com/spisok-kazino/",
+          "https://rucasinobest.com/bez-pasporta/",
+          "https://rucasinobest.com/russkoe-kazino-onlayn/",
+          "https://rucasinobest.com/obratnaya-svyaz/",
+          "https://rucasinobest.com/otvetstvennaya-igra/",
+          "https://rucasinobest.com/o-sajte/",
+          "https://rucasinobest.com/soglashenie/",
+          "https://rucasinobest.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
