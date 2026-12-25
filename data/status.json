@@ -20356,12 +20356,13 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 2,
         "total": 10,
         "home": false,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-21T17:46:03.314Z",
+        "error": null,
+        "checked_at": "2026-12-25T14:19:09.501Z",
         "pages": [
+          "https://luchshie-avtomaty.com/o-proekte/",
           "https://luchshie-avtomaty.com/obrabotka-dannyh/"
         ],
         "missing": [
@@ -20372,12 +20373,12 @@
           "https://luchshie-avtomaty.com/luchshie-kazino-na-dengi/",
           "https://luchshie-avtomaty.com/napisat-nam/",
           "https://luchshie-avtomaty.com/igra-bez-riska/",
-          "https://luchshie-avtomaty.com/o-proekte/",
           "https://luchshie-avtomaty.com/soglashenie/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://luchshie-avtomaty.com/o-proekte/": "О нас: чем занимается сайт и кто его ведёт",
           "https://luchshie-avtomaty.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie"
         }
       },
