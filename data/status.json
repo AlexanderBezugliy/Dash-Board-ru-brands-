@@ -8847,7 +8847,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:56.439Z",
+        "checked_at": "2026-12-25T14:58:22.885Z",
         "pages": [
           "https://flagman-casino-play.com/",
           "https://flagman-casino-play.com/app/",
@@ -8866,10 +8866,8 @@
         "missing": [
           "https://flagman-casino-play.com/sozdat-akkaunt/"
         ],
-        "dropped": [
-          "https://flagman-casino-play.com/sozdat-akkaunt/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:25.590Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://flagman-casino-play.com/pravila/": "Правила и условия Флагман Казино: что нужно знать игроку ",
           "https://flagman-casino-play.com/app/": "Флагман Казино: скачать приложение на андроид (APK)  ",
@@ -8883,8 +8881,7 @@
           "https://flagman-casino-play.com/zerkalo/": "Флагман Казино: рабочее зеркало на сегодня  ",
           "https://flagman-casino-play.com/sloty/": "Флагман Казино | играть в игровые автоматы онлайн  ",
           "https://flagman-casino-play.com/privacy/": "Политика конфиденциальности Флагман Казино — защита данных ",
-          "https://flagman-casino-play.com/podderzhka/": "Служба поддержки Флагман Казино — свяжитесь с нами ",
-          "https://flagman-casino-play.com/sozdat-akkaunt/": "Флагман Казино: регистрация нового аккаунта за пару минут  "
+          "https://flagman-casino-play.com/podderzhka/": "Служба поддержки Флагман Казино — свяжитесь с нами "
         }
       },
       "google": {
