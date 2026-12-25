@@ -18536,31 +18536,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:45.950Z",
+        "checked_at": "2026-12-25T14:18:44.694Z",
         "pages": [
-          "https://top-na-dengi.com/kontakty/",
-          "https://top-na-dengi.com/igra-bez-riska/",
-          "https://top-na-dengi.com/o-sajte/"
-        ],
-        "missing": [
           "https://top-na-dengi.com/",
           "https://top-na-dengi.com/luchshie-sloty/",
           "https://top-na-dengi.com/top-kazino/",
           "https://top-na-dengi.com/vyvod-na-kartu/",
           "https://top-na-dengi.com/popolnenie-mts/",
+          "https://top-na-dengi.com/kontakty/",
+          "https://top-na-dengi.com/igra-bez-riska/",
+          "https://top-na-dengi.com/o-sajte/",
           "https://top-na-dengi.com/usloviya/",
           "https://top-na-dengi.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://top-na-dengi.com/o-sajte/": "О нас: сайт, компания и принципы работы ресурса",
+          "https://top-na-dengi.com/kontakty/": "Контакты: служба поддержки и связь с редакцией",
           "https://top-na-dengi.com/igra-bez-riska/": "Ответственная игра — лимиты и самоисключение игроку",
-          "https://top-na-dengi.com/kontakty/": "Контакты: служба поддержки и связь с редакцией"
+          "https://top-na-dengi.com/obrabotka-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://top-na-dengi.com/vyvod-na-kartu/": "Казино с выводом на карту: рейтинг площадок на рубли",
+          "https://top-na-dengi.com/usloviya/": "Условия использования — пользовательское соглашение",
+          "https://top-na-dengi.com/popolnenie-mts/": "Игровые автоматы с оплатой с телефона МТС",
+          "https://top-na-dengi.com/luchshie-sloty/": "Лучшие онлайн слоты этого года — выбор на 2027",
+          "https://top-na-dengi.com/": "Казино на реальные деньги с выводом: игры и касса",
+          "https://top-na-dengi.com/top-kazino/": "ТОП 10 казино — лучшие площадки для игры в 2027"
         }
       },
       "google": {
