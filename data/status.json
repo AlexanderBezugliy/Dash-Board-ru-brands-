@@ -13464,14 +13464,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:58.761Z",
+        "checked_at": "2026-12-25T14:17:39.946Z",
         "pages": [
           "https://rucasinospisok.com/",
           "https://rucasinospisok.com/luchshie-avtomaty-na-dengi/",
+          "https://rucasinospisok.com/kazino-ot-100-rubley/",
           "https://rucasinospisok.com/igrayushchie-kazino/",
           "https://rucasinospisok.com/mobilnoe-kazino-na-dengi/",
           "https://rucasinospisok.com/svyaz/",
@@ -13480,21 +13481,20 @@
           "https://rucasinospisok.com/usloviya-ispolzovaniya/",
           "https://rucasinospisok.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://rucasinospisok.com/kazino-ot-100-rubley/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://rucasinospisok.com/o-proekte/": "О нас — кто ведёт сайт и зачем он нужен читателю",
-          "https://rucasinospisok.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги — сайты для мобильного",
-          "https://rucasinospisok.com/svyaz/": "Контакты редакции — поддержка и помощь читателям",
-          "https://rucasinospisok.com/kontrol-igry/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://rucasinospisok.com/zashchita-dannyh/": "Политика конфиденциальности — защита данных и cookie",
+          "https://rucasinospisok.com/mobilnoe-kazino-na-dengi/": "Мобильное казино на деньги — версия для iOS и Android",
+          "https://rucasinospisok.com/kontrol-igry/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://rucasinospisok.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги — сайты для мобильного",
+          "https://rucasinospisok.com/kazino-ot-100-rubley/": "Казино от 100 рублей — депозит и игра на деньги",
           "https://rucasinospisok.com/": "Казино лучшие: список и ТОП на 2026 год",
-          "https://rucasinospisok.com/igrayushchie-kazino/": "Играющие казино онлайн — слоты и автоматы на рубли",
           "https://rucasinospisok.com/usloviya-ispolzovaniya/": "Условия использования — пользовательское соглашение",
-          "https://rucasinospisok.com/mobilnoe-kazino-na-dengi/": "Мобильное казино на деньги — версия для iOS и Android"
+          "https://rucasinospisok.com/svyaz/": "Контакты редакции — поддержка и помощь читателям",
+          "https://rucasinospisok.com/o-proekte/": "О нас — кто ведёт сайт и зачем он нужен читателю",
+          "https://rucasinospisok.com/igrayushchie-kazino/": "Играющие казино онлайн — слоты и автоматы на рубли"
         }
       },
       "google": {
