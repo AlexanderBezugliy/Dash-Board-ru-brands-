@@ -23216,15 +23216,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:33.979Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:49.643Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://reiting-avtomatov.com/",
+          "https://reiting-avtomatov.com/top-2027/",
+          "https://reiting-avtomatov.com/top-5/",
+          "https://reiting-avtomatov.com/vyvod-vtb/",
+          "https://reiting-avtomatov.com/bonus-kazino/",
+          "https://reiting-avtomatov.com/pomoshch/",
+          "https://reiting-avtomatov.com/bezopasnaya-igra/",
+          "https://reiting-avtomatov.com/o-proekte/",
+          "https://reiting-avtomatov.com/pravila/",
+          "https://reiting-avtomatov.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
