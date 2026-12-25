@@ -3077,16 +3077,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:32.587Z",
+        "checked_at": "2026-12-25T14:15:49.720Z",
         "pages": [
           "https://popcasinoru.com/",
           "https://popcasinoru.com/top-onlayn-kazino/",
           "https://popcasinoru.com/reyting-na-realnye-dengi/",
-          "https://popcasinoru.com/bez-pasporta/",
           "https://popcasinoru.com/sloty-onlayn-na-dengi/",
           "https://popcasinoru.com/pomoshch/",
           "https://popcasinoru.com/bezopasnaya-igra/",
@@ -3094,20 +3093,24 @@
           "https://popcasinoru.com/polzovatelskoe-soglashenie/",
           "https://popcasinoru.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://popcasinoru.com/bez-pasporta/"
+        ],
+        "dropped": [
+          "https://popcasinoru.com/bez-pasporta/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:32.587Z",
         "titles": {
-          "https://popcasinoru.com/sloty-onlayn-na-dengi/": "Слоты онлайн на деньги: честные автоматы, вывод на карту",
-          "https://popcasinoru.com/bezopasnaya-igra/": "Игра в меру: личные лимиты, паузы и самоисключение",
-          "https://popcasinoru.com/": "Популярные казино для игроков: сайты на рубли и деньги",
-          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, отзывы и риски",
-          "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и отзывы",
           "https://popcasinoru.com/privacy/": "Политика конфиденциальности: какие данные получает сайт",
           "https://popcasinoru.com/polzovatelskoe-soglashenie/": "Условия пользования сайтом: правила работы с обзорами",
-          "https://popcasinoru.com/pomoshch/": "Связаться с редакцией справочника: вопросы, правки, жалобы",
           "https://popcasinoru.com/o-kompanii/": "О проекте «Популярные Казино»: что это за справочник",
-          "https://popcasinoru.com/top-onlayn-kazino/": "ТОП лучших казино на деньги — рейтинг для новичков, ТОП 10"
+          "https://popcasinoru.com/": "Популярные казино для игроков: сайты на рубли и деньги",
+          "https://popcasinoru.com/pomoshch/": "Связаться с редакцией справочника: вопросы, правки, жалобы",
+          "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и отзывы",
+          "https://popcasinoru.com/top-onlayn-kazino/": "ТОП лучших казино на деньги — рейтинг для новичков, ТОП 10",
+          "https://popcasinoru.com/sloty-onlayn-na-dengi/": "Слоты онлайн на деньги: честные автоматы, вывод на карту",
+          "https://popcasinoru.com/bezopasnaya-igra/": "Игра в меру: личные лимиты, паузы и самоисключение",
+          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, отзывы и риски"
         }
       },
       "google": {
