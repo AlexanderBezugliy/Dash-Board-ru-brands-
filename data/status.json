@@ -14028,7 +14028,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:04.386Z",
+        "checked_at": "2026-12-25T14:17:47.799Z",
         "pages": [
           "https://slotdengi.com/",
           "https://slotdengi.com/bez-pasporta/",
@@ -14046,14 +14046,14 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://slotdengi.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
-          "https://slotdengi.com/bez-pasporta/": "Казино на деньги без паспорта — где дают играть без обмана",
-          "https://slotdengi.com/novoe-onlayn/": "Новое казино онлайн — новинка 2026 для начинающих",
-          "https://slotdengi.com/soglashenie/": "Условия использования: правовые нюансы и пользовательское соглашение",
           "https://slotdengi.com/redakciya/": "О нас — кто стоит за сайтом и зачем нужен ресурс",
-          "https://slotdengi.com/": "Слоты на деньги: играть в игровые версии для андроид",
+          "https://slotdengi.com/novoe-onlayn/": "Новое казино онлайн — новинка 2026 для начинающих",
+          "https://slotdengi.com/napisat-nam/": "Контакты — связь со службой поддержки и помощь читателям",
+          "https://slotdengi.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
           "https://slotdengi.com/kontrol-igry/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
-          "https://slotdengi.com/napisat-nam/": "Контакты — связь со службой поддержки и помощь читателям"
+          "https://slotdengi.com/": "Слоты на деньги: играть в игровые версии для андроид",
+          "https://slotdengi.com/soglashenie/": "Условия использования: правовые нюансы и пользовательское соглашение",
+          "https://slotdengi.com/bez-pasporta/": "Казино на деньги без паспорта — где дают играть без обмана"
         }
       },
       "google": {
