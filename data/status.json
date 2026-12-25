@@ -9848,15 +9848,19 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 14,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:31.376Z",
+        "checked_at": "2026-12-25T14:17:03.568Z",
         "pages": [
           "https://riobetcasino-hub.com/",
+          "https://riobetcasino-hub.com/promokody/",
           "https://riobetcasino-hub.com/vhod/",
+          "https://riobetcasino-hub.com/kak-zaregistrirovatsya/",
+          "https://riobetcasino-hub.com/mobilnoe-prilozhenie/",
           "https://riobetcasino-hub.com/stavki/",
+          "https://riobetcasino-hub.com/aktualnoe-zerkalo/",
           "https://riobetcasino-hub.com/vyvod/",
           "https://riobetcasino-hub.com/faq/",
           "https://riobetcasino-hub.com/kontakty/",
@@ -9865,23 +9869,22 @@
           "https://riobetcasino-hub.com/usloviya/",
           "https://riobetcasino-hub.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://riobetcasino-hub.com/promokody/",
-          "https://riobetcasino-hub.com/kak-zaregistrirovatsya/",
-          "https://riobetcasino-hub.com/mobilnoe-prilozhenie/",
-          "https://riobetcasino-hub.com/aktualnoe-zerkalo/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://riobetcasino-hub.com/igra-bez-riska/": "Игра без риска: лимиты и самоконтроль в Riobet Казино ",
           "https://riobetcasino-hub.com/usloviya/": "Условия использования сайта: правила и ограничения ",
+          "https://riobetcasino-hub.com/promokody/": "Riobet Казино: бонусы и промокоды на сегодня  ",
+          "https://riobetcasino-hub.com/kak-zaregistrirovatsya/": "Riobet Казино — регистрация онлайн и бонус на первый депозит  ",
           "https://riobetcasino-hub.com/stavki/": "Riobet Казино | ставки на спорт с высокими коэффициентами  ",
+          "https://riobetcasino-hub.com/aktualnoe-zerkalo/": "Riobet Казино: актуальное зеркало на сегодня  ",
           "https://riobetcasino-hub.com/o-sajte/": "О сайте о Riobet Казино: кто мы и что публикуем ",
           "https://riobetcasino-hub.com/kontakty/": "Связаться с Riobet Казино: чат и почта поддержки ",
           "https://riobetcasino-hub.com/faq/": "Riobet Казино — рейтинг и ответы на частые вопросы  ",
           "https://riobetcasino-hub.com/politika-konfidencialnosti/": "Политика конфиденциальности: как мы храним ваши данные ",
           "https://riobetcasino-hub.com/vyvod/": "Riobet Казино: быстрый вывод средств на карту и кошелёк  ",
+          "https://riobetcasino-hub.com/mobilnoe-prilozhenie/": "Riobet Казино — скачать приложение на Android, APK  ",
           "https://riobetcasino-hub.com/": "Riobet Казино: официальный сайт, бонус до 500% в 2027  ",
           "https://riobetcasino-hub.com/vhod/": "Riobet Казино: вход в личный кабинет на сайте  "
         }
