@@ -2049,7 +2049,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:36.815Z",
+        "checked_at": "2026-12-25T14:57:11.293Z",
         "pages": [
           "https://topsloty.com/",
           "https://topsloty.com/megafon/",
@@ -2064,22 +2064,13 @@
           "https://topsloty.com/pravila/",
           "https://topsloty.com/obrabotka-dannyh/"
         ],
-        "dropped": [
-          "https://topsloty.com/otvetstvennaya-igra/",
-          "https://topsloty.com/o-proekte/",
-          "https://topsloty.com/pravila/",
-          "https://topsloty.com/obrabotka-dannyh/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:22.019Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://topsloty.com/": "Игровые автоматы с моментальным выводом на карту — онлайн",
           "https://topsloty.com/kontakty/": "Контакты редакции Моментального Вывода — обратная связь",
           "https://topsloty.com/top-chestnyh/": "ТОП честных казино онлайн — ТОП-10 без обмана в России",
-          "https://topsloty.com/megafon/": "Казино пополнение с телефона мегафон: на андроид, 2026",
-          "https://topsloty.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
-          "https://topsloty.com/o-proekte/": "О проекте Автоматы с моментальным выводом — кто ведёт сайт",
-          "https://topsloty.com/pravila/": "Правила пользования сайтом и размещёнными обзорами",
-          "https://topsloty.com/obrabotka-dannyh/": "Политика обработки данных посетителей сайта обзоров"
+          "https://topsloty.com/megafon/": "Казино пополнение с телефона мегафон: на андроид, 2026"
         }
       },
       "google": {
