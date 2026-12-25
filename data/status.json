@@ -18116,13 +18116,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:41.560Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:39.072Z",
+        "pages": [
           "https://topcasino-2027.com/",
           "https://topcasino-2027.com/luchshie-sloty/",
           "https://topcasino-2027.com/reyting-na-dengi/",
@@ -18134,9 +18133,21 @@
           "https://topcasino-2027.com/usloviya-ispolzovaniya/",
           "https://topcasino-2027.com/privacy/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://topcasino-2027.com/": "ТОП казино 2027: как читать рейтинг и что проверить",
+          "https://topcasino-2027.com/o-nas/": "О нас: кто стоит за сайтом и для чего он создан",
+          "https://topcasino-2027.com/obratnaya-svyaz/": "Контакты редакции: связь, помощь и служба поддержки",
+          "https://topcasino-2027.com/privacy/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://topcasino-2027.com/reyting-na-dengi/": "Рейтинг казино онлайн на деньги: проверенные и надежные",
+          "https://topcasino-2027.com/bezopasnaya-igra/": "Ответственная игра: лимиты и самоисключение для игрока",
+          "https://topcasino-2027.com/popolnenie-sms/": "Интернет казино: пополнить по смс с баланса телефона",
+          "https://topcasino-2027.com/luchshie-sloty/": "Лучшие слоты на деньги: игровые автоматы и приложения",
+          "https://topcasino-2027.com/usloviya-ispolzovaniya/": "Условия использования сайта и правовые положения",
+          "https://topcasino-2027.com/bez-pasporta/": "Казино без верификации и паспорта с выводом выигрышей"
+        }
       },
       "google": {
         "indexed": null,
