@@ -7183,29 +7183,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 8,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:12.855Z",
+        "checked_at": "2026-12-25T14:16:40.292Z",
         "pages": [
-          "https://casinotop5ru.com/pravila/"
-        ],
-        "missing": [
           "https://casinotop5ru.com/",
           "https://casinotop5ru.com/bez-pasporta-online/",
           "https://casinotop5ru.com/top-onlayn-kazino/",
           "https://casinotop5ru.com/nadezhnoe-kazino-onlayn/",
-          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/",
           "https://casinotop5ru.com/svyaz/",
-          "https://casinotop5ru.com/igra-bez-riska/",
           "https://casinotop5ru.com/o-proekte/",
+          "https://casinotop5ru.com/pravila/",
           "https://casinotop5ru.com/zashchita-dannyh/"
+        ],
+        "missing": [
+          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/",
+          "https://casinotop5ru.com/igra-bez-riska/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://casinotop5ru.com/pravila/": "Условия использования сайта ТОП 5 казино на деньги"
+          "https://casinotop5ru.com/top-onlayn-kazino/": "ТОП онлайн казино России: лицензионные и для телефона",
+          "https://casinotop5ru.com/nadezhnoe-kazino-onlayn/": "Надежное казино онлайн: какое самое крупное на рубли",
+          "https://casinotop5ru.com/bez-pasporta-online/": "Казино онлайн, где не нужен паспорт, без обмана и депозита",
+          "https://casinotop5ru.com/svyaz/": "Обратная связь с редакцией ТОП 5 казино: письмо и вопросы",
+          "https://casinotop5ru.com/zashchita-dannyh/": "Политика конфиденциальности: сведения о посетителях сайта",
+          "https://casinotop5ru.com/pravila/": "Условия использования сайта ТОП 5 казино на деньги",
+          "https://casinotop5ru.com/o-proekte/": "О проекте ТОП 5 казино на деньги: задачи и подход к обзорам",
+          "https://casinotop5ru.com/": "ТОП 5 казино на деньги: слоты и вывод на карту в 2026 году"
         }
       },
       "google": {
