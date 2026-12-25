@@ -17696,31 +17696,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:37.561Z",
+        "checked_at": "2026-12-25T14:18:33.628Z",
         "pages": [
-          "https://casinotop-ru.com/obratnaya-svyaz/",
-          "https://casinotop-ru.com/igra-bez-riska/",
-          "https://casinotop-ru.com/o-sajte/"
-        ],
-        "missing": [
           "https://casinotop-ru.com/",
           "https://casinotop-ru.com/avtomaty-s-vyvodom/",
           "https://casinotop-ru.com/realnye-dengi/",
           "https://casinotop-ru.com/novye-kazino/",
           "https://casinotop-ru.com/depozit-100/",
+          "https://casinotop-ru.com/obratnaya-svyaz/",
+          "https://casinotop-ru.com/igra-bez-riska/",
+          "https://casinotop-ru.com/o-sajte/",
           "https://casinotop-ru.com/polzovatelskoe-soglashenie/",
           "https://casinotop-ru.com/konfidencialnost/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://casinotop-ru.com/o-sajte/": "О нас — кто стоит за справочником Casino TOP Ru",
+          "https://casinotop-ru.com/avtomaty-s-vyvodom/": "Игровые автоматы с быстрым выводом на карту — проверенные",
+          "https://casinotop-ru.com/novye-kazino/": "Рейтинг новых казино среди лучших казино 2027",
           "https://casinotop-ru.com/obratnaya-svyaz/": "Контакты редакции — связаться со службой поддержки",
-          "https://casinotop-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь"
+          "https://casinotop-ru.com/realnye-dengi/": "Казино на реальные деньги с выводом на русском языке",
+          "https://casinotop-ru.com/o-sajte/": "О нас — кто стоит за справочником Casino TOP Ru",
+          "https://casinotop-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://casinotop-ru.com/konfidencialnost/": "Политика конфиденциальности и защита данных сайта",
+          "https://casinotop-ru.com/depozit-100/": "Казино от 100 рублей: депозит и игра на деньги онлайн",
+          "https://casinotop-ru.com/polzovatelskoe-soglashenie/": "Условия использования: правила пользования сайтом",
+          "https://casinotop-ru.com/": "ТОП лучших казино на деньги для новичков — ТОП-10 2027"
         }
       },
       "google": {
