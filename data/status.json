@@ -18956,32 +18956,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 4,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:50.029Z",
+        "checked_at": "2026-12-25T14:18:51.394Z",
         "pages": [
-          "https://mindep-casino.com/bezopasnaya-igra/",
-          "https://mindep-casino.com/redakciya/",
-          "https://mindep-casino.com/usloviya/",
-          "https://mindep-casino.com/politika-konfidencialnosti/"
-        ],
-        "missing": [
           "https://mindep-casino.com/",
           "https://mindep-casino.com/avtomaty-na-realnye-s-vyvodom/",
           "https://mindep-casino.com/bez-pasporta/",
           "https://mindep-casino.com/mobilnoe-kazino-na-dengi/",
           "https://mindep-casino.com/spisok-kazino/",
-          "https://mindep-casino.com/svyaz/"
+          "https://mindep-casino.com/svyaz/",
+          "https://mindep-casino.com/bezopasnaya-igra/",
+          "https://mindep-casino.com/redakciya/",
+          "https://mindep-casino.com/usloviya/",
+          "https://mindep-casino.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://mindep-casino.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и cookie",
           "https://mindep-casino.com/usloviya/": "Условия использования: пользовательское соглашение",
           "https://mindep-casino.com/redakciya/": "О нас: кто ведёт сайт и чем он полезен читателю",
-          "https://mindep-casino.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь"
+          "https://mindep-casino.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и cookie",
+          "https://mindep-casino.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://mindep-casino.com/svyaz/": "Контакты редакции: поддержка и помощь читателям",
+          "https://mindep-casino.com/spisok-kazino/": "Список казино для начинающих: карточные и не только",
+          "https://mindep-casino.com/mobilnoe-kazino-na-dengi/": "Мобильное казино на деньги: версия для iOS и Android",
+          "https://mindep-casino.com/avtomaty-na-realnye-s-vyvodom/": "Игровые автоматы на реальные деньги с выводом на карту",
+          "https://mindep-casino.com/bez-pasporta/": "Казино, где можно играть без паспорта — ТОП без верификации",
+          "https://mindep-casino.com/": "Казино с минимальным депозитом: лучшие онлайн в 2027"
         }
       },
       "google": {
