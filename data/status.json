@@ -21535,15 +21535,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:17.288Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:25.981Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://popcasinotop.com/",
+          "https://popcasinotop.com/avtomaty-mir/",
+          "https://popcasinotop.com/popolnenie-ot-200-po-kodu/",
+          "https://popcasinotop.com/kazino-onlayn-na-dengi-2027/",
+          "https://popcasinotop.com/bez-pasporta/",
+          "https://popcasinotop.com/napisat-nam/",
+          "https://popcasinotop.com/bezopasnaya-igra/",
+          "https://popcasinotop.com/o-nas/",
+          "https://popcasinotop.com/polzovatelskoe-soglashenie/",
+          "https://popcasinotop.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
