@@ -1244,16 +1244,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:13.488Z",
+        "checked_at": "2026-12-25T14:15:25.475Z",
         "pages": [
           "https://realbablo.com/",
-          "https://realbablo.com/top-bystryy-vyvod/",
           "https://realbablo.com/ruletka/",
-          "https://realbablo.com/na-telefon/",
           "https://realbablo.com/zarubezhnye/",
           "https://realbablo.com/obratnaya-svyaz/",
           "https://realbablo.com/zashchita-igroka/",
@@ -1261,20 +1259,26 @@
           "https://realbablo.com/pravila/",
           "https://realbablo.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://realbablo.com/top-bystryy-vyvod/",
+          "https://realbablo.com/na-telefon/"
+        ],
+        "dropped": [
+          "https://realbablo.com/top-bystryy-vyvod/",
+          "https://realbablo.com/na-telefon/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:13.488Z",
         "titles": {
           "https://realbablo.com/zashchita-igroka/": "Защита игрока: лимиты, перерывы и где получить поддержку",
           "https://realbablo.com/privacy/": "Privacy Real Bablo.com — как сайт обращается с данными",
           "https://realbablo.com/pravila/": "Правила сайта Real Bablo.com — условия для читателей",
           "https://realbablo.com/o-proekte/": "О проекте Real Bablo.com — чем занимается обзорный справочник",
-          "https://realbablo.com/top-bystryy-vyvod/": "ТОП казино с быстрым выводом без паспорта — честные площадки",
           "https://realbablo.com/zarubezhnye/": "Лучшие зарубежные онлайн казино — ТОП новых и популярных",
-          "https://realbablo.com/na-telefon/": "Лучшее казино на телефон — ТОП без верификации и с мини-депозитом",
           "https://realbablo.com/ruletka/": "Казино рулетка на рубли с минимальным депозитом — рейтинг",
           "https://realbablo.com/obratnaya-svyaz/": "Контакты Real Bablo.com — как написать редакции справочника",
-          "https://realbablo.com/": "Казино на реальные деньги онлайн — рейтинг на 2026 год"
+          "https://realbablo.com/": "Казино на реальные деньги онлайн — рейтинг на 2026 год",
+          "https://realbablo.com/top-bystryy-vyvod/": "ТОП казино с быстрым выводом без паспорта — честные площадки",
+          "https://realbablo.com/na-telefon/": "Лучшее казино на телефон — ТОП без верификации и с мини-депозитом"
         }
       },
       "google": {
