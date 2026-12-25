@@ -14443,34 +14443,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 6,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:08.741Z",
+        "checked_at": "2026-12-25T14:17:53.564Z",
         "pages": [
           "https://top10avtomaty.com/",
+          "https://top10avtomaty.com/reyting-na-realnye-dengi/",
+          "https://top10avtomaty.com/samye-nadezhnye/",
+          "https://top10avtomaty.com/spisok-kazino-novye/",
+          "https://top10avtomaty.com/igrat-na-realnye-dengi/",
           "https://top10avtomaty.com/obratnaya-svyaz/",
           "https://top10avtomaty.com/otvetstvennaya-igra/",
           "https://top10avtomaty.com/redakciya/",
           "https://top10avtomaty.com/polzovatelskoe-soglashenie/",
           "https://top10avtomaty.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://top10avtomaty.com/reyting-na-realnye-dengi/",
-          "https://top10avtomaty.com/samye-nadezhnye/",
-          "https://top10avtomaty.com/spisok-kazino-novye/",
-          "https://top10avtomaty.com/igrat-na-realnye-dengi/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://top10avtomaty.com/obratnaya-svyaz/": "Контакты редакции: поддержка и помощь читателям",
-          "https://top10avtomaty.com/": "Игровые автоматы: ТОП 10 казино ком на 2026 год",
-          "https://top10avtomaty.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь",
-          "https://top10avtomaty.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и cookie",
+          "https://top10avtomaty.com/spisok-kazino-novye/": "Список казино: новые площадки и криптовалютные в 2026",
           "https://top10avtomaty.com/polzovatelskoe-soglashenie/": "Условия использования: пользовательское соглашение",
-          "https://top10avtomaty.com/redakciya/": "О нас: кто ведёт сайт и зачем он нужен читателю"
+          "https://top10avtomaty.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://top10avtomaty.com/obratnaya-svyaz/": "Контакты редакции: поддержка и помощь читателям",
+          "https://top10avtomaty.com/samye-nadezhnye/": "Самые надежные онлайн казино — рейтинг на 2026 год",
+          "https://top10avtomaty.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и отзывы",
+          "https://top10avtomaty.com/": "Игровые автоматы: ТОП 10 казино ком на 2026 год",
+          "https://top10avtomaty.com/redakciya/": "О нас: кто ведёт сайт и зачем он нужен читателю",
+          "https://top10avtomaty.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и cookie",
+          "https://top10avtomaty.com/igrat-na-realnye-dengi/": "Казино онлайн играть на деньги: блэкджек и слоты, ТОП 10"
         }
       },
       "google": {
