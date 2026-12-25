@@ -10056,13 +10056,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 12,
+        "indexed": 14,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:32.720Z",
+        "checked_at": "2026-12-25T14:17:05.347Z",
         "pages": [
           "https://riobetcasino-vip.com/",
+          "https://riobetcasino-vip.com/bonusy/",
+          "https://riobetcasino-vip.com/lichnyj-kabinet/",
           "https://riobetcasino-vip.com/kak-zaregistrirovatsya/",
           "https://riobetcasino-vip.com/app/",
           "https://riobetcasino-vip.com/stavki/",
@@ -10075,10 +10077,7 @@
           "https://riobetcasino-vip.com/pravila/",
           "https://riobetcasino-vip.com/konfidencialnost/"
         ],
-        "missing": [
-          "https://riobetcasino-vip.com/bonusy/",
-          "https://riobetcasino-vip.com/lichnyj-kabinet/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
@@ -10086,10 +10085,12 @@
           "https://riobetcasino-vip.com/": "Riobet Casino: официальный сайт, слоты и ставки на рубли 2027  ",
           "https://riobetcasino-vip.com/stavki/": "Riobet Casino: ставки на спорт с высокими коэффициентами  ",
           "https://riobetcasino-vip.com/sposoby-oplaty/": "Riobet Casino: способы оплаты — карты, кошельки и крипта  ",
+          "https://riobetcasino-vip.com/bonusy/": "Riobet Casino: промокод и бонусы за депозит, турниры  ",
           "https://riobetcasino-vip.com/pravila/": "Riobet Casino: правила и условия использования сервиса ",
           "https://riobetcasino-vip.com/app/": "Riobet Casino: приложение на андроид и мобильная версия  ",
           "https://riobetcasino-vip.com/o-sajte/": "О Riobet Casino: история проекта, игры и платформа ",
           "https://riobetcasino-vip.com/konfidencialnost/": "Riobet Casino: политика конфиденциальности и защита данных ",
+          "https://riobetcasino-vip.com/lichnyj-kabinet/": "Riobet Casino: вход в личный кабинет на официальном сайте  ",
           "https://riobetcasino-vip.com/bezopasnaya-igra/": "Riobet Casino: ответственная игра, лимиты и самоисключение ",
           "https://riobetcasino-vip.com/kak-zaregistrirovatsya/": "Riobet Casino: регистрация нового аккаунта и бонус за депозит  ",
           "https://riobetcasino-vip.com/kak-popolnit/": "Riobet Casino: пополнение счёта и минимальный депозит  ",
