@@ -3297,7 +3297,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:53.364Z",
+        "checked_at": "2026-12-25T14:57:25.500Z",
         "pages": [
           "https://slotplayru.com/",
           "https://slotplayru.com/novye-kazino-onlayn/",
@@ -3312,11 +3312,8 @@
           "https://slotplayru.com/internet-kazino-na-realnye-dengi/",
           "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/"
         ],
-        "dropped": [
-          "https://slotplayru.com/internet-kazino-na-realnye-dengi/",
-          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:35.408Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://slotplayru.com/": "Рейтинг игровых автоматов с наилучшим отыгрышем и отзывами",
           "https://slotplayru.com/spisok-luchshih/": "Список лучших казино — честные интернет-площадки на рубли",
@@ -3325,9 +3322,7 @@
           "https://slotplayru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта — порядок работы с обзорами",
           "https://slotplayru.com/zashchita-igroka/": "Защита игрока: самоконтроль, личные лимиты и куда обратиться",
           "https://slotplayru.com/konfidencialnost/": "Конфиденциальность посетителей — какие сведения собирает сайт",
-          "https://slotplayru.com/obratnaya-svyaz/": "Связаться с редакцией Рейтинга Игровых Автоматов — вопросы",
-          "https://slotplayru.com/internet-kazino-na-realnye-dengi/": "Интернет казино на реальные деньги — лучшие и с отзывами",
-          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/": "Игровые автоматы играть на деньги — хорошие слоты в России"
+          "https://slotplayru.com/obratnaya-svyaz/": "Связаться с редакцией Рейтинга Игровых Автоматов — вопросы"
         }
       },
       "google": {
