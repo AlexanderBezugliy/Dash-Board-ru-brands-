@@ -3710,7 +3710,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:58.418Z",
+        "checked_at": "2026-12-25T14:57:29.783Z",
         "pages": [
           "https://nadengiru.com/",
           "https://nadengiru.com/top-kazino-runeta/",
@@ -3725,10 +3725,8 @@
           "https://nadengiru.com/popolnenie-ot-100/",
           "https://nadengiru.com/reyting-ofitsialnyh-kazino/"
         ],
-        "dropped": [
-          "https://nadengiru.com/reyting-ofitsialnyh-kazino/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:39.664Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://nadengiru.com/top-kazino-runeta/": "ТОП казино рунета на 2026 год — как читать подборки",
           "https://nadengiru.com/bezopasnaya-igra/": "Безопасная игра на деньги — паузы, лимиты и куда обратиться",
@@ -3737,8 +3735,7 @@
           "https://nadengiru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта — условия работы с материалами",
           "https://nadengiru.com/napisat-nam/": "Написать в редакцию Онлайн Казино на Деньги — вопросы и правки",
           "https://nadengiru.com/obrabotka-dannyh/": "Обработка данных посетителей — что собирает Онлайн Казино на Деньги",
-          "https://nadengiru.com/top-kazino-na-dengi/": "ТОП интернет казино на деньги — онлайн и на виртуальные",
-          "https://nadengiru.com/reyting-ofitsialnyh-kazino/": "Рейтинг официальных казино — как отличить настоящий сайт"
+          "https://nadengiru.com/top-kazino-na-dengi/": "ТОП интернет казино на деньги — онлайн и на виртуальные"
         }
       },
       "google": {
