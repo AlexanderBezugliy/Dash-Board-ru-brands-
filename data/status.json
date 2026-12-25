@@ -1075,7 +1075,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:23.797Z",
+        "checked_at": "2026-12-25T14:57:00.767Z",
         "pages": [
           "https://turbovyvod.com/",
           "https://turbovyvod.com/reyting-avtomatov-online/",
@@ -1090,10 +1090,8 @@
           "https://turbovyvod.com/bez-depozita/",
           "https://turbovyvod.com/top-1/"
         ],
-        "dropped": [
-          "https://turbovyvod.com/bez-depozita/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:11.695Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://turbovyvod.com/": "Казино с быстрым выводом без паспорта — от 100 рублей",
           "https://turbovyvod.com/igra-bez-riska/": "Игра без риска — лимиты, паузы и поддержка игрокам",
@@ -1102,8 +1100,7 @@
           "https://turbovyvod.com/usloviya/": "Условия пользования сайтом Турбо Вывод — правила чтения",
           "https://turbovyvod.com/napisat-nam/": "Написать в Турбо Вывод — контакты для вопросов и отзывов",
           "https://turbovyvod.com/avtomaty-megafon/": "Игровые автоматы: оплата с Мегафон без верификации",
-          "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги — ТОП 2026",
-          "https://turbovyvod.com/bez-depozita/": "Казино без депозита — бонусы и лицензионные площадки"
+          "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги — ТОП 2026"
         }
       },
       "google": {
