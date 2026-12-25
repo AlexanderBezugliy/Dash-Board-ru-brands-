@@ -4916,35 +4916,41 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 2,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:50.680Z",
+        "checked_at": "2026-12-25T14:16:12.385Z",
         "pages": [
           "https://casinorubli.com/",
+          "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/"
+        ],
+        "missing": [
           "https://casinorubli.com/chestnye-onlayn-kazino/",
-          "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/",
+          "https://casinorubli.com/reyting-chestnyh-kazino/",
+          "https://casinorubli.com/top-onlayn-kazino/",
+          "https://casinorubli.com/obratnaya-svyaz/",
+          "https://casinorubli.com/otvetstvennaya-igra/",
+          "https://casinorubli.com/o-kompanii/",
+          "https://casinorubli.com/soglashenie/",
+          "https://casinorubli.com/obrabotka-dannyh/"
+        ],
+        "dropped": [
+          "https://casinorubli.com/chestnye-onlayn-kazino/",
           "https://casinorubli.com/reyting-chestnyh-kazino/",
           "https://casinorubli.com/obratnaya-svyaz/",
           "https://casinorubli.com/o-kompanii/",
           "https://casinorubli.com/soglashenie/"
         ],
-        "missing": [
-          "https://casinorubli.com/top-onlayn-kazino/",
-          "https://casinorubli.com/otvetstvennaya-igra/",
-          "https://casinorubli.com/obrabotka-dannyh/"
-        ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "previous_checked_at": "2026-12-24T22:50:50.680Z",
         "titles": {
-          "https://casinorubli.com/": "Казино на рубли без паспорта — как играть без обмана",
-          "https://casinorubli.com/obratnaya-svyaz/": "Обратная связь с редакцией: вопросы, правки и предложения",
           "https://casinorubli.com/mobilnoe-na-dengi-bez-pasporta/": "Мобильное казино на деньги без паспорта и без верификации",
+          "https://casinorubli.com/": "Казино на рубли без паспорта — как играть без обмана",
+          "https://casinorubli.com/chestnye-onlayn-kazino/": "Честные онлайн казино: какое выбрать и есть ли выплата в 2026",
           "https://casinorubli.com/reyting-chestnyh-kazino/": "Рейтинг честных казино 2026: ТОП русских по честности",
-          "https://casinorubli.com/soglashenie/": "Пользовательское соглашение: правила работы с материалами сайта",
+          "https://casinorubli.com/obratnaya-svyaz/": "Обратная связь с редакцией: вопросы, правки и предложения",
           "https://casinorubli.com/o-kompanii/": "О проекте ТОП Казино без Паспорта: кто ведёт справочник",
-          "https://casinorubli.com/chestnye-onlayn-kazino/": "Честные онлайн казино: какое выбрать и есть ли выплата в 2026"
+          "https://casinorubli.com/soglashenie/": "Пользовательское соглашение: правила работы с материалами сайта"
         }
       },
       "google": {
