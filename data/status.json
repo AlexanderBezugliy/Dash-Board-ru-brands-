@@ -21015,15 +21015,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:12.951Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:18.797Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://topslot-rf.com/",
+          "https://topslot-rf.com/depozit-50/",
+          "https://topslot-rf.com/top-kazino/",
+          "https://topslot-rf.com/kazino-onlayn-na-dengi-2027/",
+          "https://topslot-rf.com/vyvod-na-mir/",
+          "https://topslot-rf.com/kontakty/",
+          "https://topslot-rf.com/igra-bez-riska/",
+          "https://topslot-rf.com/o-nas/",
+          "https://topslot-rf.com/pravila/",
+          "https://topslot-rf.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
