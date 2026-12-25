@@ -4356,36 +4356,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:45.320Z",
+        "checked_at": "2026-12-25T14:16:05.370Z",
         "pages": [
           "https://cashspinru.com/",
           "https://cashspinru.com/na-realnye-dengi/",
           "https://cashspinru.com/luchshie-kazino-na-dengi/",
+          "https://cashspinru.com/novoe-kazino/",
+          "https://cashspinru.com/popolnenie-ot-200-po-kodu/",
           "https://cashspinru.com/obratnaya-svyaz/",
           "https://cashspinru.com/igra-bez-riska/",
           "https://cashspinru.com/o-sajte/",
           "https://cashspinru.com/soglashenie/",
           "https://cashspinru.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://cashspinru.com/novoe-kazino/",
-          "https://cashspinru.com/popolnenie-ot-200-po-kodu/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://cashspinru.com/": "Казино играть на рубли: что проверить до первой ставки",
-          "https://cashspinru.com/igra-bez-riska/": "Ответственная игра: бюджет, перерывы и куда обращаться за помощью",
-          "https://cashspinru.com/soglashenie/": "Правила пользования сайтом Казино Play: условия для читателей",
-          "https://cashspinru.com/politika-konfidencialnosti/": "Политика конфиденциальности Казино Play: как сайт работает с данными",
           "https://cashspinru.com/o-sajte/": "О справочнике Казино Play: кто его ведёт и для чего он нужен",
-          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги — слоты для андроид и айфон",
+          "https://cashspinru.com/popolnenie-ot-200-po-kodu/": "Казино пополнение от 200 по коду: QR и рубли без обмана",
           "https://cashspinru.com/obratnaya-svyaz/": "Написать редакции Казино Play: вопросы, уточнения и жалобы",
-          "https://cashspinru.com/luchshie-kazino-na-dengi/": "Лучшие казино онлайн на деньги — отзывы и вывод в рублях"
+          "https://cashspinru.com/soglashenie/": "Правила пользования сайтом Казино Play: условия для читателей",
+          "https://cashspinru.com/": "Казино играть на рубли: что проверить до первой ставки",
+          "https://cashspinru.com/politika-konfidencialnosti/": "Политика конфиденциальности Казино Play: как сайт работает с данными",
+          "https://cashspinru.com/novoe-kazino/": "Новое казино 2026 года — на что смотреть у свежих площадок",
+          "https://cashspinru.com/na-realnye-dengi/": "Игровые автоматы на реальные деньги — слоты для андроид и айфон",
+          "https://cashspinru.com/luchshie-kazino-na-dengi/": "Лучшие казино онлайн на деньги — отзывы и вывод в рублях",
+          "https://cashspinru.com/igra-bez-riska/": "Ответственная игра: бюджет, перерывы и куда обращаться за помощью"
         }
       },
       "google": {
