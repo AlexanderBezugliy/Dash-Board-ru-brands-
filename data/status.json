@@ -22571,15 +22571,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:26.928Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:39.782Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://momentvyvod.com/",
+          "https://momentvyvod.com/luchshie-avtomaty/",
+          "https://momentvyvod.com/spisok-novyh-kazino/",
+          "https://momentvyvod.com/top-saytov-kazino-2027/",
+          "https://momentvyvod.com/luchshie-kazino-na-dengi/",
+          "https://momentvyvod.com/obratnaya-svyaz/",
+          "https://momentvyvod.com/igra-bez-riska/",
+          "https://momentvyvod.com/o-nas/",
+          "https://momentvyvod.com/usloviya-ispolzovaniya/",
+          "https://momentvyvod.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
