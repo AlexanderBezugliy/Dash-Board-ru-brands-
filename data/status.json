@@ -9003,17 +9003,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 13,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:25.590Z",
+        "checked_at": "2026-12-25T14:16:56.439Z",
         "pages": [
           "https://flagman-casino-play.com/",
           "https://flagman-casino-play.com/app/",
           "https://flagman-casino-play.com/lichnyj-kabinet/",
           "https://flagman-casino-play.com/sloty/",
-          "https://flagman-casino-play.com/sozdat-akkaunt/",
           "https://flagman-casino-play.com/bonusy/",
           "https://flagman-casino-play.com/zerkalo/",
           "https://flagman-casino-play.com/kak-vyvesti-dengi/",
@@ -9024,9 +9023,13 @@
           "https://flagman-casino-play.com/pravila/",
           "https://flagman-casino-play.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://flagman-casino-play.com/sozdat-akkaunt/"
+        ],
+        "dropped": [
+          "https://flagman-casino-play.com/sozdat-akkaunt/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:25.590Z",
         "titles": {
           "https://flagman-casino-play.com/pravila/": "Правила и условия Флагман Казино: что нужно знать игроку ",
           "https://flagman-casino-play.com/app/": "Флагман Казино: скачать приложение на андроид (APK)  ",
@@ -9035,13 +9038,13 @@
           "https://flagman-casino-play.com/otvetstvennaya-igra/": "Ответственная игра во Флагман Казино: лимиты и контроль ",
           "https://flagman-casino-play.com/lichnyj-kabinet/": "Флагман Казино — вход в личный кабинет, рабочее зеркало  ",
           "https://flagman-casino-play.com/o-nas/": "О Флагман Казино — кто мы и чем отличаемся от других ",
-          "https://flagman-casino-play.com/sozdat-akkaunt/": "Флагман Казино: регистрация нового аккаунта за пару минут  ",
           "https://flagman-casino-play.com/bonusy/": "Флагман Казино — бонусы, промокоды и турниры  ",
           "https://flagman-casino-play.com/": "Флагман Казино: официальный сайт, слоты и ставки в 2027  ",
           "https://flagman-casino-play.com/zerkalo/": "Флагман Казино: рабочее зеркало на сегодня  ",
           "https://flagman-casino-play.com/sloty/": "Флагман Казино | играть в игровые автоматы онлайн  ",
           "https://flagman-casino-play.com/privacy/": "Политика конфиденциальности Флагман Казино — защита данных ",
-          "https://flagman-casino-play.com/podderzhka/": "Служба поддержки Флагман Казино — свяжитесь с нами "
+          "https://flagman-casino-play.com/podderzhka/": "Служба поддержки Флагман Казино — свяжитесь с нами ",
+          "https://flagman-casino-play.com/sozdat-akkaunt/": "Флагман Казино: регистрация нового аккаунта за пару минут  "
         }
       },
       "google": {
