@@ -21402,14 +21402,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 0,
         "total": 10,
         "home": false,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-21T17:52:31.110Z",
-        "pages": [
-          "https://popcasino-ru.com/o-nas/"
-        ],
+        "error": null,
+        "checked_at": "2026-12-25T14:19:24.105Z",
+        "pages": [],
         "missing": [
           "https://popcasino-ru.com/",
           "https://popcasino-ru.com/luchshie-sloty/",
@@ -21418,11 +21416,14 @@
           "https://popcasino-ru.com/bez-pasporta/",
           "https://popcasino-ru.com/napisat-nam/",
           "https://popcasino-ru.com/otvetstvennaya-igra/",
+          "https://popcasino-ru.com/o-nas/",
           "https://popcasino-ru.com/polzovatelskoe-soglashenie/",
           "https://popcasino-ru.com/privacy/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://popcasino-ru.com/o-nas/"
+        ],
+        "previous_checked_at": "2026-12-21T17:52:31.110Z",
         "titles": {
           "https://popcasino-ru.com/o-nas/": "О нас: что за сайт и чем занимается компания-редакция"
         }
