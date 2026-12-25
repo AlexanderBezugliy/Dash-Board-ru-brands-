@@ -13324,33 +13324,36 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 6,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:57.700Z",
+        "checked_at": "2026-12-25T14:17:38.122Z",
         "pages": [
           "https://rucasinotop10.com/",
+          "https://rucasinotop10.com/chestnoe-kazino/",
+          "https://rucasinotop10.com/luchshie-avtomaty-na-dengi/",
+          "https://rucasinotop10.com/vyvod-sber/",
+          "https://rucasinotop10.com/mobilnoe-kazino/",
           "https://rucasinotop10.com/pomoshch/",
           "https://rucasinotop10.com/igra-bez-riska/",
           "https://rucasinotop10.com/o-proekte/",
           "https://rucasinotop10.com/usloviya-ispolzovaniya/",
           "https://rucasinotop10.com/obrabotka-dannyh/"
         ],
-        "missing": [
-          "https://rucasinotop10.com/chestnoe-kazino/",
-          "https://rucasinotop10.com/luchshie-avtomaty-na-dengi/",
-          "https://rucasinotop10.com/vyvod-sber/",
-          "https://rucasinotop10.com/mobilnoe-kazino/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://rucasinotop10.com/": "ТОП 10 казино онлайн — рейтинг лучших интернет казино 2026",
           "https://rucasinotop10.com/o-proekte/": "О нас: чем занимается этот сайт и компания за ним",
           "https://rucasinotop10.com/usloviya-ispolzovaniya/": "Условия использования: правовые нормы и пользовательское соглашение",
+          "https://rucasinotop10.com/vyvod-sber/": "Казино с выводом на карту сбербанка — с телефона и без лишнего",
           "https://rucasinotop10.com/pomoshch/": "Контакты редакции — поддержка и помощь читателям",
+          "https://rucasinotop10.com/chestnoe-kazino/": "Честное казино: какие площадки в 2026 году заслуживают доверия",
+          "https://rucasinotop10.com/mobilnoe-kazino/": "Мобильное казино на рубли — версия для телефона с мгновенными выплатами",
           "https://rucasinotop10.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://rucasinotop10.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы казино с высокой отдачей в 2026",
           "https://rucasinotop10.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь игроку"
         }
       },
