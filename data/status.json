@@ -21664,15 +21664,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:18.692Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:27.657Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://reiting-casino.com/",
+          "https://reiting-casino.com/igrovye-apparaty/",
+          "https://reiting-casino.com/luchshie-bez-pasporta/",
+          "https://reiting-casino.com/vyvod-alfa-bank/",
+          "https://reiting-casino.com/top-kazino-2027/",
+          "https://reiting-casino.com/kontakty/",
+          "https://reiting-casino.com/zashchita-igroka/",
+          "https://reiting-casino.com/o-nas/",
+          "https://reiting-casino.com/polzovatelskoe-soglashenie/",
+          "https://reiting-casino.com/privacy/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
