@@ -3220,36 +3220,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:33.936Z",
+        "checked_at": "2026-12-25T14:15:51.429Z",
         "pages": [
           "https://stelefona.com/",
+          "https://stelefona.com/kazino-onlayn-na-dengi-2026/",
           "https://stelefona.com/top-saytov-kazino/",
           "https://stelefona.com/na-realnye-dengi-na-kartu/",
+          "https://stelefona.com/novye-kazino-2026/",
           "https://stelefona.com/kontakty/",
           "https://stelefona.com/kontrol-igry/",
           "https://stelefona.com/o-kompanii/",
           "https://stelefona.com/usloviya/",
           "https://stelefona.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://stelefona.com/kazino-onlayn-na-dengi-2026/",
-          "https://stelefona.com/novye-kazino-2026/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://stelefona.com/top-saytov-kazino/": "ТОП сайтов казино — честные площадки онлайн для сравнения",
+          "https://stelefona.com/kontakty/": "Связаться с редакцией Казино с Телефона — адрес для писем",
           "https://stelefona.com/na-realnye-dengi-na-kartu/": "Игровые автоматы на реальные деньги на карту — онлайн, 2026",
           "https://stelefona.com/kontrol-igry/": "Игра под контролем — личные лимиты, паузы и куда обратиться",
-          "https://stelefona.com/": "Казино с пополнением с телефона мтс — с баланса и мобильного",
           "https://stelefona.com/o-kompanii/": "О справочнике Казино с Телефона — чем занимается редакция",
           "https://stelefona.com/zashchita-dannyh/": "Защита данных читателей Казино с Телефона — что хранится",
+          "https://stelefona.com/": "Казино с пополнением с телефона мтс — с баланса и мобильного",
           "https://stelefona.com/usloviya/": "Условия использования сайта Казино с Телефона для читателей",
-          "https://stelefona.com/top-saytov-kazino/": "ТОП сайтов казино — честные площадки онлайн для сравнения",
-          "https://stelefona.com/kontakty/": "Связаться с редакцией Казино с Телефона — адрес для писем"
+          "https://stelefona.com/novye-kazino-2026/": "Новые казино 2026 — как оценить площадки-новинки",
+          "https://stelefona.com/kazino-onlayn-na-dengi-2026/": "Рейтинг казино на деньги 2026 — ТОП 10 для слотов"
         }
       },
       "google": {
