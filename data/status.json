@@ -23603,15 +23603,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:38.037Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:54.829Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomat-ru.com/",
+          "https://avtomat-ru.com/top-10-kazino/",
+          "https://avtomat-ru.com/minimalnyy-depozit/",
+          "https://avtomat-ru.com/oplata-megafon/",
+          "https://avtomat-ru.com/kazino-igrat/",
+          "https://avtomat-ru.com/pomoshch/",
+          "https://avtomat-ru.com/zashchita-igroka/",
+          "https://avtomat-ru.com/redakciya/",
+          "https://avtomat-ru.com/usloviya-ispolzovaniya/",
+          "https://avtomat-ru.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
