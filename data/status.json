@@ -2880,7 +2880,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:48.036Z",
+        "checked_at": "2026-12-25T14:57:21.092Z",
         "pages": [
           "https://topspinreel.com/",
           "https://topspinreel.com/kontakty/",
@@ -2895,18 +2895,15 @@
           "https://topspinreel.com/kazino-ot-100-rubley/",
           "https://topspinreel.com/kazino-onlayn-igrat/"
         ],
-        "dropped": [
-          "https://topspinreel.com/kazino-onlayn-igrat/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:31.267Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://topspinreel.com/": "Игровые автоматы онлайн: честные слоты и популярные игры",
           "https://topspinreel.com/igra-bez-riska/": "Игра без риска: личные лимиты, паузы и помощь специалистов",
           "https://topspinreel.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение: правила работы с материалами сайта",
           "https://topspinreel.com/obrabotka-dannyh/": "Обработка данных посетителей: какие сведения собирает сайт",
           "https://topspinreel.com/o-sajte/": "О сайте Лучшие Игровые Автоматы — зачем нужен справочник",
-          "https://topspinreel.com/kontakty/": "Как написать редакции Лучших Игровых Автоматов — контакты",
-          "https://topspinreel.com/kazino-onlayn-igrat/": "Казино онлайн играть — с чего начать новичку"
+          "https://topspinreel.com/kontakty/": "Как написать редакции Лучших Игровых Автоматов — контакты"
         }
       },
       "google": {
