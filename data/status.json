@@ -21793,15 +21793,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:20.014Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:29.383Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://casreiting.com/",
+          "https://casreiting.com/luchshie-sloty/",
+          "https://casreiting.com/spisok-novyh-kazino/",
+          "https://casreiting.com/popolnenie-yumani/",
+          "https://casreiting.com/populyarnye-kazino/",
+          "https://casreiting.com/obratnaya-svyaz/",
+          "https://casreiting.com/kontrol-igry/",
+          "https://casreiting.com/o-kompanii/",
+          "https://casreiting.com/soglashenie/",
+          "https://casreiting.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
