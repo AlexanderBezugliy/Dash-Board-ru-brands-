@@ -967,7 +967,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:10.245Z",
+        "checked_at": "2026-12-25T14:15:22.012Z",
         "pages": [
           "https://legalcaz.com/",
           "https://legalcaz.com/bez-verifikatsii-vyvod/",
@@ -985,14 +985,14 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://legalcaz.com/": "Казино с лицензией — ТОП 10 лучших казино 2026 года",
-          "https://legalcaz.com/napisat-nam/": "Как написать в редакцию Казино с Лицензией — контакты",
-          "https://legalcaz.com/obrabotka-dannyh/": "Обработка данных на сайте — политика приватности читателей",
-          "https://legalcaz.com/o-sajte/": "О сайте Казино с Лицензией — независимый обзорный справочник",
-          "https://legalcaz.com/legalnoe/": "Легальное казино: рейтинг площадок с лицензией без обмана",
           "https://legalcaz.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, пауза и поддержка при зависимости",
+          "https://legalcaz.com/legalnoe/": "Легальное казино: рейтинг площадок с лицензией без обмана",
+          "https://legalcaz.com/napisat-nam/": "Как написать в редакцию Казино с Лицензией — контакты",
+          "https://legalcaz.com/bez-verifikatsii-vyvod/": "Казино без верификации и паспорта с выводом выигрышей на карту",
           "https://legalcaz.com/usloviya-ispolzovaniya/": "Условия использования сайта: правила для читателей и материалов",
-          "https://legalcaz.com/bez-verifikatsii-vyvod/": "Казино без верификации и паспорта с выводом выигрышей на карту"
+          "https://legalcaz.com/o-sajte/": "О сайте Казино с Лицензией — независимый обзорный справочник",
+          "https://legalcaz.com/": "Казино с лицензией — ТОП 10 лучших казино 2026 года",
+          "https://legalcaz.com/obrabotka-dannyh/": "Обработка данных на сайте — политика приватности читателей"
         }
       },
       "google": {
