@@ -19516,30 +19516,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:55.673Z",
+        "checked_at": "2026-12-25T14:18:58.736Z",
         "pages": [
-          "https://rucasino-top.com/bezopasnaya-igra/",
-          "https://rucasino-top.com/o-proekte/"
-        ],
-        "missing": [
           "https://rucasino-top.com/",
           "https://rucasino-top.com/avtomaty-na-dengi/",
           "https://rucasino-top.com/bez-pasporta/",
           "https://rucasino-top.com/popolnenie-sms/",
           "https://rucasino-top.com/top-2027/",
           "https://rucasino-top.com/obratnaya-svyaz/",
+          "https://rucasino-top.com/bezopasnaya-igra/",
+          "https://rucasino-top.com/o-proekte/",
           "https://rucasino-top.com/pravila/",
           "https://rucasino-top.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://rucasino-top.com/o-proekte/": "О нас: чем занимается независимый обзор казино",
-          "https://rucasino-top.com/bezopasnaya-igra/": "Ответственная игра: лимиты и помощь игроку"
+          "https://rucasino-top.com/bezopasnaya-igra/": "Ответственная игра: лимиты и помощь игроку",
+          "https://rucasino-top.com/bez-pasporta/": "Казино, которые выводят без паспорта: отзывы",
+          "https://rucasino-top.com/pravila/": "Условия использования сайта: правовые положения",
+          "https://rucasino-top.com/avtomaty-na-dengi/": "Игровые автоматы онлайн на деньги: слоты в рублях",
+          "https://rucasino-top.com/politika-konfidencialnosti/": "Политика конфиденциальности и файлы cookie",
+          "https://rucasino-top.com/popolnenie-sms/": "Пополнение казино онлайн через смс с баланса номера",
+          "https://rucasino-top.com/obratnaya-svyaz/": "Контакты: как написать в редакцию справочника",
+          "https://rucasino-top.com/top-2027/": "ТОП казино 2027: критерии оценки и проверка лицензии",
+          "https://rucasino-top.com/": "Рейтинг казино на реальные деньги: ТОП по выплатам"
         }
       },
       "google": {
