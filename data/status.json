@@ -20757,15 +20757,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:12.925Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:15.341Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://dengicasino.com/",
+          "https://dengicasino.com/sloty-onlayn/",
+          "https://dengicasino.com/novye-kazino/",
+          "https://dengicasino.com/proverennye-kazino/",
+          "https://dengicasino.com/bez-pasporta/",
+          "https://dengicasino.com/napisat-nam/",
+          "https://dengicasino.com/kontrol-igry/",
+          "https://dengicasino.com/o-kompanii/",
+          "https://dengicasino.com/soglashenie/",
+          "https://dengicasino.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
