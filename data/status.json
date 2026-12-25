@@ -18396,16 +18396,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:44.492Z",
+        "checked_at": "2026-12-25T14:18:42.724Z",
         "pages": [
-          "https://na-dengi-casino.com/redakciya/",
-          "https://na-dengi-casino.com/zashchita-dannyh/"
-        ],
-        "missing": [
           "https://na-dengi-casino.com/",
           "https://na-dengi-casino.com/top-kazino/",
           "https://na-dengi-casino.com/vyvod-na-sber/",
@@ -18413,13 +18409,24 @@
           "https://na-dengi-casino.com/mobilnoe-kazino/",
           "https://na-dengi-casino.com/svyaz/",
           "https://na-dengi-casino.com/igra-bez-riska/",
-          "https://na-dengi-casino.com/soglashenie/"
+          "https://na-dengi-casino.com/redakciya/",
+          "https://na-dengi-casino.com/soglashenie/",
+          "https://na-dengi-casino.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://na-dengi-casino.com/svyaz/": "Контакты: как написать в службу поддержки сайта",
+          "https://na-dengi-casino.com/minimalnyy-depozit/": "Казино с минимальным депозитом: лицензионные и онлайн",
+          "https://na-dengi-casino.com/redakciya/": "О нас — чем занимается этот сайт и кто за ним стоит",
+          "https://na-dengi-casino.com/": "Казино на реальные деньги: с выводом и на русском",
+          "https://na-dengi-casino.com/mobilnoe-kazino/": "Рейтинг мобильных казино по выплатам и отзывам",
+          "https://na-dengi-casino.com/soglashenie/": "Условия использования: правовые нормы и соглашение",
           "https://na-dengi-casino.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
-          "https://na-dengi-casino.com/redakciya/": "О нас — чем занимается этот сайт и кто за ним стоит"
+          "https://na-dengi-casino.com/vyvod-na-sber/": "Игровые автоматы с выводом на карту сбербанка",
+          "https://na-dengi-casino.com/top-kazino/": "ТОП онлайн казино 2027: ТОП 20 с хорошей отдачей",
+          "https://na-dengi-casino.com/igra-bez-riska/": "Ответственная игра — лимиты и самоисключение игрока"
         }
       },
       "google": {
