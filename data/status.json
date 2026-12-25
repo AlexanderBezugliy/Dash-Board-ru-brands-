@@ -16436,13 +16436,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:25.175Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:16.668Z",
+        "pages": [
           "https://casino-reiting.com/",
           "https://casino-reiting.com/avtomaty-na-dengi/",
           "https://casino-reiting.com/bonus-kazino/",
@@ -16454,9 +16453,21 @@
           "https://casino-reiting.com/usloviya/",
           "https://casino-reiting.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://casino-reiting.com/avtomaty-na-dengi/": "Игровые автоматы на деньги с моментальными выплатами",
+          "https://casino-reiting.com/": "Рейтинг онлайн казино по отзывам игроков — 2027",
+          "https://casino-reiting.com/zashchita-dannyh/": "Политика конфиденциальности и защита данных",
+          "https://casino-reiting.com/bonus-kazino/": "Бонус казино на депозит: условия на 2027 год",
+          "https://casino-reiting.com/usloviya/": "Условия использования сайта: правовые положения",
+          "https://casino-reiting.com/redakciya/": "О нас: кто стоит за обзорами на сайте",
+          "https://casino-reiting.com/napisat-nam/": "Контакты редакции: поддержка и помощь читателям",
+          "https://casino-reiting.com/vyvod-na-sber/": "Казино с выводом на карту сбербанка с телефона",
+          "https://casino-reiting.com/kazino-igrat/": "Казино играть на рубли — шаги на 2027 год",
+          "https://casino-reiting.com/igra-bez-riska/": "Ответственная игра: лимиты и самоисключение"
+        }
       },
       "google": {
         "indexed": null,
