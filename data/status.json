@@ -1102,16 +1102,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:11.695Z",
+        "checked_at": "2026-12-25T14:15:23.797Z",
         "pages": [
           "https://turbovyvod.com/",
           "https://turbovyvod.com/reyting-avtomatov-online/",
           "https://turbovyvod.com/avtomaty-megafon/",
-          "https://turbovyvod.com/bez-depozita/",
           "https://turbovyvod.com/napisat-nam/",
           "https://turbovyvod.com/igra-bez-riska/",
           "https://turbovyvod.com/o-kompanii/",
@@ -1119,20 +1118,23 @@
           "https://turbovyvod.com/obrabotka-dannyh/"
         ],
         "missing": [
+          "https://turbovyvod.com/bez-depozita/",
           "https://turbovyvod.com/top-1/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://turbovyvod.com/bez-depozita/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:11.695Z",
         "titles": {
+          "https://turbovyvod.com/": "Казино с быстрым выводом без паспорта — от 100 рублей",
           "https://turbovyvod.com/igra-bez-riska/": "Игра без риска — лимиты, паузы и поддержка игрокам",
           "https://turbovyvod.com/o-kompanii/": "О компании Турбо Вывод — чем занимается наш справочник",
           "https://turbovyvod.com/obrabotka-dannyh/": "Обработка данных на Турбо Вывод — политика приватности",
           "https://turbovyvod.com/usloviya/": "Условия пользования сайтом Турбо Вывод — правила чтения",
           "https://turbovyvod.com/napisat-nam/": "Написать в Турбо Вывод — контакты для вопросов и отзывов",
-          "https://turbovyvod.com/bez-depozita/": "Казино без депозита — бонусы и лицензионные площадки",
           "https://turbovyvod.com/avtomaty-megafon/": "Игровые автоматы: оплата с Мегафон без верификации",
           "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги — ТОП 2026",
-          "https://turbovyvod.com/": "Казино с быстрым выводом без паспорта — от 100 рублей"
+          "https://turbovyvod.com/bez-depozita/": "Казино без депозита — бонусы и лицензионные площадки"
         }
       },
       "google": {
