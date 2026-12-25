@@ -3504,36 +3504,41 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 6,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:36.896Z",
+        "checked_at": "2026-12-25T14:15:54.950Z",
         "pages": [
           "https://topnadengi.com/",
-          "https://topnadengi.com/sloty-na-dengi/",
-          "https://topnadengi.com/top-onlayn-kazino/",
-          "https://topnadengi.com/bonus-kazino/",
           "https://topnadengi.com/svyaz/",
           "https://topnadengi.com/zashchita-igroka/",
+          "https://topnadengi.com/o-sajte/",
           "https://topnadengi.com/usloviya-ispolzovaniya/",
           "https://topnadengi.com/privacy/"
         ],
         "missing": [
-          "https://topnadengi.com/spisok-kazino-novye/",
-          "https://topnadengi.com/o-sajte/"
+          "https://topnadengi.com/sloty-na-dengi/",
+          "https://topnadengi.com/top-onlayn-kazino/",
+          "https://topnadengi.com/bonus-kazino/",
+          "https://topnadengi.com/spisok-kazino-novye/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topnadengi.com/sloty-na-dengi/",
+          "https://topnadengi.com/top-onlayn-kazino/",
+          "https://topnadengi.com/bonus-kazino/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:36.896Z",
         "titles": {
-          "https://topnadengi.com/sloty-na-dengi/": "Слоты на деньги — играть с карты Сбербанка или Киви",
           "https://topnadengi.com/svyaz/": "Связаться с редакцией ТОП Казино — вопросы и замечания",
-          "https://topnadengi.com/bonus-kazino/": "Бонус казино на депозит — лучшие предложения для игроков",
           "https://topnadengi.com/usloviya-ispolzovaniya/": "Условия пользования сайтом — правила работы с обзорами",
           "https://topnadengi.com/zashchita-igroka/": "Ответственная игра: границы, паузы и где получить помощь",
           "https://topnadengi.com/privacy/": "Политика конфиденциальности — как сайт хранит данные посетителей",
+          "https://topnadengi.com/o-sajte/": "Об издании ТОП Казино на реальные деньги — задачи справочника",
+          "https://topnadengi.com/": "ТОП казино на реальные деньги — онлайн, рубли, 2026",
+          "https://topnadengi.com/sloty-na-dengi/": "Слоты на деньги — играть с карты Сбербанка или Киви",
           "https://topnadengi.com/top-onlayn-kazino/": "ТОП рейтинг онлайн казино по выплатам — ТОП-20 надёжных",
-          "https://topnadengi.com/": "ТОП казино на реальные деньги — онлайн, рубли, 2026"
+          "https://topnadengi.com/bonus-kazino/": "Бонус казино на депозит — лучшие предложения для игроков"
         }
       },
       "google": {
