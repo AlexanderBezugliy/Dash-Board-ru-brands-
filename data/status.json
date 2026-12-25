@@ -19376,13 +19376,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:54.186Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:56.998Z",
+        "pages": [
           "https://nadengicasino-rf.com/",
           "https://nadengicasino-rf.com/luchshie-avtomaty/",
           "https://nadengicasino-rf.com/novye-kazino/",
@@ -19394,9 +19393,21 @@
           "https://nadengicasino-rf.com/soglashenie/",
           "https://nadengicasino-rf.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://nadengicasino-rf.com/pomoshch/": "Контакты и служба поддержки читателей справочника",
+          "https://nadengicasino-rf.com/mobilnoe-kazino/": "Мобильные казино онлайн: лицензированные со слотами",
+          "https://nadengicasino-rf.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://nadengicasino-rf.com/soglashenie/": "Условия использования сайта и пользовательское соглашение",
+          "https://nadengicasino-rf.com/luchshie-avtomaty/": "Лучшие игровые автоматы 2027: сайты с высокой отдачей",
+          "https://nadengicasino-rf.com/": "Онлайн казино на реальные деньги: честный выбор 2027",
+          "https://nadengicasino-rf.com/novye-kazino/": "Список новых казино: что проверить до регистрации",
+          "https://nadengicasino-rf.com/bezopasnaya-igra/": "Ответственная игра: помощь игроку и самоисключение",
+          "https://nadengicasino-rf.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф без комиссии",
+          "https://nadengicasino-rf.com/o-nas/": "О нас: чем занимается этот обзорный ресурс о казино"
+        }
       },
       "google": {
         "indexed": null,
