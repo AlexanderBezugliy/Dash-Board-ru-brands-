@@ -16156,13 +16156,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:22.430Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:12.597Z",
+        "pages": [
           "https://reitingcasino.com/",
           "https://reitingcasino.com/igrovye-avtomaty/",
           "https://reitingcasino.com/bystryy-vyvod/",
@@ -16174,9 +16173,21 @@
           "https://reitingcasino.com/soglashenie/",
           "https://reitingcasino.com/konfidencialnost/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://reitingcasino.com/bystryy-vyvod/": "Казино с быстрым выводом средств в 2027 году",
+          "https://reitingcasino.com/konfidencialnost/": "Политика конфиденциальности: защита данных и cookie",
+          "https://reitingcasino.com/igrovye-avtomaty/": "Игровые автоматы: проверенные и лицензионные слоты",
+          "https://reitingcasino.com/o-proekte/": "О нас: кто ведёт справочник и зачем он нужен",
+          "https://reitingcasino.com/svyaz/": "Контакты редакции: поддержка и обратная связь",
+          "https://reitingcasino.com/kazino-na-dengi/": "Казино на деньги: автоматы на реальные ставки",
+          "https://reitingcasino.com/mobilnoe-kazino/": "Мобильное казино на рубли: версия для телефона",
+          "https://reitingcasino.com/kontrol-igry/": "Ответственная игра: лимиты и самоисключение",
+          "https://reitingcasino.com/": "Рейтинг онлайн казино по отзывам игроков и репутации",
+          "https://reitingcasino.com/soglashenie/": "Условия использования: пользовательское соглашение"
+        }
       },
       "google": {
         "indexed": null,
