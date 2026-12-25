@@ -5203,37 +5203,41 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:53.530Z",
+        "checked_at": "2026-12-25T14:16:15.673Z",
         "pages": [
           "https://slotvyvodru.com/",
           "https://slotvyvodru.com/chestnoe-kazino/",
           "https://slotvyvodru.com/luchshie-kazino-na-dengi/",
-          "https://slotvyvodru.com/top-nadezhnyh-kazino/",
-          "https://slotvyvodru.com/reyting-samyh-luchshih-onlayn-kazino/",
           "https://slotvyvodru.com/napisat-nam/",
           "https://slotvyvodru.com/bezopasnaya-igra/",
           "https://slotvyvodru.com/o-kompanii/",
           "https://slotvyvodru.com/pravila/",
           "https://slotvyvodru.com/politika-konfidencialnosti/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://slotvyvodru.com/top-nadezhnyh-kazino/",
+          "https://slotvyvodru.com/reyting-samyh-luchshih-onlayn-kazino/"
+        ],
+        "dropped": [
+          "https://slotvyvodru.com/top-nadezhnyh-kazino/",
+          "https://slotvyvodru.com/reyting-samyh-luchshih-onlayn-kazino/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:53.530Z",
         "titles": {
           "https://slotvyvodru.com/bezopasnaya-igra/": "Спокойная игра: личный бюджет, паузы и самоисключение",
           "https://slotvyvodru.com/napisat-nam/": "Связаться с редакцией Автоматов на Карту — письмо и вопросы",
           "https://slotvyvodru.com/": "Игровые автоматы на карту с моментальным выводом — играть в 2026",
-          "https://slotvyvodru.com/top-nadezhnyh-kazino/": "ТОП надежных казино — рейтинг и ТОП-10 для сравнения",
           "https://slotvyvodru.com/chestnoe-kazino/": "Честное казино: какие площадки считаются честными в 2026",
-          "https://slotvyvodru.com/reyting-samyh-luchshih-onlayn-kazino/": "Рейтинг самых лучших онлайн казино — русских и мобильных",
           "https://slotvyvodru.com/pravila/": "Условия использования сайта — порядок работы с материалами",
           "https://slotvyvodru.com/politika-konfidencialnosti/": "Политика конфиденциальности — как сайт обращается с данными",
           "https://slotvyvodru.com/o-kompanii/": "Справочник Автоматы на Карту — кто за ним стоит и зачем он",
-          "https://slotvyvodru.com/luchshie-kazino-na-dengi/": "Лучшие казино на реальные деньги — как выбрать площадку"
+          "https://slotvyvodru.com/luchshie-kazino-na-dengi/": "Лучшие казино на реальные деньги — как выбрать площадку",
+          "https://slotvyvodru.com/top-nadezhnyh-kazino/": "ТОП надежных казино — рейтинг и ТОП-10 для сравнения",
+          "https://slotvyvodru.com/reyting-samyh-luchshih-onlayn-kazino/": "Рейтинг самых лучших онлайн казино — русских и мобильных"
         }
       },
       "google": {
