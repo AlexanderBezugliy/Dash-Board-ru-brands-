@@ -7603,7 +7603,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:46.005Z",
+        "checked_at": "2026-12-25T14:58:12.074Z",
         "pages": [
           "https://iris-casino-site.com/",
           "https://iris-casino-site.com/mobilnoe-prilozhenie/",
@@ -7622,11 +7622,8 @@
           "https://iris-casino-site.com/login/",
           "https://iris-casino-site.com/promokody/"
         ],
-        "dropped": [
-          "https://iris-casino-site.com/login/",
-          "https://iris-casino-site.com/promokody/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:17.258Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://iris-casino-site.com/": "Ирис Казино: официальный сайт, вход и бонус на депозит 2027  ",
           "https://iris-casino-site.com/svyaz/": "Связаться с поддержкой Ирис Казино: чат и почта круглосуточно ",
@@ -7639,9 +7636,7 @@
           "https://iris-casino-site.com/aktualnoe-zerkalo/": "Ирис Казино: рабочее зеркало на сегодня, актуальная ссылка 2027  ",
           "https://iris-casino-site.com/voprosy/": "Ирис Казино: отзывы игроков, чат и ответы на частые вопросы  ",
           "https://iris-casino-site.com/usloviya/": "Ирис Казино: правила и условия использования сервиса ",
-          "https://iris-casino-site.com/vyvod-sredstv/": "Ирис Казино: быстрый вывод выигрыша на карту и в крипте  ",
-          "https://iris-casino-site.com/login/": "Ирис Казино: вход в личный кабинет, быстрая авторизация  ",
-          "https://iris-casino-site.com/promokody/": "Ирис Казино: бонусы, фриспины и промокод на первый депозит  "
+          "https://iris-casino-site.com/vyvod-sredstv/": "Ирис Казино: быстрый вывод выигрыша на карту и в крипте  "
         }
       },
       "google": {
