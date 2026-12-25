@@ -18256,13 +18256,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:42.920Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:40.856Z",
+        "pages": [
           "https://bestcasino-ru.com/",
           "https://bestcasino-ru.com/reyting-avtomatov/",
           "https://bestcasino-ru.com/popolnenie-megafon/",
@@ -18274,9 +18273,21 @@
           "https://bestcasino-ru.com/usloviya/",
           "https://bestcasino-ru.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://bestcasino-ru.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://bestcasino-ru.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
+          "https://bestcasino-ru.com/depozit-50/": "Казино с минимальным депозитом 50 рублей и от 100",
+          "https://bestcasino-ru.com/o-kompanii/": "О нас: чем занимается сайт BEST Casino и для кого он",
+          "https://bestcasino-ru.com/obratnaya-svyaz/": "Связаться с BEST Casino: контакты и служба поддержки",
+          "https://bestcasino-ru.com/": "ТОП казино 2027: как читать рейтинг и сверять кассу",
+          "https://bestcasino-ru.com/popolnenie-megafon/": "Казино: пополнение с телефона Мегафон без обмана",
+          "https://bestcasino-ru.com/usloviya/": "Условия использования BEST Casino и пользовательское соглашение",
+          "https://bestcasino-ru.com/realnye-dengi/": "Онлайн казино на реальные деньги: быстрый вывод",
+          "https://bestcasino-ru.com/reyting-avtomatov/": "Рейтинг игровых автоматов по отдаче: слоты и отзывы"
+        }
       },
       "google": {
         "indexed": null,
