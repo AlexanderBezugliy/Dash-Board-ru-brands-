@@ -8791,45 +8791,49 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 12,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:24.127Z",
+        "checked_at": "2026-12-25T14:16:54.746Z",
         "pages": [
           "https://flagman-casino-site.com/",
           "https://flagman-casino-site.com/promo/",
           "https://flagman-casino-site.com/app/",
           "https://flagman-casino-site.com/lichnyj-kabinet/",
-          "https://flagman-casino-site.com/sozdat-akkaunt/",
           "https://flagman-casino-site.com/sloty/",
           "https://flagman-casino-site.com/aktualnoe-zerkalo/",
           "https://flagman-casino-site.com/kak-popolnit/",
           "https://flagman-casino-site.com/platezhi/",
           "https://flagman-casino-site.com/kontakty/",
           "https://flagman-casino-site.com/bezopasnaya-igra/",
-          "https://flagman-casino-site.com/o-sajte/",
           "https://flagman-casino-site.com/usloviya/",
           "https://flagman-casino-site.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://flagman-casino-site.com/sozdat-akkaunt/",
+          "https://flagman-casino-site.com/o-sajte/"
+        ],
+        "dropped": [
+          "https://flagman-casino-site.com/sozdat-akkaunt/",
+          "https://flagman-casino-site.com/o-sajte/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:24.127Z",
         "titles": {
+          "https://flagman-casino-site.com/platezhi/": "Flagman Казино — платежи: ввод, вывод и сроки выплат  ",
           "https://flagman-casino-site.com/kontakty/": "Связаться с Flagman Казино — поддержка 24/7 и чат ",
           "https://flagman-casino-site.com/kak-popolnit/": "Flagman Казино: как пополнить счёт — способы и лимиты  ",
           "https://flagman-casino-site.com/aktualnoe-zerkalo/": "Flagman Казино: рабочее зеркало и актуальная ссылка на сайт  ",
           "https://flagman-casino-site.com/": "Flagman Казино: официальный сайт, вход и бонус 2027  ",
-          "https://flagman-casino-site.com/o-sajte/": "О Flagman Казино — кто стоит за проектом и что внутри ",
           "https://flagman-casino-site.com/app/": "Flagman Казино | скачать мобильное приложение на телефон  ",
           "https://flagman-casino-site.com/usloviya/": "Flagman Казино — условия использования и правила игры ",
-          "https://flagman-casino-site.com/sozdat-akkaunt/": "Flagman Казино — регистрация и бонус за первый депозит  ",
           "https://flagman-casino-site.com/sloty/": "Flagman Казино | играть в слоты и игровые автоматы онлайн  ",
           "https://flagman-casino-site.com/lichnyj-kabinet/": "Flagman Казино: вход в личный кабинет на официальном сайте  ",
           "https://flagman-casino-site.com/bezopasnaya-igra/": "Flagman Казино | ответственная игра и контроль лимитов ",
           "https://flagman-casino-site.com/promo/": "Flagman Казино — бонусы, промокод и акции для игроков  ",
           "https://flagman-casino-site.com/konfidencialnost/": "Flagman Казино: политика конфиденциальности и защита данных ",
-          "https://flagman-casino-site.com/platezhi/": "Flagman Казино — платежи: ввод, вывод и сроки выплат  "
+          "https://flagman-casino-site.com/sozdat-akkaunt/": "Flagman Казино — регистрация и бонус за первый депозит  ",
+          "https://flagman-casino-site.com/o-sajte/": "О Flagman Казино — кто стоит за проектом и что внутри "
         }
       },
       "google": {
