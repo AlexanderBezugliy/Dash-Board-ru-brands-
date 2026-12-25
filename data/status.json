@@ -22055,15 +22055,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:21.368Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:32.741Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-ru.com/",
+          "https://avtomaty-ru.com/spisok-novyh-kazino/",
+          "https://avtomaty-ru.com/top-kazino-rossii/",
+          "https://avtomaty-ru.com/realnye-dengi/",
+          "https://avtomaty-ru.com/bez-pasporta/",
+          "https://avtomaty-ru.com/obratnaya-svyaz/",
+          "https://avtomaty-ru.com/zashchita-igroka/",
+          "https://avtomaty-ru.com/o-kompanii/",
+          "https://avtomaty-ru.com/pravila/",
+          "https://avtomaty-ru.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
