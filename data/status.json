@@ -3849,7 +3849,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:00.021Z",
+        "checked_at": "2026-12-25T14:57:31.277Z",
         "pages": [
           "https://slotzoneru.com/",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/",
@@ -3864,10 +3864,8 @@
           "https://slotzoneru.com/kazino-spisok-2026/",
           "https://slotzoneru.com/igrat-na-realnye-dengi/"
         ],
-        "dropped": [
-          "https://slotzoneru.com/igrat-na-realnye-dengi/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:41.033Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://slotzoneru.com/redakciya/": "Редакция Игровых Автоматов — кто пишет обзоры и зачем",
           "https://slotzoneru.com/pomoshch/": "Помощь и контакты Игровых Автоматов — связь с редакцией",
@@ -3876,8 +3874,7 @@
           "https://slotzoneru.com/": "Игровые автоматы играть онлайн — новые игры и кредиты сейчас",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/": "Рейтинг мобильных казино по выплатам и отзывам игроков",
           "https://slotzoneru.com/samoe-chestnoe-kazino/": "Самое честное казино онлайн — какое выбрать и как проверить",
-          "https://slotzoneru.com/igra-bez-riska/": "Игра без риска: бюджет, перерывы и поддержка при зависимости",
-          "https://slotzoneru.com/igrat-na-realnye-dengi/": "Казино онлайн играть на реальные деньги — слоты для новичков"
+          "https://slotzoneru.com/igra-bez-riska/": "Игра без риска: бюджет, перерывы и поддержка при зависимости"
         }
       },
       "google": {
