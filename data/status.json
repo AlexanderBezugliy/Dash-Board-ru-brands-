@@ -7322,14 +7322,13 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 12,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:14.659Z",
+        "checked_at": "2026-12-25T14:16:42.056Z",
         "pages": [
           "https://iriscasino-pro.com/",
-          "https://iriscasino-pro.com/lichnyj-kabinet/",
           "https://iriscasino-pro.com/registraciya/",
           "https://iriscasino-pro.com/promo/",
           "https://iriscasino-pro.com/app/",
@@ -7340,17 +7339,21 @@
           "https://iriscasino-pro.com/svyaz/",
           "https://iriscasino-pro.com/otvetstvennaya-igra/",
           "https://iriscasino-pro.com/o-nas/",
-          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/",
           "https://iriscasino-pro.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://iriscasino-pro.com/lichnyj-kabinet/",
+          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/"
+        ],
+        "dropped": [
+          "https://iriscasino-pro.com/lichnyj-kabinet/",
+          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:14.659Z",
         "titles": {
           "https://iriscasino-pro.com/voprosy-i-otvety/": "Iris Casino: отзывы игроков и ответы на частые вопросы  ",
           "https://iriscasino-pro.com/katalog-igr/": "Iris Casino: играть в слоты и live-игры онлайн  ",
           "https://iriscasino-pro.com/promo/": "Iris Casino — бонусы, промокод и фриспины для игроков  ",
-          "https://iriscasino-pro.com/lichnyj-kabinet/": "Iris Casino: вход в личный кабинет за пару кликов  ",
           "https://iriscasino-pro.com/privacy/": "Iris Casino: политика конфиденциальности и защита данных ",
           "https://iriscasino-pro.com/otvetstvennaya-igra/": "Iris Casino — ответственная игра и контроль лимитов ",
           "https://iriscasino-pro.com/o-nas/": "О платформе Iris Casino: что внутри и чем она живёт ",
@@ -7360,6 +7363,7 @@
           "https://iriscasino-pro.com/app/": "Iris Casino | мобильное приложение и версия для телефона  ",
           "https://iriscasino-pro.com/": "Iris Casino: официальный сайт онлайн-казино, бонус 2027  ",
           "https://iriscasino-pro.com/vyvod/": "Iris Casino: быстрый вывод выигрыша на карту и крипто  ",
+          "https://iriscasino-pro.com/lichnyj-kabinet/": "Iris Casino: вход в личный кабинет за пару кликов  ",
           "https://iriscasino-pro.com/polzovatelskoe-soglashenie/": "Iris Casino | пользовательское соглашение: основные правила "
         }
       },
