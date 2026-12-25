@@ -23990,15 +23990,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:42.064Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:20:00.037Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://kazino-nakartu.com/",
+          "https://kazino-nakartu.com/depozit-50/",
+          "https://kazino-nakartu.com/populyarnye-kazino/",
+          "https://kazino-nakartu.com/kazino-onlayn-na-dengi/",
+          "https://kazino-nakartu.com/bonus-kazino/",
+          "https://kazino-nakartu.com/pomoshch/",
+          "https://kazino-nakartu.com/zashchita-igroka/",
+          "https://kazino-nakartu.com/o-kompanii/",
+          "https://kazino-nakartu.com/pravila/",
+          "https://kazino-nakartu.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
