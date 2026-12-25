@@ -2382,33 +2382,36 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:24.894Z",
+        "checked_at": "2026-12-25T14:15:40.903Z",
         "pages": [
           "https://rfcazrank.com/",
+          "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/",
           "https://rfcazrank.com/populyarnye-onlayn-kazino/",
           "https://rfcazrank.com/na-realnye-dengi/",
           "https://rfcazrank.com/popolnenie-alfa/",
           "https://rfcazrank.com/kontakty/",
           "https://rfcazrank.com/kontrol-igry/",
           "https://rfcazrank.com/o-nas/",
-          "https://rfcazrank.com/usloviya-ispolzovaniya/",
-          "https://rfcazrank.com/politika-konfidencialnosti/"
+          "https://rfcazrank.com/usloviya-ispolzovaniya/"
         ],
         "missing": [
-          "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/"
+          "https://rfcazrank.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://rfcazrank.com/politika-konfidencialnosti/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:24.894Z",
         "titles": {
-          "https://rfcazrank.com/na-realnye-dengi/": "Онлайн игровые автоматы на реальные деньги — как выбрать",
-          "https://rfcazrank.com/kontrol-igry/": "Ответственная игра — самоконтроль, лимиты и помощь",
           "https://rfcazrank.com/": "Рейтинг казино 2026 на рубли — надёжные и российские",
           "https://rfcazrank.com/usloviya-ispolzovaniya/": "Условия использования сайта Рейтинг Казино — правила",
+          "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/": "Казино онлайн на деньги 2026 — как начать игру в рублях",
           "https://rfcazrank.com/popolnenie-alfa/": "Казино с пополнением через альфа банк — СБП и карта",
-          "https://rfcazrank.com/politika-konfidencialnosti/": "Политика конфиденциальности Рейтинг Казино — данные",
-          "https://rfcazrank.com/populyarnye-onlayn-kazino/": "Популярные онлайн казино — как отличить честные площадки",
           "https://rfcazrank.com/o-nas/": "О проекте Рейтинг Казино — зачем нужен справочник",
-          "https://rfcazrank.com/kontakty/": "Контакты редакции Рейтинг Казино — вопросы и уточнения"
+          "https://rfcazrank.com/kontrol-igry/": "Ответственная игра — самоконтроль, лимиты и помощь",
+          "https://rfcazrank.com/populyarnye-onlayn-kazino/": "Популярные онлайн казино — как отличить честные площадки",
+          "https://rfcazrank.com/na-realnye-dengi/": "Онлайн игровые автоматы на реальные деньги — как выбрать",
+          "https://rfcazrank.com/kontakty/": "Контакты редакции Рейтинг Казино — вопросы и уточнения",
+          "https://rfcazrank.com/politika-konfidencialnosti/": "Политика конфиденциальности Рейтинг Казино — данные"
         }
       },
       "google": {
