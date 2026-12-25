@@ -16716,13 +16716,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:27.880Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:20.467Z",
+        "pages": [
           "https://top10cazlist.com/",
           "https://top10cazlist.com/luchshie-avtomaty/",
           "https://top10cazlist.com/reyting-na-dengi/",
@@ -16734,9 +16733,21 @@
           "https://top10cazlist.com/usloviya-ispolzovaniya/",
           "https://top10cazlist.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://top10cazlist.com/o-proekte/": "О нас: независимый справочник о сайте и команде",
+          "https://top10cazlist.com/otvetstvennaya-igra/": "Ответственная игра: лимиты и самоисключение",
+          "https://top10cazlist.com/kontakty/": "Контакты редакции: связь и служба поддержки",
+          "https://top10cazlist.com/bez-pasporta/": "Казино без паспорта: какие не спрашивают документы",
+          "https://top10cazlist.com/luchshie-avtomaty/": "Лучшие игровые автоматы на деньги для мобильного",
+          "https://top10cazlist.com/usloviya-ispolzovaniya/": "Условия использования: правила пользования сайтом",
+          "https://top10cazlist.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и cookie",
+          "https://top10cazlist.com/": "ТОП 10 казино: лучшие казино и слоты на сайте",
+          "https://top10cazlist.com/popolnenie-s-telefona/": "Казино: пополнение с телефона в 2027 году",
+          "https://top10cazlist.com/reyting-na-dengi/": "Рейтинг казино на деньги: проверенные для игры"
+        }
       },
       "google": {
         "indexed": null,
