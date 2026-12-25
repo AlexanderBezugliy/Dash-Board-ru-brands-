@@ -23087,15 +23087,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:32.620Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:47.982Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomatyvyvod.com/",
+          "https://avtomatyvyvod.com/kazino-na-dengi-kivi/",
+          "https://avtomatyvyvod.com/spisok-novyh-kazino/",
+          "https://avtomatyvyvod.com/chestnye-kazino/",
+          "https://avtomatyvyvod.com/bez-pasporta/",
+          "https://avtomatyvyvod.com/svyaz/",
+          "https://avtomatyvyvod.com/otvetstvennaya-igra/",
+          "https://avtomatyvyvod.com/o-kompanii/",
+          "https://avtomatyvyvod.com/usloviya/",
+          "https://avtomatyvyvod.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
