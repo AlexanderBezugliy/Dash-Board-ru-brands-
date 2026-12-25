@@ -19236,15 +19236,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:52.670Z",
+        "checked_at": "2026-12-25T14:18:55.015Z",
         "pages": [
-          "https://casino-top-ru.com/obrabotka-dannyh/"
-        ],
-        "missing": [
           "https://casino-top-ru.com/",
           "https://casino-top-ru.com/popolnenie-sms/",
           "https://casino-top-ru.com/kazino-sberbank/",
@@ -19253,12 +19250,23 @@
           "https://casino-top-ru.com/svyaz/",
           "https://casino-top-ru.com/otvetstvennaya-igra/",
           "https://casino-top-ru.com/o-nas/",
-          "https://casino-top-ru.com/pravila/"
+          "https://casino-top-ru.com/pravila/",
+          "https://casino-top-ru.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://casino-top-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie"
+          "https://casino-top-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://casino-top-ru.com/top-kazino/": "ТОП лучших казино на деньги: ТОП-10 для новичков",
+          "https://casino-top-ru.com/otvetstvennaya-igra/": "Ответственная игра: лимиты и самоисключение",
+          "https://casino-top-ru.com/pravila/": "Условия использования и пользовательское соглашение",
+          "https://casino-top-ru.com/": "Казино с выводом: сайты с быстрыми выплатами 2027",
+          "https://casino-top-ru.com/kazino-sberbank/": "Казино сбербанк: карта, вывод и выплаты на слоты",
+          "https://casino-top-ru.com/svyaz/": "Контакты редакции: связь и помощь читателям",
+          "https://casino-top-ru.com/popolnenie-sms/": "Пополнение казино онлайн через смс с баланса телефона",
+          "https://casino-top-ru.com/o-nas/": "О нас: кто делает этот справочник о казино",
+          "https://casino-top-ru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и рубли"
         }
       },
       "google": {
