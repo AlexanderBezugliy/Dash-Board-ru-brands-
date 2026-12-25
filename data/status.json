@@ -3934,16 +3934,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:41.033Z",
+        "checked_at": "2026-12-25T14:16:00.021Z",
         "pages": [
           "https://slotzoneru.com/",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/",
           "https://slotzoneru.com/samoe-chestnoe-kazino/",
-          "https://slotzoneru.com/igrat-na-realnye-dengi/",
           "https://slotzoneru.com/pomoshch/",
           "https://slotzoneru.com/igra-bez-riska/",
           "https://slotzoneru.com/redakciya/",
@@ -3951,20 +3950,23 @@
           "https://slotzoneru.com/obrabotka-dannyh/"
         ],
         "missing": [
-          "https://slotzoneru.com/kazino-spisok-2026/"
+          "https://slotzoneru.com/kazino-spisok-2026/",
+          "https://slotzoneru.com/igrat-na-realnye-dengi/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://slotzoneru.com/igrat-na-realnye-dengi/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:41.033Z",
         "titles": {
           "https://slotzoneru.com/redakciya/": "Редакция Игровых Автоматов — кто пишет обзоры и зачем",
-          "https://slotzoneru.com/igrat-na-realnye-dengi/": "Казино онлайн играть на реальные деньги — слоты для новичков",
           "https://slotzoneru.com/pomoshch/": "Помощь и контакты Игровых Автоматов — связь с редакцией",
           "https://slotzoneru.com/soglashenie/": "Соглашение с читателем — правила использования материалов сайта",
           "https://slotzoneru.com/obrabotka-dannyh/": "Обработка данных посетителей — что сайт хранит и зачем",
           "https://slotzoneru.com/": "Игровые автоматы играть онлайн — новые игры и кредиты сейчас",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/": "Рейтинг мобильных казино по выплатам и отзывам игроков",
           "https://slotzoneru.com/samoe-chestnoe-kazino/": "Самое честное казино онлайн — какое выбрать и как проверить",
-          "https://slotzoneru.com/igra-bez-riska/": "Игра без риска: бюджет, перерывы и поддержка при зависимости"
+          "https://slotzoneru.com/igra-bez-riska/": "Игра без риска: бюджет, перерывы и поддержка при зависимости",
+          "https://slotzoneru.com/igrat-na-realnye-dengi/": "Казино онлайн играть на реальные деньги — слоты для новичков"
         }
       },
       "google": {
