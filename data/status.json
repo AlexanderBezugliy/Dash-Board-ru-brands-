@@ -10264,11 +10264,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 13,
+        "indexed": 14,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:34.064Z",
+        "checked_at": "2026-12-25T14:17:07.243Z",
         "pages": [
           "https://riobetcasino-app.com/",
           "https://riobetcasino-app.com/app/",
@@ -10276,6 +10276,7 @@
           "https://riobetcasino-app.com/vhod/",
           "https://riobetcasino-app.com/kak-zaregistrirovatsya/",
           "https://riobetcasino-app.com/bonusy/",
+          "https://riobetcasino-app.com/stavki/",
           "https://riobetcasino-app.com/rabochee-zerkalo/",
           "https://riobetcasino-app.com/voprosy-i-otvety/",
           "https://riobetcasino-app.com/podderzhka/",
@@ -10284,25 +10285,24 @@
           "https://riobetcasino-app.com/polzovatelskoe-soglashenie/",
           "https://riobetcasino-app.com/konfidencialnost/"
         ],
-        "missing": [
-          "https://riobetcasino-app.com/stavki/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://riobetcasino-app.com/bonusy/": "Риобет Казино — бонусы и промокод на первый депозит  ",
-          "https://riobetcasino-app.com/kak-zaregistrirovatsya/": "Риобет Казино: регистрация и бонус за первый депозит  ",
-          "https://riobetcasino-app.com/vhod/": "Риобет Казино: вход в личный кабинет на официальный сайт  ",
-          "https://riobetcasino-app.com/": "Риобет Казино: официальный сайт, вход и бонусы 2027  ",
           "https://riobetcasino-app.com/rabochee-zerkalo/": "Риобет Казино — рабочее зеркало на сегодня  ",
           "https://riobetcasino-app.com/voprosy-i-otvety/": "Риобет Казино: вопросы и ответы, рейтинг и условия  ",
-          "https://riobetcasino-app.com/igra-bez-riska/": "Риобет Казино — ответственная игра и лимиты ",
+          "https://riobetcasino-app.com/konfidencialnost/": "Риобет Казино: политика конфиденциальности ",
           "https://riobetcasino-app.com/polzovatelskoe-soglashenie/": "Риобет Казино — пользовательское соглашение сайта ",
+          "https://riobetcasino-app.com/": "Риобет Казино: официальный сайт, вход и бонусы 2027  ",
+          "https://riobetcasino-app.com/vhod/": "Риобет Казино: вход в личный кабинет на официальный сайт  ",
+          "https://riobetcasino-app.com/stavki/": "Риобет Казино: ставки на спорт с высокими коэффициентами  ",
           "https://riobetcasino-app.com/igrovye-avtomaty/": "Риобет Казино | слоты, рулетка и игровые автоматы  ",
-          "https://riobetcasino-app.com/podderzhka/": "Риобет Казино: связь с поддержкой 24/7 ",
+          "https://riobetcasino-app.com/bonusy/": "Риобет Казино — бонусы и промокод на первый депозит  ",
           "https://riobetcasino-app.com/o-nas/": "Риобет Казино: история бренда и о проекте ",
           "https://riobetcasino-app.com/app/": "Риобет Казино — приложение: скачать на андроид  ",
-          "https://riobetcasino-app.com/konfidencialnost/": "Риобет Казино: политика конфиденциальности "
+          "https://riobetcasino-app.com/podderzhka/": "Риобет Казино: связь с поддержкой 24/7 ",
+          "https://riobetcasino-app.com/kak-zaregistrirovatsya/": "Риобет Казино: регистрация и бонус за первый депозит  ",
+          "https://riobetcasino-app.com/igra-bez-riska/": "Риобет Казино — ответственная игра и лимиты "
         }
       },
       "google": {
