@@ -9263,7 +9263,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:59.918Z",
+        "checked_at": "2026-12-25T14:58:26.078Z",
         "pages": [
           "https://vodka-casino-site.com/",
           "https://vodka-casino-site.com/promo/",
@@ -9282,12 +9282,8 @@
           "https://vodka-casino-site.com/polzovatelskoe-soglashenie/",
           "https://vodka-casino-site.com/privacy/"
         ],
-        "dropped": [
-          "https://vodka-casino-site.com/podderzhka/",
-          "https://vodka-casino-site.com/polzovatelskoe-soglashenie/",
-          "https://vodka-casino-site.com/privacy/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:28.461Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://vodka-casino-site.com/kak-popolnit/": "Vodka Казино: пополнение счёта — способы и минимальный депозит  ",
           "https://vodka-casino-site.com/prilozhenie/": "Vodka Казино — мобильное приложение: скачать на телефон  ",
@@ -9299,10 +9295,7 @@
           "https://vodka-casino-site.com/zerkalo/": "Vodka Казино — рабочее зеркало на сегодня: актуальный адрес  ",
           "https://vodka-casino-site.com/lichnyj-kabinet/": "Vodka Казино: вход в личный кабинет на официальном сайте  ",
           "https://vodka-casino-site.com/": "Vodka Казино: официальный сайт, вход и бонус на депозит 2027  ",
-          "https://vodka-casino-site.com/promo/": "Vodka Казино: бонус на первый депозит, промокоды и акции  ",
-          "https://vodka-casino-site.com/podderzhka/": "Служба поддержки Vodka Казино: чат и почта 24/7 ",
-          "https://vodka-casino-site.com/polzovatelskoe-soglashenie/": "Vodka Казино: пользовательское соглашение и правила игры ",
-          "https://vodka-casino-site.com/privacy/": "Политика конфиденциальности Vodka Казино: защита данных "
+          "https://vodka-casino-site.com/promo/": "Vodka Казино: бонус на первый депозит, промокоды и акции  "
         }
       },
       "google": {
