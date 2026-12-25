@@ -22,7 +22,7 @@
         "total": 11,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:11.794Z",
+        "checked_at": "2026-12-25T14:56:51.201Z",
         "pages": [
           "https://casinotopru.com/",
           "https://casinotopru.com/momentalnyy-vyvod/",
@@ -38,11 +38,8 @@
           "https://casinotopru.com/mobilnoe-kazino/",
           "https://casinotopru.com/krupnye-vyigryshi/"
         ],
-        "dropped": [
-          "https://casinotopru.com/mobilnoe-kazino/",
-          "https://casinotopru.com/krupnye-vyigryshi/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:02.597Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://casinotopru.com/bezopasnaya-igra/": "Ответственная игра — лимиты, самоисключение и помощь",
           "https://casinotopru.com/dlya-novichkov/": "Лучшие казино для новичков с бонусами без депозита 2026",
@@ -52,9 +49,7 @@
           "https://casinotopru.com/popolnenie-mir/": "Казино с пополнением через карту мир онлайн без обмана",
           "https://casinotopru.com/o-sajte/": "О нас — кто ведёт ресурс и зачем он нужен",
           "https://casinotopru.com/zashchita-dannyh/": "Политика конфиденциальности — как ресурс работает с данными",
-          "https://casinotopru.com/svyaz/": "Контакты редакции — как связаться с нами",
-          "https://casinotopru.com/mobilnoe-kazino/": "Мобильное казино на деньги без паспорта — рейтинг и ТОП 10",
-          "https://casinotopru.com/krupnye-vyigryshi/": "Рейтинг казино с крупными выигрышами в слотах 2026"
+          "https://casinotopru.com/svyaz/": "Контакты редакции — как связаться с нами"
         }
       },
       "google": {
