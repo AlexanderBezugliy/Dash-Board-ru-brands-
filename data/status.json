@@ -19796,13 +19796,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:58.443Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:19:02.279Z",
+        "pages": [
           "https://top-avtomaty.com/",
           "https://top-avtomaty.com/na-android/",
           "https://top-avtomaty.com/reyting-onlayn-kazino-rossii/",
@@ -19814,9 +19813,21 @@
           "https://top-avtomaty.com/usloviya-ispolzovaniya/",
           "https://top-avtomaty.com/konfidencialnost/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://top-avtomaty.com/svyaz/": "Как связаться с редакцией: вопросы и обратная связь",
+          "https://top-avtomaty.com/usloviya-ispolzovaniya/": "Условия использования: правила работы с материалами",
+          "https://top-avtomaty.com/reyting-onlayn-kazino-rossii/": "Рейтинг казино россии и игровые автоматы",
+          "https://top-avtomaty.com/konfidencialnost/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://top-avtomaty.com/igrayushchie-kazino/": "Играющие казино онлайн: регистрация и игра на рубли",
+          "https://top-avtomaty.com/na-android/": "Казино на андроид: скачать приложение и играть онлайн",
+          "https://top-avtomaty.com/luchshie-kazino-na-dengi/": "Лучшие казино онлайн на деньги: отзывы и вывод на карту",
+          "https://top-avtomaty.com/otvetstvennaya-igra/": "Ответственная игра: границы, паузы и поддержка",
+          "https://top-avtomaty.com/o-nas/": "О нас: чем занимается этот обзорный ресурс о слотах",
+          "https://top-avtomaty.com/": "Игровые автоматы на деньги: мобильная версия и вывод"
+        }
       },
       "google": {
         "indexed": null,
