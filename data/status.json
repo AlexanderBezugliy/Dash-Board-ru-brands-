@@ -531,15 +531,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:05.966Z",
+        "checked_at": "2026-12-25T14:15:15.630Z",
         "pages": [
           "https://allkazino.com/",
           "https://allkazino.com/avtomaty-sber/",
-          "https://allkazino.com/bez-pasporta/",
           "https://allkazino.com/minimalnyy-depozit/",
           "https://allkazino.com/reyting-avtomatov/",
           "https://allkazino.com/kontakty/",
@@ -548,19 +547,23 @@
           "https://allkazino.com/usloviya-ispolzovaniya/",
           "https://allkazino.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://allkazino.com/bez-pasporta/"
+        ],
+        "dropped": [
+          "https://allkazino.com/bez-pasporta/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:05.966Z",
         "titles": {
-          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей",
-          "https://allkazino.com/privacy/": "Политика данных AllKazino.com — что собирает сайт и зачем",
-          "https://allkazino.com/igra-bez-riska/": "Игра без риска — как держать азарт под контролем",
-          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник",
-          "https://allkazino.com/kontakty/": "Связь с AllKazino.com — контакты для читателей и вопросов",
-          "https://allkazino.com/usloviya-ispolzovaniya/": "Условия использования AllKazino.com — правила для посетителей",
           "https://allkazino.com/": "Казино на деньги онлайн — рейтинг и ТОП с выводом на 2026 год",
+          "https://allkazino.com/privacy/": "Политика данных AllKazino.com — что собирает сайт и зачем",
+          "https://allkazino.com/usloviya-ispolzovaniya/": "Условия использования AllKazino.com — правила для посетителей",
+          "https://allkazino.com/kontakty/": "Связь с AllKazino.com — контакты для читателей и вопросов",
           "https://allkazino.com/minimalnyy-depozit/": "ТОП казино с минимальным депозитом — на реальные деньги в руб",
+          "https://allkazino.com/igra-bez-riska/": "Игра без риска — как держать азарт под контролем",
           "https://allkazino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка — на реальные деньги",
+          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей",
+          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник",
           "https://allkazino.com/bez-pasporta/": "Казино без паспорта на деньги — с быстрым выводом"
         }
       },
