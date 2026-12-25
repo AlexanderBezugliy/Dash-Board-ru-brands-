@@ -3792,16 +3792,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:39.664Z",
+        "checked_at": "2026-12-25T14:15:58.418Z",
         "pages": [
           "https://nadengiru.com/",
           "https://nadengiru.com/top-kazino-runeta/",
           "https://nadengiru.com/top-kazino-na-dengi/",
-          "https://nadengiru.com/reyting-ofitsialnyh-kazino/",
           "https://nadengiru.com/napisat-nam/",
           "https://nadengiru.com/bezopasnaya-igra/",
           "https://nadengiru.com/o-nas/",
@@ -3809,10 +3808,13 @@
           "https://nadengiru.com/obrabotka-dannyh/"
         ],
         "missing": [
-          "https://nadengiru.com/popolnenie-ot-100/"
+          "https://nadengiru.com/popolnenie-ot-100/",
+          "https://nadengiru.com/reyting-ofitsialnyh-kazino/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://nadengiru.com/reyting-ofitsialnyh-kazino/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:39.664Z",
         "titles": {
           "https://nadengiru.com/top-kazino-runeta/": "ТОП казино рунета на 2026 год — как читать подборки",
           "https://nadengiru.com/bezopasnaya-igra/": "Безопасная игра на деньги — паузы, лимиты и куда обратиться",
