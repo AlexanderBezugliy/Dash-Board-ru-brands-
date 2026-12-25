@@ -13044,35 +13044,35 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:54.929Z",
+        "checked_at": "2026-12-25T14:17:34.574Z",
         "pages": [
           "https://proverkacasino.com/",
           "https://proverkacasino.com/top-onlayn-kazino/",
           "https://proverkacasino.com/igrovye-avtomaty-onlayn/",
           "https://proverkacasino.com/luchshee-mobilnoe-kazino/",
+          "https://proverkacasino.com/avtomaty-sber/",
           "https://proverkacasino.com/napisat-nam/",
           "https://proverkacasino.com/otvetstvennaya-igra/",
           "https://proverkacasino.com/redakciya/",
           "https://proverkacasino.com/usloviya/",
           "https://proverkacasino.com/konfidencialnost/"
         ],
-        "missing": [
-          "https://proverkacasino.com/avtomaty-sber/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://proverkacasino.com/redakciya/": "О нас — кто ведёт сайт и для чего он создан",
-          "https://proverkacasino.com/usloviya/": "Условия использования сайта и пользовательское соглашение",
           "https://proverkacasino.com/konfidencialnost/": "Политика конфиденциальности: защита данных и cookie",
           "https://proverkacasino.com/igrovye-avtomaty-onlayn/": "Игровые автоматы онлайн: слоты, оплата и честные игры",
           "https://proverkacasino.com/luchshee-mobilnoe-kazino/": "Лучшее мобильное казино: приложения для iOS и Android",
+          "https://proverkacasino.com/usloviya/": "Условия использования сайта и пользовательское соглашение",
+          "https://proverkacasino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка на деньги",
           "https://proverkacasino.com/top-onlayn-kazino/": "ТОП казино — список площадок для сравнения",
           "https://proverkacasino.com/": "Проверенные казино онлайн: как отличить честные площадки",
+          "https://proverkacasino.com/redakciya/": "О нас — кто ведёт сайт и для чего он создан",
           "https://proverkacasino.com/napisat-nam/": "Контакты редакции: связь, поддержка и обратная связь",
           "https://proverkacasino.com/otvetstvennaya-igra/": "Ответственная игра — самоконтроль, лимиты и помощь"
         }
