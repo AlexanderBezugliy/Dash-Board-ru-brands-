@@ -5912,16 +5912,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:00.258Z",
+        "checked_at": "2026-12-25T14:16:24.546Z",
         "pages": [
           "https://igrocaz.com/",
           "https://igrocaz.com/spisok-novyh-kazino/",
-          "https://igrocaz.com/novoe-onlayn/",
-          "https://igrocaz.com/kazino-na-dengi-kivi/",
           "https://igrocaz.com/obratnaya-svyaz/",
           "https://igrocaz.com/otvetstvennaya-igra/",
           "https://igrocaz.com/redakciya/",
@@ -5929,20 +5927,25 @@
           "https://igrocaz.com/privacy/"
         ],
         "missing": [
-          "https://igrocaz.com/realnye-dengi-za-registratsiyu/"
+          "https://igrocaz.com/realnye-dengi-za-registratsiyu/",
+          "https://igrocaz.com/novoe-onlayn/",
+          "https://igrocaz.com/kazino-na-dengi-kivi/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://igrocaz.com/novoe-onlayn/",
+          "https://igrocaz.com/kazino-na-dengi-kivi/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:00.258Z",
         "titles": {
           "https://igrocaz.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта Играющие казино",
-          "https://igrocaz.com/kazino-na-dengi-kivi/": "Казино на деньги киви: отзывы и играть на андроид",
           "https://igrocaz.com/spisok-novyh-kazino/": "Список новых казино: как читать и что сверять",
           "https://igrocaz.com/privacy/": "Приватность посетителей: какие сведения получает сайт",
           "https://igrocaz.com/otvetstvennaya-igra/": "Игра как досуг: границы трат, время и самоисключение",
           "https://igrocaz.com/obratnaya-svyaz/": "Написать в редакцию Играющих казино: вопросы и правки",
           "https://igrocaz.com/redakciya/": "Справочник Играющие казино: кто его ведёт и для чего",
+          "https://igrocaz.com/": "Играющие казино онлайн: автоматы и регистрация на рубли",
           "https://igrocaz.com/novoe-onlayn/": "Новое казино онлайн: новинка для начинающих на 2026 год",
-          "https://igrocaz.com/": "Играющие казино онлайн: автоматы и регистрация на рубли"
+          "https://igrocaz.com/kazino-na-dengi-kivi/": "Казино на деньги киви: отзывы и играть на андроид"
         }
       },
       "google": {
