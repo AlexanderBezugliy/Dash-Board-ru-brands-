@@ -20489,15 +20489,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 0,
         "total": 10,
         "home": false,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-21T17:25:08.098Z",
-        "pages": [
-          "https://best-avtomaty-ru.com/o-proekte/",
-          "https://best-avtomaty-ru.com/soglashenie/"
-        ],
+        "error": null,
+        "checked_at": "2026-12-25T14:19:11.491Z",
+        "pages": [],
         "missing": [
           "https://best-avtomaty-ru.com/",
           "https://best-avtomaty-ru.com/top-kazino-na-dengi/",
@@ -20506,10 +20503,15 @@
           "https://best-avtomaty-ru.com/reyting-kazino/",
           "https://best-avtomaty-ru.com/svyaz/",
           "https://best-avtomaty-ru.com/bezopasnaya-igra/",
+          "https://best-avtomaty-ru.com/o-proekte/",
+          "https://best-avtomaty-ru.com/soglashenie/",
           "https://best-avtomaty-ru.com/zashchita-dannyh/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://best-avtomaty-ru.com/o-proekte/",
+          "https://best-avtomaty-ru.com/soglashenie/"
+        ],
+        "previous_checked_at": "2026-12-21T17:25:08.098Z",
         "titles": {
           "https://best-avtomaty-ru.com/o-proekte/": "О нас: кто ведёт справочник и зачем он нужен",
           "https://best-avtomaty-ru.com/soglashenie/": "Условия использования сайта: пользовательское соглашение"
