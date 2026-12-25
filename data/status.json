@@ -22313,15 +22313,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:24.127Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:36.210Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://top-casino-ru.com/",
+          "https://top-casino-ru.com/vyvod-na-kartu/",
+          "https://top-casino-ru.com/popolnenie-sbp/",
+          "https://top-casino-ru.com/luchshie-kazino-na-dengi/",
+          "https://top-casino-ru.com/reyting-bez-pasporta/",
+          "https://top-casino-ru.com/svyaz/",
+          "https://top-casino-ru.com/kontrol-igry/",
+          "https://top-casino-ru.com/o-sajte/",
+          "https://top-casino-ru.com/pravila/",
+          "https://top-casino-ru.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
