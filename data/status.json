@@ -4961,7 +4961,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:14.023Z",
+        "checked_at": "2026-12-25T14:57:44.645Z",
         "pages": [
           "https://bonuscazhub.com/",
           "https://bonuscazhub.com/luchshie-avtomaty-na-dengi/",
@@ -4976,10 +4976,8 @@
         "missing": [
           "https://bonuscazhub.com/top-onlayn-kazino/"
         ],
-        "dropped": [
-          "https://bonuscazhub.com/top-onlayn-kazino/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:52.068Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://bonuscazhub.com/bezopasnaya-igra/": "Осознанная игра: лимиты, пауза и поддержка при зависимости",
           "https://bonuscazhub.com/": "Бонусы казино: как выбрать лучшее казино по условиям",
@@ -4989,8 +4987,7 @@
           "https://bonuscazhub.com/top-populyarnye-kazino/": "ТОП популярные казино 2026 — слоты и выбор по отзывам",
           "https://bonuscazhub.com/luchshee-na-realnye-dengi/": "Лучшее онлайн казино на реальные деньги: отзывы и без обмана",
           "https://bonuscazhub.com/obratnaya-svyaz/": "Контакты редакции Бонусов Казино — письмо и уточнения",
-          "https://bonuscazhub.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги — сайты для России и айфона",
-          "https://bonuscazhub.com/top-onlayn-kazino/": "Рейтинг новых онлайн казино — как читать список площадок"
+          "https://bonuscazhub.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы на деньги — сайты для России и айфона"
         }
       },
       "google": {
