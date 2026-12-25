@@ -17136,13 +17136,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:32.077Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:26.001Z",
+        "pages": [
           "https://bestcasino-rf.com/",
           "https://bestcasino-rf.com/igrovye-avtomaty/",
           "https://bestcasino-rf.com/kazino-s-vyvodom/",
@@ -17154,9 +17153,21 @@
           "https://bestcasino-rf.com/usloviya-ispolzovaniya/",
           "https://bestcasino-rf.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://bestcasino-rf.com/": "Рейтинг лучших казино: что проверить до депозита",
+          "https://bestcasino-rf.com/novye-kazino/": "Новое казино онлайн 2027 — российское для начинающих",
+          "https://bestcasino-rf.com/usloviya-ispolzovaniya/": "Условия использования сайта: правовые положения",
+          "https://bestcasino-rf.com/popolnenie-mts/": "Казино с пополнением с телефона мтс — с баланса",
+          "https://bestcasino-rf.com/politika-konfidencialnosti/": "Политика конфиденциальности: как защищены данные",
+          "https://bestcasino-rf.com/igrovye-avtomaty/": "Игровые автоматы онлайн: самые популярные и честные",
+          "https://bestcasino-rf.com/kazino-s-vyvodom/": "Казино с выводом денег сразу — без документов и взноса",
+          "https://bestcasino-rf.com/kontakty/": "Контакты: служба поддержки читателей BEST Casino РФ",
+          "https://bestcasino-rf.com/bezopasnaya-igra/": "Ответственная игра — лимиты, самоисключение и помощь",
+          "https://bestcasino-rf.com/o-nas/": "О нас: независимый обзорный ресурс и его задачи"
+        }
       },
       "google": {
         "indexed": null,
