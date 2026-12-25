@@ -23474,15 +23474,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:36.683Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:53.157Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-vyvod.com/",
+          "https://avtomaty-vyvod.com/top-kazino-rossii/",
+          "https://avtomaty-vyvod.com/kazino-na-dengi/",
+          "https://avtomaty-vyvod.com/bez-pasporta/",
+          "https://avtomaty-vyvod.com/popolnenie-s-telefona/",
+          "https://avtomaty-vyvod.com/napisat-nam/",
+          "https://avtomaty-vyvod.com/kontrol-igry/",
+          "https://avtomaty-vyvod.com/o-kompanii/",
+          "https://avtomaty-vyvod.com/usloviya-ispolzovaniya/",
+          "https://avtomaty-vyvod.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
