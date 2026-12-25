@@ -820,36 +820,40 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 5,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:08.811Z",
+        "checked_at": "2026-12-25T14:15:19.944Z",
         "pages": [
           "https://freshcaz.com/",
-          "https://freshcaz.com/po-vyplatam/",
           "https://freshcaz.com/popolnenie-sber/",
-          "https://freshcaz.com/horoshaya-otdacha/",
           "https://freshcaz.com/kontakty/",
-          "https://freshcaz.com/redakciya/",
           "https://freshcaz.com/soglashenie/",
           "https://freshcaz.com/zashchita-dannyh/"
         ],
         "missing": [
+          "https://freshcaz.com/po-vyplatam/",
+          "https://freshcaz.com/horoshaya-otdacha/",
           "https://freshcaz.com/avtomaty-top-10/",
-          "https://freshcaz.com/otvetstvennaya-igra/"
+          "https://freshcaz.com/otvetstvennaya-igra/",
+          "https://freshcaz.com/redakciya/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://freshcaz.com/po-vyplatam/",
+          "https://freshcaz.com/horoshaya-otdacha/",
+          "https://freshcaz.com/redakciya/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:08.811Z",
         "titles": {
           "https://freshcaz.com/": "Новые казино 2026 — онлайн на деньги, ТОП и рейтинг",
-          "https://freshcaz.com/po-vyplatam/": "ТОП онлайн казино на реальные деньги по выплатам и отзывам",
           "https://freshcaz.com/kontakty/": "Как связаться с редакцией Новые Казино — контакты",
           "https://freshcaz.com/zashchita-dannyh/": "Защита данных на сайте Новые Казино — как мы их храним",
-          "https://freshcaz.com/redakciya/": "Редакция Новые Казино — кто готовит обзоры и подборки",
           "https://freshcaz.com/soglashenie/": "Пользовательское соглашение — правила работы с материалами",
           "https://freshcaz.com/popolnenie-sber/": "Казино, где можно пополнить баланс через Сбер картой или СБП",
-          "https://freshcaz.com/horoshaya-otdacha/": "Игровые автоматы с хорошей отдачей — высокий процент и ТОП"
+          "https://freshcaz.com/po-vyplatam/": "ТОП онлайн казино на реальные деньги по выплатам и отзывам",
+          "https://freshcaz.com/horoshaya-otdacha/": "Игровые автоматы с хорошей отдачей — высокий процент и ТОП",
+          "https://freshcaz.com/redakciya/": "Редакция Новые Казино — кто готовит обзоры и подборки"
         }
       },
       "google": {
