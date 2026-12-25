@@ -3017,7 +3017,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:49.720Z",
+        "checked_at": "2026-12-25T14:57:22.545Z",
         "pages": [
           "https://popcasinoru.com/",
           "https://popcasinoru.com/top-onlayn-kazino/",
@@ -3032,10 +3032,8 @@
         "missing": [
           "https://popcasinoru.com/bez-pasporta/"
         ],
-        "dropped": [
-          "https://popcasinoru.com/bez-pasporta/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:32.587Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://popcasinoru.com/privacy/": "Политика конфиденциальности: какие данные получает сайт",
           "https://popcasinoru.com/polzovatelskoe-soglashenie/": "Условия пользования сайтом: правила работы с обзорами",
@@ -3045,8 +3043,7 @@
           "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и отзывы",
           "https://popcasinoru.com/top-onlayn-kazino/": "ТОП лучших казино на деньги — рейтинг для новичков, ТОП 10",
           "https://popcasinoru.com/sloty-onlayn-na-dengi/": "Слоты онлайн на деньги: честные автоматы, вывод на карту",
-          "https://popcasinoru.com/bezopasnaya-igra/": "Игра в меру: личные лимиты, паузы и самоисключение",
-          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, отзывы и риски"
+          "https://popcasinoru.com/bezopasnaya-igra/": "Игра в меру: личные лимиты, паузы и самоисключение"
         }
       },
       "google": {
