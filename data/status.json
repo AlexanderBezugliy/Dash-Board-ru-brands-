@@ -19096,13 +19096,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:51.315Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:53.321Z",
+        "pages": [
           "https://casinomindep.com/",
           "https://casinomindep.com/sloty-na-realnye-dengi/",
           "https://casinomindep.com/top-kazino-na-dengi/",
@@ -19114,9 +19113,21 @@
           "https://casinomindep.com/usloviya/",
           "https://casinomindep.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://casinomindep.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение, помощь",
+          "https://casinomindep.com/s-litsenziey/": "Казино с лицензией: честные площадки с выводом",
+          "https://casinomindep.com/top-kazino-na-dengi/": "ТОП казино на деньги: лучших казино для игры в России",
+          "https://casinomindep.com/usloviya/": "Условия использования сайта: правовые положения",
+          "https://casinomindep.com/napisat-nam/": "Контакты редакции: поддержка и помощь читателям",
+          "https://casinomindep.com/sloty-na-realnye-dengi/": "Слоты на реальные деньги: играть онлайн на карту и айфон",
+          "https://casinomindep.com/novye-kazino/": "Рейтинг новых онлайн казино: что проверить до игры",
+          "https://casinomindep.com/o-nas/": "О нас: кто ведёт сайт и для чего он нужен",
+          "https://casinomindep.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и cookie",
+          "https://casinomindep.com/": "Казино с минимальным депозитом: лучшие онлайн с выводом"
+        }
       },
       "google": {
         "indexed": null,
