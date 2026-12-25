@@ -15736,15 +15736,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:18.352Z",
+        "checked_at": "2026-12-25T14:18:06.968Z",
         "pages": [
           "https://rucasinostop.com/",
           "https://rucasinostop.com/avtomaty-na-kartu/",
           "https://rucasinostop.com/top-nadezhnyh-kazino/",
+          "https://rucasinostop.com/na-android/",
           "https://rucasinostop.com/bez-verifikatsii/",
           "https://rucasinostop.com/obratnaya-svyaz/",
           "https://rucasinostop.com/zashchita-igroka/",
@@ -15752,20 +15753,19 @@
           "https://rucasinostop.com/usloviya-ispolzovaniya/",
           "https://rucasinostop.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://rucasinostop.com/na-android/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://rucasinostop.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
-          "https://rucasinostop.com/obratnaya-svyaz/": "Контакты редакции — служба поддержки и помощь читателям",
-          "https://rucasinostop.com/": "ТОП казино 2027: как выбрать площадку по рейтингу",
           "https://rucasinostop.com/usloviya-ispolzovaniya/": "Условия использования сайта — пользовательское соглашение",
-          "https://rucasinostop.com/bez-verifikatsii/": "Казино без верификации документов: лучшие казино на вывод",
-          "https://rucasinostop.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
-          "https://rucasinostop.com/avtomaty-na-kartu/": "Игровые автоматы на карту: быстрым выводом, Мир и Сбербанк",
           "https://rucasinostop.com/top-nadezhnyh-kazino/": "ТОП надежных казино: рейтинг и лучшие казино в ТОП-10",
+          "https://rucasinostop.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
+          "https://rucasinostop.com/na-android/": "Казино на андроид: скачать приложение и играть на деньги",
+          "https://rucasinostop.com/bez-verifikatsii/": "Казино без верификации документов: лучшие казино на вывод",
+          "https://rucasinostop.com/avtomaty-na-kartu/": "Игровые автоматы на карту: быстрым выводом, Мир и Сбербанк",
+          "https://rucasinostop.com/": "ТОП казино 2027: как выбрать площадку по рейтингу",
+          "https://rucasinostop.com/obratnaya-svyaz/": "Контакты редакции — служба поддержки и помощь читателям",
           "https://rucasinostop.com/o-nas/": "О нас: кто стоит за сайтом и для чего он создан"
         }
       },
