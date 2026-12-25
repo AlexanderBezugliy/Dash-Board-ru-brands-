@@ -13888,7 +13888,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:02.995Z",
+        "checked_at": "2026-12-25T14:17:46.088Z",
         "pages": [
           "https://nadezhnyecasino.com/",
           "https://nadezhnyecasino.com/reyting-kazino-na-dengi/",
@@ -13905,8 +13905,6 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://nadezhnyecasino.com/polzovatelskoe-soglashenie/": "Условия использования — пользовательское соглашение сайта",
-          "https://nadezhnyecasino.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям",
           "https://nadezhnyecasino.com/o-proekte/": "О нас — о сайте и компании независимого справочника",
           "https://nadezhnyecasino.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
           "https://nadezhnyecasino.com/": "Самые надежные казино по отзывам — какие выбрать в 2026",
@@ -13914,7 +13912,9 @@
           "https://nadezhnyecasino.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф без комиссии в России",
           "https://nadezhnyecasino.com/reyting-kazino-na-dengi/": "Рейтинг казино на деньги — для игры на мелкие ставки",
           "https://nadezhnyecasino.com/sloty-na-realnye-dengi/": "Слоты на реальные деньги онлайн — играть с выводом на карту",
-          "https://nadezhnyecasino.com/privacy/": "Политика конфиденциальности — защита данных и файлы cookie"
+          "https://nadezhnyecasino.com/polzovatelskoe-soglashenie/": "Условия использования — пользовательское соглашение сайта",
+          "https://nadezhnyecasino.com/privacy/": "Политика конфиденциальности — защита данных и файлы cookie",
+          "https://nadezhnyecasino.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям"
         }
       },
       "google": {
