@@ -23345,15 +23345,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:35.342Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:51.350Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-reiting.com/",
+          "https://avtomaty-reiting.com/kazino-spisok-2027/",
+          "https://avtomaty-reiting.com/s-litsenziey/",
+          "https://avtomaty-reiting.com/vyvod-visa/",
+          "https://avtomaty-reiting.com/novye-kazino/",
+          "https://avtomaty-reiting.com/napisat-nam/",
+          "https://avtomaty-reiting.com/kontrol-igry/",
+          "https://avtomaty-reiting.com/redakciya/",
+          "https://avtomaty-reiting.com/usloviya/",
+          "https://avtomaty-reiting.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
