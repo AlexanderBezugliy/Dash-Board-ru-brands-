@@ -14830,7 +14830,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:18:03.566Z",
+        "checked_at": "2026-12-25T14:59:21.804Z",
         "pages": [
           "https://realcasinotop.com/",
           "https://realcasinotop.com/obratnaya-svyaz/",
@@ -14845,10 +14845,8 @@
           "https://realcasinotop.com/usloviya-ispolzovaniya/",
           "https://realcasinotop.com/politika-konfidencialnosti/"
         ],
-        "dropped": [
-          "https://realcasinotop.com/igra-bez-riska/"
-        ],
-        "previous_checked_at": "2026-12-24T22:52:14.214Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://realcasinotop.com/redakciya/": "О нас: что за сайт и чем компания полезна читателю",
           "https://realcasinotop.com/obratnaya-svyaz/": "Контакты: как связаться со службой поддержки редакции",
@@ -15168,8 +15166,7 @@
           "https://realcasinotop.com/reviews/we-tryed-to-fold-the-new-game-rasinoda-what-do-you-think-growtopia-casino": "WE TRYED TO FOLD THE NEW GAME RASINODA * what do you think? * - GROWTOPIA CASINO - RealCasinoTop",
           "https://realcasinotop.com/free-slots/changing-fate-40-kostenlos-spielen-novomatic-novoline": "Changing Fate 40 kostenlos spielen - Novomatic / Novoline - RealCasinoTop",
           "https://realcasinotop.com/casino-games/i-can-t-believe-it-paid-that-much-massive-winning-at-grand-falls-casino-w-sdguy1234": "💥💥💥 I CAN'T BELIEVE IT PAID THAT MUCH! 💥💥💥MASSIVE WINNING At Grand Falls Casino W/ SDGuy1234 - RealCasinoTop",
-          "https://realcasinotop.com/poker/": "404 - RealCasinoTop",
-          "https://realcasinotop.com/igra-bez-riska/": "Ответственная игра: самоисключение, лимиты и помощь игроку"
+          "https://realcasinotop.com/poker/": "404 - RealCasinoTop"
         }
       },
       "google": {
