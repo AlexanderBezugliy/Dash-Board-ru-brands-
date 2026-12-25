@@ -6759,15 +6759,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:08.789Z",
+        "checked_at": "2026-12-25T14:16:34.997Z",
         "pages": [
           "https://bestslotru.com/",
           "https://bestslotru.com/spisok-kazino-rossii/",
-          "https://bestslotru.com/reyting-luchshih-internet-kazino/",
           "https://bestslotru.com/luchshee-na-realnye-dengi/",
           "https://bestslotru.com/avtomaty-vyvod-vtb/",
           "https://bestslotru.com/svyaz/",
@@ -6776,19 +6775,23 @@
           "https://bestslotru.com/pravila/",
           "https://bestslotru.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://bestslotru.com/reyting-luchshih-internet-kazino/"
+        ],
+        "dropped": [
+          "https://bestslotru.com/reyting-luchshih-internet-kazino/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:08.789Z",
         "titles": {
           "https://bestslotru.com/avtomaty-vyvod-vtb/": "Игровые автоматы с выводом на втб — онлайн на карту",
-          "https://bestslotru.com/privacy/": "Приватность на сайте Лучшие Онлайн Слоты: работа с данными",
-          "https://bestslotru.com/o-kompanii/": "О справочнике Лучшие Онлайн Слоты: цели и подход к обзорам",
-          "https://bestslotru.com/luchshee-na-realnye-dengi/": "Лучшее казино на реальные деньги для новичков и мобильных",
-          "https://bestslotru.com/pravila/": "Правила использования сайта Лучшие Онлайн Слоты и материалов",
-          "https://bestslotru.com/otvetstvennaya-igra/": "Разумный подход к слотам: бюджет, паузы и где искать помощь",
-          "https://bestslotru.com/svyaz/": "Связь с редакцией Лучших Онлайн Слотов: письмо и вопросы",
-          "https://bestslotru.com/": "Казино слоты онлайн — ТОП слотов и игры 2026",
           "https://bestslotru.com/spisok-kazino-rossii/": "Список казино россии: что в него входит на самом деле",
+          "https://bestslotru.com/pravila/": "Правила использования сайта Лучшие Онлайн Слоты и материалов",
+          "https://bestslotru.com/svyaz/": "Связь с редакцией Лучших Онлайн Слотов: письмо и вопросы",
+          "https://bestslotru.com/o-kompanii/": "О справочнике Лучшие Онлайн Слоты: цели и подход к обзорам",
+          "https://bestslotru.com/": "Казино слоты онлайн — ТОП слотов и игры 2026",
+          "https://bestslotru.com/privacy/": "Приватность на сайте Лучшие Онлайн Слоты: работа с данными",
+          "https://bestslotru.com/otvetstvennaya-igra/": "Разумный подход к слотам: бюджет, паузы и где искать помощь",
+          "https://bestslotru.com/luchshee-na-realnye-dengi/": "Лучшее казино на реальные деньги для новичков и мобильных",
           "https://bestslotru.com/reyting-luchshih-internet-kazino/": "Рейтинг лучших интернет казино — ТОП 10 на 2026 год"
         }
       },
