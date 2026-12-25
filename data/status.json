@@ -21144,15 +21144,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:14.580Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:20.503Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://rucasino2027.com/",
+          "https://rucasino2027.com/vyvod-na-kartu/",
+          "https://rucasino2027.com/igrat-na-realnye-dengi/",
+          "https://rucasino2027.com/novye-kazino/",
+          "https://rucasino2027.com/bez-pasporta/",
+          "https://rucasino2027.com/kontakty/",
+          "https://rucasino2027.com/zashchita-igroka/",
+          "https://rucasino2027.com/o-nas/",
+          "https://rucasino2027.com/pravila/",
+          "https://rucasino2027.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
