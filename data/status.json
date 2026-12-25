@@ -23732,15 +23732,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:39.338Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:56.527Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://nakartu-casino.com/",
+          "https://nakartu-casino.com/depozit-100/",
+          "https://nakartu-casino.com/reyting-kazino/",
+          "https://nakartu-casino.com/mobilnoe-kazino/",
+          "https://nakartu-casino.com/kripto-kazino/",
+          "https://nakartu-casino.com/napisat-nam/",
+          "https://nakartu-casino.com/kontrol-igry/",
+          "https://nakartu-casino.com/redakciya/",
+          "https://nakartu-casino.com/usloviya-ispolzovaniya/",
+          "https://nakartu-casino.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
