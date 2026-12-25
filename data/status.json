@@ -16576,13 +16576,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:26.470Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:18.655Z",
+        "pages": [
           "https://top10-kazino.com/",
           "https://top10-kazino.com/momentalnyy-vyvod/",
           "https://top10-kazino.com/novye-kazino-2027/",
@@ -16594,9 +16593,21 @@
           "https://top10-kazino.com/polzovatelskoe-soglashenie/",
           "https://top10-kazino.com/privacy/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://top10-kazino.com/polzovatelskoe-soglashenie/": "Условия использования: пользовательское соглашение",
+          "https://top10-kazino.com/o-nas/": "О нас: чем занимается сайт и кто его ведёт",
+          "https://top10-kazino.com/mobilnoe-kazino/": "Мобильные казино 2027: приложения и честные сайты",
+          "https://top10-kazino.com/pomoshch/": "Контакты редакции и служба поддержки читателей",
+          "https://top10-kazino.com/privacy/": "Политика конфиденциальности: защита данных и cookie",
+          "https://top10-kazino.com/novye-kazino-2027/": "Новые казино 2027 — обзор молодых площадок",
+          "https://top10-kazino.com/popolnenie-tinkoff/": "Пополнение казино через тинькофф: где и как без обмана",
+          "https://top10-kazino.com/momentalnyy-vyvod/": "Игровые автоматы с моментальным выводом денег без обмана",
+          "https://top10-kazino.com/otvetstvennaya-igra/": "Ответственная игра: лимиты и самоисключение",
+          "https://top10-kazino.com/": "ТОП 10 казино: лучшие казино и сайты со слотами 2027"
+        }
       },
       "google": {
         "indexed": null,
