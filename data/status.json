@@ -7810,7 +7810,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:47.733Z",
+        "checked_at": "2026-12-25T14:58:13.669Z",
         "pages": [
           "https://fugucasino-pro.com/",
           "https://fugucasino-pro.com/vhod/",
@@ -7829,12 +7829,8 @@
           "https://fugucasino-pro.com/aktualnoe-zerkalo/",
           "https://fugucasino-pro.com/podderzhka/"
         ],
-        "dropped": [
-          "https://fugucasino-pro.com/registraciya/",
-          "https://fugucasino-pro.com/aktualnoe-zerkalo/",
-          "https://fugucasino-pro.com/podderzhka/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:18.720Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://fugucasino-pro.com/pravila/": "Правила использования сайта Fugu Casino и условия ",
           "https://fugucasino-pro.com/faq/": "Fugu Casino: отзывы игроков и ответы на частые вопросы  ",
@@ -7846,10 +7842,7 @@
           "https://fugucasino-pro.com/privacy/": "Политика конфиденциальности на сайте Fugu Casino: данные ",
           "https://fugucasino-pro.com/promo/": "Fugu Casino — бонусы и промокод для новых и постоянных игроков  ",
           "https://fugucasino-pro.com/": "Fugu Casino: официальный сайт онлайн-казино, рабочее зеркало 2027  ",
-          "https://fugucasino-pro.com/o-sajte/": "О сайте Fugu Casino: кто мы и что здесь найти ",
-          "https://fugucasino-pro.com/registraciya/": "Fugu Casino: регистрация нового аккаунта за пару минут  ",
-          "https://fugucasino-pro.com/aktualnoe-zerkalo/": "Fugu Casino: актуальное зеркало на сегодня — рабочий сайт  ",
-          "https://fugucasino-pro.com/podderzhka/": "Связь с поддержкой Fugu Casino: чат и почта "
+          "https://fugucasino-pro.com/o-sajte/": "О сайте Fugu Casino: кто мы и что здесь найти "
         }
       },
       "google": {
