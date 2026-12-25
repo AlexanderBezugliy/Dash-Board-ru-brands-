@@ -7188,7 +7188,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:42.056Z",
+        "checked_at": "2026-12-25T14:58:08.599Z",
         "pages": [
           "https://iriscasino-pro.com/",
           "https://iriscasino-pro.com/registraciya/",
@@ -7207,11 +7207,8 @@
           "https://iriscasino-pro.com/lichnyj-kabinet/",
           "https://iriscasino-pro.com/polzovatelskoe-soglashenie/"
         ],
-        "dropped": [
-          "https://iriscasino-pro.com/lichnyj-kabinet/",
-          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:14.659Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://iriscasino-pro.com/voprosy-i-otvety/": "Iris Casino: отзывы игроков и ответы на частые вопросы  ",
           "https://iriscasino-pro.com/katalog-igr/": "Iris Casino: играть в слоты и live-игры онлайн  ",
@@ -7224,9 +7221,7 @@
           "https://iriscasino-pro.com/rabochee-zerkalo/": "Iris Casino: рабочее зеркало для входа без задержек  ",
           "https://iriscasino-pro.com/app/": "Iris Casino | мобильное приложение и версия для телефона  ",
           "https://iriscasino-pro.com/": "Iris Casino: официальный сайт онлайн-казино, бонус 2027  ",
-          "https://iriscasino-pro.com/vyvod/": "Iris Casino: быстрый вывод выигрыша на карту и крипто  ",
-          "https://iriscasino-pro.com/lichnyj-kabinet/": "Iris Casino: вход в личный кабинет за пару кликов  ",
-          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/": "Iris Casino | пользовательское соглашение: основные правила "
+          "https://iriscasino-pro.com/vyvod/": "Iris Casino: быстрый вывод выигрыша на карту и крипто  "
         }
       },
       "google": {
