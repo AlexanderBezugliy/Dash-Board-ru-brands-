@@ -7954,37 +7954,39 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 11,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:18.720Z",
+        "checked_at": "2026-12-25T14:16:47.733Z",
         "pages": [
           "https://fugucasino-pro.com/",
           "https://fugucasino-pro.com/vhod/",
-          "https://fugucasino-pro.com/registraciya/",
           "https://fugucasino-pro.com/promo/",
           "https://fugucasino-pro.com/skachat-apk/",
           "https://fugucasino-pro.com/katalog-igr/",
-          "https://fugucasino-pro.com/aktualnoe-zerkalo/",
           "https://fugucasino-pro.com/kak-vyvesti-dengi/",
           "https://fugucasino-pro.com/faq/",
-          "https://fugucasino-pro.com/podderzhka/",
           "https://fugucasino-pro.com/bezopasnaya-igra/",
           "https://fugucasino-pro.com/o-sajte/",
           "https://fugucasino-pro.com/pravila/",
           "https://fugucasino-pro.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://fugucasino-pro.com/registraciya/",
+          "https://fugucasino-pro.com/aktualnoe-zerkalo/",
+          "https://fugucasino-pro.com/podderzhka/"
+        ],
+        "dropped": [
+          "https://fugucasino-pro.com/registraciya/",
+          "https://fugucasino-pro.com/aktualnoe-zerkalo/",
+          "https://fugucasino-pro.com/podderzhka/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:18.720Z",
         "titles": {
-          "https://fugucasino-pro.com/registraciya/": "Fugu Casino: регистрация нового аккаунта за пару минут  ",
-          "https://fugucasino-pro.com/podderzhka/": "Связь с поддержкой Fugu Casino: чат и почта ",
           "https://fugucasino-pro.com/pravila/": "Правила использования сайта Fugu Casino и условия ",
           "https://fugucasino-pro.com/faq/": "Fugu Casino: отзывы игроков и ответы на частые вопросы  ",
           "https://fugucasino-pro.com/vhod/": "Fugu Casino: вход на официальный сайт, войти в аккаунт  ",
-          "https://fugucasino-pro.com/aktualnoe-zerkalo/": "Fugu Casino: актуальное зеркало на сегодня — рабочий сайт  ",
           "https://fugucasino-pro.com/skachat-apk/": "Fugu Casino: скачать приложение на Android с официального сайта  ",
           "https://fugucasino-pro.com/bezopasnaya-igra/": "Fugu Casino и ответственная игра: лимиты и самоконтроль ",
           "https://fugucasino-pro.com/kak-vyvesti-dengi/": "Fugu Casino — быстрый вывод выигрыша на карту и крипто-кошелёк  ",
@@ -7992,7 +7994,10 @@
           "https://fugucasino-pro.com/privacy/": "Политика конфиденциальности на сайте Fugu Casino: данные ",
           "https://fugucasino-pro.com/promo/": "Fugu Casino — бонусы и промокод для новых и постоянных игроков  ",
           "https://fugucasino-pro.com/": "Fugu Casino: официальный сайт онлайн-казино, рабочее зеркало 2027  ",
-          "https://fugucasino-pro.com/o-sajte/": "О сайте Fugu Casino: кто мы и что здесь найти "
+          "https://fugucasino-pro.com/o-sajte/": "О сайте Fugu Casino: кто мы и что здесь найти ",
+          "https://fugucasino-pro.com/registraciya/": "Fugu Casino: регистрация нового аккаунта за пару минут  ",
+          "https://fugucasino-pro.com/aktualnoe-zerkalo/": "Fugu Casino: актуальное зеркало на сегодня — рабочий сайт  ",
+          "https://fugucasino-pro.com/podderzhka/": "Связь с поддержкой Fugu Casino: чат и почта "
         }
       },
       "google": {
