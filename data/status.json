@@ -16856,13 +16856,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:29.199Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:22.197Z",
+        "pages": [
           "https://top10caz-ru.com/",
           "https://top10caz-ru.com/avtomaty-igrat/",
           "https://top10caz-ru.com/oplata-megafon/",
@@ -16874,9 +16873,21 @@
           "https://top10caz-ru.com/pravila/",
           "https://top10caz-ru.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://top10caz-ru.com/o-kompanii/": "О нас: кто ведёт справочник и зачем он нужен",
+          "https://top10caz-ru.com/pravila/": "Условия использования сайта: правовые положения",
+          "https://top10caz-ru.com/": "ТОП 10 казино: лучшие сайты 2027 для игры в слоты",
+          "https://top10caz-ru.com/oplata-megafon/": "Игровые автоматы: оплата с Мегафон без ошибок",
+          "https://top10caz-ru.com/novye-kazino/": "Новые казино онлайн: лицензия и отдача на рубли",
+          "https://top10caz-ru.com/depozit-100/": "Казино с минимальным депозитом 100 рублей: что учесть",
+          "https://top10caz-ru.com/igra-bez-riska/": "Ответственная игра: лимиты и самоисключение",
+          "https://top10caz-ru.com/avtomaty-igrat/": "Игровые автоматы играть онлайн: новые слоты сейчас",
+          "https://top10caz-ru.com/pomoshch/": "Контакты редакции: поддержка и помощь читателям",
+          "https://top10caz-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie"
+        }
       },
       "google": {
         "indexed": null,
