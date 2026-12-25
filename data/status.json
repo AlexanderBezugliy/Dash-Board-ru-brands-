@@ -14583,13 +14583,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:10.109Z",
+        "checked_at": "2026-12-25T14:17:55.513Z",
         "pages": [
           "https://top-rtp.com/",
+          "https://top-rtp.com/depozit-ot-100/",
           "https://top-rtp.com/top-litsenzionnyh-kazino/",
           "https://top-rtp.com/novoe-kazino/",
           "https://top-rtp.com/napisat-nam/",
@@ -14599,8 +14600,7 @@
           "https://top-rtp.com/obrabotka-dannyh/"
         ],
         "missing": [
-          "https://top-rtp.com/top-2027/",
-          "https://top-rtp.com/depozit-ot-100/"
+          "https://top-rtp.com/top-2027/"
         ],
         "dropped": [],
         "previous_checked_at": null,
@@ -14608,6 +14608,7 @@
           "https://top-rtp.com/o-proekte/": "О нас — кто ведёт сайт и зачем он нужен",
           "https://top-rtp.com/": "Какие казино дают выиграть онлайн: на что смотреть в 2026",
           "https://top-rtp.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям",
+          "https://top-rtp.com/depozit-ot-100/": "Игровые автоматы от 100 рублей на деньги — играть онлайн",
           "https://top-rtp.com/zashchita-igroka/": "Ответственная игра — лимиты, самоисключение и помощь",
           "https://top-rtp.com/top-litsenzionnyh-kazino/": "ТОП лицензионных казино 2026 — ТОП-10 с лицензией",
           "https://top-rtp.com/obrabotka-dannyh/": "Политика конфиденциальности — защита данных и cookie",
