@@ -21732,7 +21732,7 @@
         "total": 10,
         "home": false,
         "error": null,
-        "checked_at": "2026-12-25T14:19:31.040Z",
+        "checked_at": "2026-12-25T15:00:38.061Z",
         "pages": [],
         "missing": [
           "https://avtomaty-russia.com/",
@@ -21746,13 +21746,9 @@
           "https://avtomaty-russia.com/polzovatelskoe-soglashenie/",
           "https://avtomaty-russia.com/konfidencialnost/"
         ],
-        "dropped": [
-          "https://avtomaty-russia.com/o-proekte/"
-        ],
-        "previous_checked_at": "2026-12-22T11:46:20.919Z",
-        "titles": {
-          "https://avtomaty-russia.com/o-proekte/": "О нас — независимый справочник по игровым автоматам"
-        }
+        "dropped": [],
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
