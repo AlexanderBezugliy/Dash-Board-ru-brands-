@@ -20216,13 +20216,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:53:02.774Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:19:07.755Z",
+        "pages": [
           "https://topavtomaty.com/",
           "https://topavtomaty.com/depozit-100/",
           "https://topavtomaty.com/reyting-kazino-onlayn-2027/",
@@ -20234,9 +20233,21 @@
           "https://topavtomaty.com/polzovatelskoe-soglashenie/",
           "https://topavtomaty.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://topavtomaty.com/bez-pasporta/": "Казино без верификации паспорта: отзывы и без обмана",
+          "https://topavtomaty.com/obrabotka-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://topavtomaty.com/reyting-kazino-onlayn-2027/": "Рейтинг казино 2027 для новичков: надежные и российские",
+          "https://topavtomaty.com/obratnaya-svyaz/": "Контакты: служба поддержки и помощь читателям",
+          "https://topavtomaty.com/o-nas/": "О нас — что за справочник и для кого он на сайте",
+          "https://topavtomaty.com/depozit-100/": "Казино, где можно пополнить от 100 рублей, онлайн",
+          "https://topavtomaty.com/bezopasnaya-igra/": "Ответственная игра — лимиты, самоисключение, помощь",
+          "https://topavtomaty.com/luchshie-kazino-na-dengi/": "Лучшие казино на деньги — ТОП 10 честных площадок",
+          "https://topavtomaty.com/polzovatelskoe-soglashenie/": "Условия использования: правовые положения и соглашение",
+          "https://topavtomaty.com/": "Игровые автоматы с моментальным выводом денег: сайты"
+        }
       },
       "google": {
         "indexed": null,
