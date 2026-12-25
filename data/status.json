@@ -16996,13 +16996,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:30.638Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:24.058Z",
+        "pages": [
           "https://luchshie-cazino.com/",
           "https://luchshie-cazino.com/luchshie-sloty/",
           "https://luchshie-cazino.com/kripto-kazino/",
@@ -17014,9 +17013,21 @@
           "https://luchshie-cazino.com/soglashenie/",
           "https://luchshie-cazino.com/konfidencialnost/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://luchshie-cazino.com/luchshie-sloty/": "Лучшие онлайн слоты на рубли в России — 2027",
+          "https://luchshie-cazino.com/kripto-kazino/": "Крипто казино: лучшие площадки с бонусом и фриспинами",
+          "https://luchshie-cazino.com/ruletka/": "Казино рулетка на рубли с минимальным депозитом через СБП",
+          "https://luchshie-cazino.com/o-kompanii/": "О нас: для кого создан справочник и как он устроен",
+          "https://luchshie-cazino.com/luchshee-na-telefon/": "Лучшее казино на телефон для Android — 2027",
+          "https://luchshie-cazino.com/zashchita-igroka/": "Ответственная игра: личные лимиты и помощь игроку",
+          "https://luchshie-cazino.com/soglashenie/": "Условия использования сайта и пользовательское соглашение",
+          "https://luchshie-cazino.com/": "Рейтинг лучших казино: как сравнивать площадки в 2027",
+          "https://luchshie-cazino.com/konfidencialnost/": "Политика конфиденциальности, данные и файлы cookie",
+          "https://luchshie-cazino.com/obratnaya-svyaz/": "Контакты: связь с редакцией и вопросы по материалам"
+        }
       },
       "google": {
         "indexed": null,
