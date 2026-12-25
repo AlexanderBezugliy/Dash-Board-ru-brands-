@@ -23861,15 +23861,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:40.685Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:58.352Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://nakartucasino.com/",
+          "https://nakartucasino.com/chestnye-avtomaty/",
+          "https://nakartucasino.com/spisok-luchshih/",
+          "https://nakartucasino.com/novye-kazino-2027/",
+          "https://nakartucasino.com/popolnenie-mts/",
+          "https://nakartucasino.com/kontakty/",
+          "https://nakartucasino.com/igra-bez-riska/",
+          "https://nakartucasino.com/o-sajte/",
+          "https://nakartucasino.com/pravila/",
+          "https://nakartucasino.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
