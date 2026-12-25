@@ -5380,7 +5380,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:19.174Z",
+        "checked_at": "2026-12-25T14:57:49.022Z",
         "pages": [
           "https://topcazrank.com/",
           "https://topcazrank.com/layv-kazino/",
@@ -5395,10 +5395,8 @@
           "https://topcazrank.com/luchshie-russkie-kazino-onlayn/",
           "https://topcazrank.com/vyvod-ot-100-rubley/"
         ],
-        "dropped": [
-          "https://topcazrank.com/luchshie-russkie-kazino-onlayn/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:56.210Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://topcazrank.com/napisat-nam/": "Связь с редакцией: вопрос, уточнение или замечание к обзору",
           "https://topcazrank.com/zashchita-dannyh/": "Политика конфиденциальности: как сайт работает с данными",
@@ -5407,8 +5405,7 @@
           "https://topcazrank.com/usloviya-ispolzovaniya/": "Условия использования сайта: права и ограничения читателей",
           "https://topcazrank.com/o-nas/": "О справочнике: кто готовит обзоры популярных онлайн площадок",
           "https://topcazrank.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и где найти помощь",
-          "https://topcazrank.com/": "Самые популярные онлайн казино: игры на рубли и на деньги",
-          "https://topcazrank.com/luchshie-russkie-kazino-onlayn/": "Лучшие русские казино онлайн — рейтинг русскоязычных площадок"
+          "https://topcazrank.com/": "Самые популярные онлайн казино: игры на рубли и на деньги"
         }
       },
       "google": {
