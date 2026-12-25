@@ -18676,15 +18676,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:47.338Z",
+        "checked_at": "2026-12-25T14:18:47.463Z",
         "pages": [
-          "https://nadengitop.com/o-kompanii/"
-        ],
-        "missing": [
           "https://nadengitop.com/",
           "https://nadengitop.com/luchshie-sloty/",
           "https://nadengitop.com/reyting-luchshih/",
@@ -18692,13 +18689,24 @@
           "https://nadengitop.com/bonus-kazino/",
           "https://nadengitop.com/obratnaya-svyaz/",
           "https://nadengitop.com/zashchita-igroka/",
+          "https://nadengitop.com/o-kompanii/",
           "https://nadengitop.com/polzovatelskoe-soglashenie/",
           "https://nadengitop.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://nadengitop.com/o-kompanii/": "О нас: чем занимается независимый обзорный ресурс"
+          "https://nadengitop.com/polzovatelskoe-soglashenie/": "Условия использования сайта: правовые положения",
+          "https://nadengitop.com/": "Казино на реальные деньги с выводом на карту и СБП",
+          "https://nadengitop.com/o-kompanii/": "О нас: чем занимается независимый обзорный ресурс",
+          "https://nadengitop.com/reyting-luchshih/": "Рейтинг лучших казино: лицензия, выплаты и бонусы",
+          "https://nadengitop.com/luchshee-na-telefon/": "Лучшие мобильные казино для игры на телефоне",
+          "https://nadengitop.com/obratnaya-svyaz/": "Контакты: как написать редакции и получить помощь",
+          "https://nadengitop.com/bonus-kazino/": "ТОП бонусы казино 2027 для игроков из России",
+          "https://nadengitop.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://nadengitop.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение, помощь игроку",
+          "https://nadengitop.com/luchshie-sloty/": "ТОП лучших слотов: RTP, волатильность и хиты провайдеров"
         }
       },
       "google": {
