@@ -1388,16 +1388,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:14.886Z",
+        "checked_at": "2026-12-25T14:15:27.218Z",
         "pages": [
           "https://surecaz.com/",
           "https://surecaz.com/vyvod-na-mir/",
-          "https://surecaz.com/na-rubli/",
-          "https://surecaz.com/popolnenie-sms/",
           "https://surecaz.com/bez-veydzhera/",
           "https://surecaz.com/pomoshch/",
           "https://surecaz.com/kontrol-igry/",
@@ -1405,20 +1403,26 @@
           "https://surecaz.com/usloviya/",
           "https://surecaz.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://surecaz.com/na-rubli/",
+          "https://surecaz.com/popolnenie-sms/"
+        ],
+        "dropped": [
+          "https://surecaz.com/na-rubli/",
+          "https://surecaz.com/popolnenie-sms/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:14.886Z",
         "titles": {
           "https://surecaz.com/vyvod-na-mir/": "Казино с выводом денег на карту мир — лучшие казино",
           "https://surecaz.com/usloviya/": "Правила сайта Надежные Казино — условия для читателей",
           "https://surecaz.com/konfidencialnost/": "Конфиденциальность на Надежные Казино — работа с данными",
           "https://surecaz.com/pomoshch/": "Связаться с Надежные Казино — контакты и обратная связь",
-          "https://surecaz.com/popolnenie-sms/": "Интернет казино: пополнить по смс — оплата и отзывы",
           "https://surecaz.com/o-sajte/": "О сайте Надежные Казино — что это за справочник",
           "https://surecaz.com/kontrol-igry/": "Игра под контролем — лимиты, паузы и поддержка",
           "https://surecaz.com/bez-veydzhera/": "Казино с бонусами без вейджера — рейтинг без отыгрыша",
+          "https://surecaz.com/": "Надежные казино 2026: самые надежные онлайн казино в топе",
           "https://surecaz.com/na-rubli/": "Рейтинг онлайн казино на рубли — честные площадки в топе",
-          "https://surecaz.com/": "Надежные казино 2026: самые надежные онлайн казино в топе"
+          "https://surecaz.com/popolnenie-sms/": "Интернет казино: пополнить по смс — оплата и отзывы"
         }
       },
       "google": {
