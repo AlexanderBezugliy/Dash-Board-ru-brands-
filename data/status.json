@@ -19936,31 +19936,37 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 3,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:59.894Z",
+        "checked_at": "2026-12-25T14:19:04.119Z",
         "pages": [
-          "https://casino-rf.com/o-sajte/",
-          "https://casino-rf.com/usloviya-ispolzovaniya/",
-          "https://casino-rf.com/zashchita-dannyh/"
-        ],
-        "missing": [
           "https://casino-rf.com/",
           "https://casino-rf.com/igrovye-avtomaty-igrat-na-dengi/",
           "https://casino-rf.com/bystryy-vyvod/",
           "https://casino-rf.com/novye-kazino/",
           "https://casino-rf.com/kazino-onlayn-na-dengi-2027/",
           "https://casino-rf.com/napisat-nam/",
-          "https://casino-rf.com/kontrol-igry/"
+          "https://casino-rf.com/kontrol-igry/",
+          "https://casino-rf.com/o-sajte/",
+          "https://casino-rf.com/usloviya-ispolzovaniya/",
+          "https://casino-rf.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://casino-rf.com/usloviya-ispolzovaniya/": "Условия использования сайта и правовые положения",
+          "https://casino-rf.com/o-sajte/": "О нас: чем занимается этот рейтинг интернет казино",
           "https://casino-rf.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
-          "https://casino-rf.com/o-sajte/": "О нас: чем занимается этот рейтинг интернет казино"
+          "https://casino-rf.com/usloviya-ispolzovaniya/": "Условия использования сайта и правовые положения",
+          "https://casino-rf.com/kontrol-igry/": "Ответственная игра: самоисключение, лимиты, помощь",
+          "https://casino-rf.com/bystryy-vyvod/": "Казино с быстрыми выплатами: надежные площадки",
+          "https://casino-rf.com/igrovye-avtomaty-igrat-na-dengi/": "Игровые автоматы играть на деньги: слоты на рубли",
+          "https://casino-rf.com/napisat-nam/": "Контакты рейтинга: как написать редакции и в поддержку",
+          "https://casino-rf.com/": "Рейтинг интернет казино России с оплатой в рублях",
+          "https://casino-rf.com/kazino-onlayn-na-dengi-2027/": "Казино на деньги 2027 — ТОП-10 официальных казино",
+          "https://casino-rf.com/novye-kazino/": "Новое казино 2027 года: что проверить до депозита"
         }
       },
       "google": {
