@@ -1771,7 +1771,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:33.113Z",
+        "checked_at": "2026-12-25T14:57:08.305Z",
         "pages": [
           "https://vyvodcasino.com/",
           "https://vyvodcasino.com/popolnenie-megafon/",
@@ -1786,11 +1786,8 @@
           "https://vyvodcasino.com/na-ayfon/",
           "https://vyvodcasino.com/kontrol-igry/"
         ],
-        "dropped": [
-          "https://vyvodcasino.com/na-ayfon/",
-          "https://vyvodcasino.com/kontrol-igry/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:19.145Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://vyvodcasino.com/": "Казино с выводом денег — ТОП онлайн-площадок 2026 года",
           "https://vyvodcasino.com/obratnaya-svyaz/": "Написать редакции ТОП Казино с Выводом — контакты",
@@ -1798,9 +1795,7 @@
           "https://vyvodcasino.com/popolnenie-megafon/": "Игровые автоматы с пополнением через мегафон с мобильного",
           "https://vyvodcasino.com/o-nas/": "О справочнике ТОП Казино с Выводом — кто и зачем пишет",
           "https://vyvodcasino.com/soglashenie/": "Правила пользования сайтом — условия для читателей",
-          "https://vyvodcasino.com/avtomaty-tinkoff/": "Игровые автоматы с выводом на тинькофф без комиссии",
-          "https://vyvodcasino.com/na-ayfon/": "Казино без верификации на айфон — с выводом денег",
-          "https://vyvodcasino.com/kontrol-igry/": "Ответственная игра: самоисключение, лимиты и поддержка"
+          "https://vyvodcasino.com/avtomaty-tinkoff/": "Игровые автоматы с выводом на тинькофф без комиссии"
         }
       },
       "google": {
