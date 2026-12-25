@@ -6195,14 +6195,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:03.220Z",
+        "checked_at": "2026-12-25T14:16:28.209Z",
         "pages": [
           "https://avtomatytop.com/",
           "https://avtomatytop.com/luchshie-kazino-na-dengi/",
+          "https://avtomatytop.com/top-2026/",
           "https://avtomatytop.com/russkoe-kazino-onlayn/",
           "https://avtomatytop.com/top-onlayn-kazino/",
           "https://avtomatytop.com/kontakty/",
@@ -6211,21 +6212,20 @@
           "https://avtomatytop.com/usloviya/",
           "https://avtomatytop.com/obrabotka-dannyh/"
         ],
-        "missing": [
-          "https://avtomatytop.com/top-2026/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://avtomatytop.com/kontakty/": "Как написать редакции Автоматов без KYC: вопросы и правки",
-          "https://avtomatytop.com/": "Игровые автоматы с выводом без верификации документов",
-          "https://avtomatytop.com/obrabotka-dannyh/": "Какие данные собирает сайт и как их защищает: конфиденциальность",
           "https://avtomatytop.com/usloviya/": "Правила пользования сайтом Автоматы без KYC и материалами",
+          "https://avtomatytop.com/": "Игровые автоматы с выводом без верификации документов",
+          "https://avtomatytop.com/top-onlayn-kazino/": "ТОП рейтинг казино — слоты и бонус за пополнение счета",
+          "https://avtomatytop.com/top-2026/": "ТОП сайтов казино 2026 — мастерград и стратегиум",
+          "https://avtomatytop.com/russkoe-kazino-onlayn/": "Русское казино онлайн — лицензия и интернет казино для русских",
           "https://avtomatytop.com/o-nas/": "Справочник Автоматы без KYC: чем занимается редакция",
           "https://avtomatytop.com/zashchita-igroka/": "Игра под контролем: лимиты, самоисключение и поддержка",
-          "https://avtomatytop.com/top-onlayn-kazino/": "ТОП рейтинг казино — слоты и бонус за пополнение счета",
-          "https://avtomatytop.com/russkoe-kazino-onlayn/": "Русское казино онлайн — лицензия и интернет казино для русских",
-          "https://avtomatytop.com/luchshie-kazino-na-dengi/": "Лучшие онлайн казино на реальные деньги в 2026 году"
+          "https://avtomatytop.com/obrabotka-dannyh/": "Какие данные собирает сайт и как их защищает: конфиденциальность",
+          "https://avtomatytop.com/luchshie-kazino-na-dengi/": "Лучшие онлайн казино на реальные деньги — на что смотреть",
+          "https://avtomatytop.com/kontakty/": "Как написать редакции Автоматов без KYC: вопросы и правки"
         }
       },
       "google": {
