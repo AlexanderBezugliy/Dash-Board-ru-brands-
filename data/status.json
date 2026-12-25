@@ -24119,15 +24119,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:43.424Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:20:01.984Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://nakartukazino.com/",
+          "https://nakartukazino.com/igrovye-apparaty-na-dengi/",
+          "https://nakartukazino.com/top-5/",
+          "https://nakartukazino.com/depozit-100/",
+          "https://nakartukazino.com/kazino-igrat/",
+          "https://nakartukazino.com/kontakty/",
+          "https://nakartukazino.com/otvetstvennaya-igra/",
+          "https://nakartukazino.com/o-sajte/",
+          "https://nakartukazino.com/polzovatelskoe-soglashenie/",
+          "https://nakartukazino.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
