@@ -17836,15 +17836,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:38.864Z",
+        "checked_at": "2026-12-25T14:18:35.490Z",
         "pages": [
-          "https://vivod-casino.com/polzovatelskoe-soglashenie/"
-        ],
-        "missing": [
           "https://vivod-casino.com/",
           "https://vivod-casino.com/reyting-kazino/",
           "https://vivod-casino.com/avtomaty-za-registraciyu/",
@@ -17853,12 +17850,23 @@
           "https://vivod-casino.com/napisat-nam/",
           "https://vivod-casino.com/bezopasnaya-igra/",
           "https://vivod-casino.com/o-kompanii/",
+          "https://vivod-casino.com/polzovatelskoe-soglashenie/",
           "https://vivod-casino.com/privacy/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://vivod-casino.com/polzovatelskoe-soglashenie/": "Условия использования: правовые рамки и соглашение"
+          "https://vivod-casino.com/polzovatelskoe-soglashenie/": "Условия использования: правовые рамки и соглашение",
+          "https://vivod-casino.com/": "Казино с быстрым выводом средств: ТОП на 2027 год",
+          "https://vivod-casino.com/o-kompanii/": "О нас: кто ведёт сайт и чем он полезен читателям",
+          "https://vivod-casino.com/privacy/": "Политика конфиденциальности: защита данных и cookie",
+          "https://vivod-casino.com/bonus-za-registraciyu/": "Казино с бонусом за регистрацию — онлайн, 2027",
+          "https://vivod-casino.com/napisat-nam/": "Контакты редакции: поддержка и помощь читателям",
+          "https://vivod-casino.com/reyting-kazino/": "Рейтинг казино по выплатам: обзор и мнения игроков",
+          "https://vivod-casino.com/avtomaty-sberbank/": "Игровые автоматы сбербанк: вывод на карту в рублях",
+          "https://vivod-casino.com/avtomaty-za-registraciyu/": "Игровые автоматы на реальные деньги за регистрацию",
+          "https://vivod-casino.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение, помощь"
         }
       },
       "google": {
