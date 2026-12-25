@@ -9635,11 +9635,11 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 11,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:30.078Z",
+        "checked_at": "2026-12-25T14:17:01.778Z",
         "pages": [
           "https://vodkacasino-vip.com/",
           "https://vodkacasino-vip.com/app/",
@@ -9648,32 +9648,37 @@
           "https://vodkacasino-vip.com/kak-zaregistrirovatsya/",
           "https://vodkacasino-vip.com/promokody/",
           "https://vodkacasino-vip.com/zerkalo/",
-          "https://vodkacasino-vip.com/kak-vyvesti-dengi/",
           "https://vodkacasino-vip.com/faq/",
-          "https://vodkacasino-vip.com/svyaz/",
           "https://vodkacasino-vip.com/otvetstvennaya-igra/",
           "https://vodkacasino-vip.com/o-proekte/",
-          "https://vodkacasino-vip.com/usloviya/",
+          "https://vodkacasino-vip.com/usloviya/"
+        ],
+        "missing": [
+          "https://vodkacasino-vip.com/kak-vyvesti-dengi/",
+          "https://vodkacasino-vip.com/svyaz/",
           "https://vodkacasino-vip.com/politika-konfidencialnosti/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://vodkacasino-vip.com/kak-vyvesti-dengi/",
+          "https://vodkacasino-vip.com/svyaz/",
+          "https://vodkacasino-vip.com/politika-konfidencialnosti/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:30.078Z",
         "titles": {
           "https://vodkacasino-vip.com/": "Водка Казино: официальный сайт онлайн, бонус и слоты 2027  ",
           "https://vodkacasino-vip.com/igry/": "Vodka: играть в казино, игровые автоматы и слоты  ",
           "https://vodkacasino-vip.com/zerkalo/": "Vodka зеркало: рабочее на сегодня, официальный сайт казино  ",
-          "https://vodkacasino-vip.com/kak-vyvesti-dengi/": "Водка Казино: вывод денег на карту, СБП и криптокошелёк  ",
           "https://vodkacasino-vip.com/lichnyj-kabinet/": "Водка Казино: вход в личный кабинет на официальном сайте  ",
-          "https://vodkacasino-vip.com/politika-konfidencialnosti/": "Водка Казино — политика конфиденциальности и защита данных ",
           "https://vodkacasino-vip.com/o-proekte/": "Водка Казино — о проекте: кто мы и что предлагаем ",
           "https://vodkacasino-vip.com/promokody/": "Vodka бонус: промокод и депозитный бонус для слотов  ",
-          "https://vodkacasino-vip.com/svyaz/": "Водка Казино — связь со службой поддержки 24/7 ",
           "https://vodkacasino-vip.com/faq/": "Водка Казино: частые вопросы о бонусах, выводе и входе  ",
           "https://vodkacasino-vip.com/usloviya/": "Водка Казино: правила и условия использования сайта ",
           "https://vodkacasino-vip.com/otvetstvennaya-igra/": "Водка Казино: ответственная игра, лимиты и самоисключение ",
           "https://vodkacasino-vip.com/kak-zaregistrirovatsya/": "Водка Казино: регистрация на официальном сайте — старт за 1 минуту  ",
-          "https://vodkacasino-vip.com/app/": "Водка Казино — скачать приложение на телефон  "
+          "https://vodkacasino-vip.com/app/": "Водка Казино — скачать приложение на телефон  ",
+          "https://vodkacasino-vip.com/kak-vyvesti-dengi/": "Водка Казино: вывод денег на карту, СБП и криптокошелёк  ",
+          "https://vodkacasino-vip.com/svyaz/": "Водка Казино — связь со службой поддержки 24/7 ",
+          "https://vodkacasino-vip.com/politika-konfidencialnosti/": "Водка Казино — политика конфиденциальности и защита данных "
         }
       },
       "google": {
