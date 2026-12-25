@@ -10472,20 +10472,13 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 6,
+        "indexed": 14,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:35.480Z",
+        "checked_at": "2026-12-25T14:17:08.941Z",
         "pages": [
           "https://normcasino777.com/",
-          "https://normcasino777.com/kontakty/",
-          "https://normcasino777.com/igra-bez-riska/",
-          "https://normcasino777.com/o-proekte/",
-          "https://normcasino777.com/usloviya/",
-          "https://normcasino777.com/privacy/"
-        ],
-        "missing": [
           "https://normcasino777.com/prilozhenie/",
           "https://normcasino777.com/lichnyj-kabinet/",
           "https://normcasino777.com/promo/",
@@ -10493,17 +10486,31 @@
           "https://normcasino777.com/aktualnoe-zerkalo/",
           "https://normcasino777.com/depozit/",
           "https://normcasino777.com/metody-oplaty/",
-          "https://normcasino777.com/vyvod/"
+          "https://normcasino777.com/vyvod/",
+          "https://normcasino777.com/kontakty/",
+          "https://normcasino777.com/igra-bez-riska/",
+          "https://normcasino777.com/o-proekte/",
+          "https://normcasino777.com/usloviya/",
+          "https://normcasino777.com/privacy/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://normcasino777.com/usloviya/": "Условия использования Norm Casino: правила и ограничения ",
-          "https://normcasino777.com/": "Norm Casino: официальный сайт онлайн, рабочая ссылка 2027  ",
-          "https://normcasino777.com/igra-bez-riska/": "Игра без риска в Norm Casino: лимиты и самоконтроль ",
-          "https://normcasino777.com/kontakty/": "Связь с поддержкой Norm Casino — чат, почта, ответ за минуты ",
           "https://normcasino777.com/privacy/": "Политика конфиденциальности Norm Casino — защита данных ",
-          "https://normcasino777.com/o-proekte/": "О проекте Norm Casino — что мы предлагаем игрокам "
+          "https://normcasino777.com/o-proekte/": "О проекте Norm Casino — что мы предлагаем игрокам ",
+          "https://normcasino777.com/metody-oplaty/": "Norm Casino — оплата картой Сбербанка и другие методы  ",
+          "https://normcasino777.com/usloviya/": "Условия использования Norm Casino: правила и ограничения ",
+          "https://normcasino777.com/prilozhenie/": "Norm Casino — мобильная версия: скачать и играть с телефона  ",
+          "https://normcasino777.com/lichnyj-kabinet/": "Norm Casino: вход в личный кабинет, рабочая авторизация  ",
+          "https://normcasino777.com/igra-bez-riska/": "Игра без риска в Norm Casino: лимиты и самоконтроль ",
+          "https://normcasino777.com/promo/": "Norm Casino: бонусы и промокоды, турниры для игроков  ",
+          "https://normcasino777.com/kontakty/": "Связь с поддержкой Norm Casino — чат, почта, ответ за минуты ",
+          "https://normcasino777.com/depozit/": "Norm Casino: пополнение счёта, минимальный депозит  ",
+          "https://normcasino777.com/vyvod/": "Norm Casino: быстрый вывод денег на карту  ",
+          "https://normcasino777.com/sozdat-akkaunt/": "Norm Casino: регистрация аккаунта с промокодом  ",
+          "https://normcasino777.com/aktualnoe-zerkalo/": "Norm Casino — актуальное зеркало сайта на сегодня  ",
+          "https://normcasino777.com/": "Norm Casino: официальный сайт онлайн, рабочая ссылка 2027  "
         }
       },
       "google": {
