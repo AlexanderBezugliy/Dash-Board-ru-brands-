@@ -5659,7 +5659,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:22.916Z",
+        "checked_at": "2026-12-25T14:57:51.884Z",
         "pages": [
           "https://ruskaz.com/",
           "https://ruskaz.com/igrovye-apparaty-na-dengi/",
@@ -5674,11 +5674,8 @@
           "https://ruskaz.com/top-kazino-na-dengi/",
           "https://ruskaz.com/top-kazino-rossiya/"
         ],
-        "dropped": [
-          "https://ruskaz.com/top-kazino-na-dengi/",
-          "https://ruskaz.com/top-kazino-rossiya/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:58.857Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://ruskaz.com/privacy/": "Политика конфиденциальности ТОП Казино России: данные",
           "https://ruskaz.com/napisat-nam/": "Связаться с редакцией ТОП Казино России: вопросы и замечания",
@@ -5686,9 +5683,7 @@
           "https://ruskaz.com/soglashenie/": "Пользовательское соглашение сайта ТОП Казино России",
           "https://ruskaz.com/o-proekte/": "О справочнике ТОП Казино России: цели и принципы обзоров",
           "https://ruskaz.com/igrovye-apparaty-na-dengi/": "Игровые аппараты на деньги — лучшие онлайн от 10 рублей",
-          "https://ruskaz.com/": "ТОП казино россии на деньги: рейтинг площадок 2026",
-          "https://ruskaz.com/top-kazino-na-dengi/": "Интернет казино на деньги для телефона: как выбрать",
-          "https://ruskaz.com/top-kazino-rossiya/": "ТОП казино россия на сегодня: лицензированные площадки"
+          "https://ruskaz.com/": "ТОП казино россии на деньги: рейтинг площадок 2026"
         }
       },
       "google": {
