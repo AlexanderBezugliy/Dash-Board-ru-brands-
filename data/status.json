@@ -7045,30 +7045,35 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:11.398Z",
+        "checked_at": "2026-12-25T14:16:38.451Z",
         "pages": [
           "https://casinotop10ru.com/",
-          "https://casinotop10ru.com/otvetstvennaya-igra/"
-        ],
-        "missing": [
           "https://casinotop10ru.com/vyvod-bez-verifikatsii/",
           "https://casinotop10ru.com/reyting-saytov-kazino/",
-          "https://casinotop10ru.com/s-vyvodom/",
           "https://casinotop10ru.com/reyting-kazino-2026-goda/",
-          "https://casinotop10ru.com/obratnaya-svyaz/",
-          "https://casinotop10ru.com/o-proekte/",
+          "https://casinotop10ru.com/otvetstvennaya-igra/",
           "https://casinotop10ru.com/usloviya/",
           "https://casinotop10ru.com/konfidencialnost/"
+        ],
+        "missing": [
+          "https://casinotop10ru.com/s-vyvodom/",
+          "https://casinotop10ru.com/obratnaya-svyaz/",
+          "https://casinotop10ru.com/o-proekte/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://casinotop10ru.com/reyting-kazino-2026-goda/": "Рейтинг казино 2026 года: 20 казино онлайн",
+          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России — 2026",
+          "https://casinotop10ru.com/reyting-saytov-kazino/": "Рейтинг сайтов казино: мировых и сайтов слотов",
+          "https://casinotop10ru.com/vyvod-bez-verifikatsii/": "Казино без верификации документов при выводе на карту Сбербанка",
           "https://casinotop10ru.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, перерывы и где найти поддержку",
-          "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России — 2026"
+          "https://casinotop10ru.com/usloviya/": "Условия использования сайта: правила работы с обзорами и подборками",
+          "https://casinotop10ru.com/konfidencialnost/": "Политика конфиденциальности: какие данные посетителей получает сайт"
         }
       },
       "google": {
