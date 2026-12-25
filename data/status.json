@@ -15596,15 +15596,16 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:16.921Z",
+        "checked_at": "2026-12-25T14:18:04.988Z",
         "pages": [
           "https://kriptocasinotop.com/",
           "https://kriptocasinotop.com/reyting-onlayn-kazino-rossii/",
           "https://kriptocasinotop.com/na-realnye-dengi-na-kartu/",
+          "https://kriptocasinotop.com/depozit-100/",
           "https://kriptocasinotop.com/megafon/",
           "https://kriptocasinotop.com/napisat-nam/",
           "https://kriptocasinotop.com/igra-bez-riska/",
@@ -15612,21 +15613,20 @@
           "https://kriptocasinotop.com/usloviya-ispolzovaniya/",
           "https://kriptocasinotop.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://kriptocasinotop.com/depozit-100/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://kriptocasinotop.com/usloviya-ispolzovaniya/": "Условия использования: пользовательское соглашение и правовые нормы",
+          "https://kriptocasinotop.com/zashchita-dannyh/": "Политика конфиденциальности: файлы cookie и защита данных",
+          "https://kriptocasinotop.com/depozit-100/": "Казино с минимальным депозитом 100 рублей — руб",
+          "https://kriptocasinotop.com/o-nas/": "О нас: что это за сайт и чем он полезен компании читателей",
+          "https://kriptocasinotop.com/na-realnye-dengi-na-kartu/": "Игровые автоматы на реальные деньги на карту онлайн 2026",
+          "https://kriptocasinotop.com/": "Крипто казино с бонусом: промокод и фриспины 2026",
+          "https://kriptocasinotop.com/reyting-onlayn-kazino-rossii/": "Рейтинг казино россии: игровые автоматы в 2026 году",
           "https://kriptocasinotop.com/megafon/": "Казино пополнение с телефона мегафон без верификации",
           "https://kriptocasinotop.com/igra-bez-riska/": "Ответственная игра: самоисключение, лимиты и помощь игроку",
-          "https://kriptocasinotop.com/reyting-onlayn-kazino-rossii/": "Рейтинг казино россии: игровые автоматы в 2026 году",
-          "https://kriptocasinotop.com/zashchita-dannyh/": "Политика конфиденциальности: файлы cookie и защита данных",
-          "https://kriptocasinotop.com/o-nas/": "О нас: что это за сайт и чем он полезен компании читателей",
-          "https://kriptocasinotop.com/napisat-nam/": "Контакты: служба поддержки и помощь читателям",
-          "https://kriptocasinotop.com/": "Крипто казино с бонусом: промокод и фриспины 2026",
-          "https://kriptocasinotop.com/na-realnye-dengi-na-kartu/": "Игровые автоматы на реальные деньги на карту онлайн 2026"
+          "https://kriptocasinotop.com/usloviya-ispolzovaniya/": "Условия использования: пользовательское соглашение и правовые нормы",
+          "https://kriptocasinotop.com/napisat-nam/": "Контакты: служба поддержки и помощь читателям"
         }
       },
       "google": {
