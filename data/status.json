@@ -13744,13 +13744,14 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:01.530Z",
+        "checked_at": "2026-12-25T14:17:43.387Z",
         "pages": [
           "https://avtomatnadengi.com/",
+          "https://avtomatnadengi.com/reyting-luchshih-kazino/",
           "https://avtomatnadengi.com/momentalnyy-vyvod/",
           "https://avtomatnadengi.com/kazino-na-telefon/",
           "https://avtomatnadengi.com/reyting-chestnyh-kazino/",
@@ -13760,9 +13761,7 @@
           "https://avtomatnadengi.com/polzovatelskoe-soglashenie/",
           "https://avtomatnadengi.com/obrabotka-dannyh/"
         ],
-        "missing": [
-          "https://avtomatnadengi.com/reyting-luchshih-kazino/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
@@ -13770,6 +13769,7 @@
           "https://avtomatnadengi.com/polzovatelskoe-soglashenie/": "Условия использования: пользовательское соглашение сайта",
           "https://avtomatnadengi.com/kazino-na-telefon/": "Казино на телефон: онлайн-игра с баланса мобильного",
           "https://avtomatnadengi.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
+          "https://avtomatnadengi.com/reyting-luchshih-kazino/": "Рейтинг лучших казино — как сравнить площадки по критериям",
           "https://avtomatnadengi.com/reyting-chestnyh-kazino/": "Рейтинг честных казино России — ТОП площадок 2026",
           "https://avtomatnadengi.com/": "Игровые автоматы на реальные деньги: слоты на андроид и айфон",
           "https://avtomatnadengi.com/momentalnyy-vyvod/": "Казино с моментальным выводом денег на карту и через СБП",
