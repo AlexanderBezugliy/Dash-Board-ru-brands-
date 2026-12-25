@@ -20624,14 +20624,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 0,
         "total": 10,
         "home": false,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-21T17:36:49.491Z",
-        "pages": [
-          "https://caziknadengi.com/o-nas/"
-        ],
+        "error": null,
+        "checked_at": "2026-12-25T14:19:13.422Z",
+        "pages": [],
         "missing": [
           "https://caziknadengi.com/",
           "https://caziknadengi.com/horoshaya-otdacha/",
@@ -20640,11 +20638,14 @@
           "https://caziknadengi.com/bez-pasporta/",
           "https://caziknadengi.com/kontakty/",
           "https://caziknadengi.com/bezopasnaya-igra/",
+          "https://caziknadengi.com/o-nas/",
           "https://caziknadengi.com/pravila/",
           "https://caziknadengi.com/zashchita-dannyh/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://caziknadengi.com/o-nas/"
+        ],
+        "previous_checked_at": "2026-12-21T17:36:49.491Z",
         "titles": {
           "https://caziknadengi.com/o-nas/": "О нас: кто ведёт справочник и зачем он нужен"
         }
