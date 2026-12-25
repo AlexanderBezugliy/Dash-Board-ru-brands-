@@ -16296,13 +16296,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:23.843Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:14.727Z",
+        "pages": [
           "https://cazrank-rf.com/",
           "https://cazrank-rf.com/avtomaty-s-vyvodom/",
           "https://cazrank-rf.com/kazino-onlayn-na-dengi/",
@@ -16314,9 +16313,21 @@
           "https://cazrank-rf.com/usloviya-ispolzovaniya/",
           "https://cazrank-rf.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://cazrank-rf.com/kazino-onlayn-na-dengi/": "Казино онлайн на деньги в рублях — Россия, 2027",
+          "https://cazrank-rf.com/usloviya-ispolzovaniya/": "Условия использования сайта и правовые положения",
+          "https://cazrank-rf.com/igra-bez-riska/": "Ответственная игра: лимиты и самоисключение",
+          "https://cazrank-rf.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://cazrank-rf.com/svyaz/": "Контакты редакции — поддержка и помощь читателям",
+          "https://cazrank-rf.com/": "Рейтинг онлайн казино по отзывам игроков 2027",
+          "https://cazrank-rf.com/o-nas/": "О нас: кто ведёт ресурс и о чём этот сайт",
+          "https://cazrank-rf.com/novye-kazino/": "Новые казино для россиян: сайты со слотами и СБП",
+          "https://cazrank-rf.com/minimalnyy-depozit/": "Казино с минимальным депозитом — ТОП лицензионных",
+          "https://cazrank-rf.com/avtomaty-s-vyvodom/": "Игровые автоматы с выводом денег на карту и киви"
+        }
       },
       "google": {
         "indexed": null,
