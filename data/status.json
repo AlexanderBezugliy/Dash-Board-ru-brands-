@@ -18816,13 +18816,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:48.585Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:49.298Z",
+        "pages": [
           "https://ratingcasino-rf.com/",
           "https://ratingcasino-rf.com/luchshie-sloty/",
           "https://ratingcasino-rf.com/minimalnyy-depozit/",
@@ -18834,9 +18833,21 @@
           "https://ratingcasino-rf.com/usloviya/",
           "https://ratingcasino-rf.com/konfidencialnost/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://ratingcasino-rf.com/minimalnyy-depozit/": "ТОП казино с минимальным депозитом онлайн на деньги",
+          "https://ratingcasino-rf.com/populyarnye-kazino/": "Популярные казино для игроков: сайты на рубли и деньги",
+          "https://ratingcasino-rf.com/po-vyplatam/": "ТОП онлайн казино на реальные деньги по выплатам 2027",
+          "https://ratingcasino-rf.com/konfidencialnost/": "Политика конфиденциальности: защита данных и cookie",
+          "https://ratingcasino-rf.com/kontrol-igry/": "Ответственная игра: лимиты, самоисключение, поддержка",
+          "https://ratingcasino-rf.com/obratnaya-svyaz/": "Контакты: служба поддержки и помощь читателям сайта",
+          "https://ratingcasino-rf.com/usloviya/": "Условия использования: пользовательское соглашение сайта",
+          "https://ratingcasino-rf.com/redakciya/": "О нас: что за ресурс и чем полезен читателям сайта",
+          "https://ratingcasino-rf.com/luchshie-sloty/": "Слоты на деньги: популярные автоматы для игры с телефона",
+          "https://ratingcasino-rf.com/": "Рейтинг казино онлайн на деньги: проверенные и надёжные"
+        }
       },
       "google": {
         "indexed": null,
