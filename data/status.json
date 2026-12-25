@@ -2801,27 +2801,34 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 5,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:29.488Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:15:46.393Z",
+        "pages": [
           "https://avtomaty777ru.com/",
-          "https://avtomaty777ru.com/kazino-onlayn-na-dengi-2026/",
           "https://avtomaty777ru.com/top-onlayn-kazino/",
-          "https://avtomaty777ru.com/mobilnye-kazino/",
           "https://avtomaty777ru.com/luchshee-kazino-na-dengi/",
           "https://avtomaty777ru.com/pomoshch/",
+          "https://avtomaty777ru.com/o-nas/"
+        ],
+        "missing": [
+          "https://avtomaty777ru.com/kazino-onlayn-na-dengi-2026/",
+          "https://avtomaty777ru.com/mobilnye-kazino/",
           "https://avtomaty777ru.com/otvetstvennaya-igra/",
-          "https://avtomaty777ru.com/o-nas/",
           "https://avtomaty777ru.com/polzovatelskoe-soglashenie/",
           "https://avtomaty777ru.com/politika-konfidencialnosti/"
         ],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://avtomaty777ru.com/top-onlayn-kazino/": "ТОП лучших онлайн казино — ТОП 10 и как читать рейтинг",
+          "https://avtomaty777ru.com/luchshee-kazino-na-dengi/": "Лучшее казино на деньги — проверенные площадки для выигрыша",
+          "https://avtomaty777ru.com/o-nas/": "Что такое Автоматы 777 — справочник по слотам и казино",
+          "https://avtomaty777ru.com/pomoshch/": "Помощь и контакты — связь с редакцией Автоматов 777",
+          "https://avtomaty777ru.com/": "Игровые автоматы 777 для андроид — слоты на настоящие деньги"
+        }
       },
       "google": {
         "indexed": null,
