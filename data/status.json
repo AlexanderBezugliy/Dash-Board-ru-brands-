@@ -6335,14 +6335,13 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:51:04.605Z",
+        "checked_at": "2026-12-25T14:16:30.118Z",
         "pages": [
           "https://ofickazik.com/",
-          "https://ofickazik.com/top-onlayn-kazino/",
           "https://ofickazik.com/luchshie-onlayn-sloty-etogo-goda/",
           "https://ofickazik.com/promokody-kazino/",
           "https://ofickazik.com/na-realnye-dengi/",
@@ -6352,9 +6351,13 @@
           "https://ofickazik.com/usloviya/",
           "https://ofickazik.com/politika-konfidencialnosti/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://ofickazik.com/top-onlayn-kazino/"
+        ],
+        "dropped": [
+          "https://ofickazik.com/top-onlayn-kazino/"
+        ],
+        "previous_checked_at": "2026-12-24T22:51:04.605Z",
         "titles": {
           "https://ofickazik.com/o-sajte/": "Что за справочник Официальные Казино и как готовятся обзоры",
           "https://ofickazik.com/promokody-kazino/": "Промокоды казино онлайн: бонусы при регистрации в 2026 году",
@@ -6362,10 +6365,10 @@
           "https://ofickazik.com/politika-konfidencialnosti/": "Конфиденциальность: какие данные посетителей получает сайт",
           "https://ofickazik.com/na-realnye-dengi/": "Честные игровые автоматы онлайн на деньги — слоты и казино",
           "https://ofickazik.com/kontakty/": "Связь с редакцией Официальных Казино: письмо и уточнения",
-          "https://ofickazik.com/top-onlayn-kazino/": "Рейтинг лицензионных онлайн казино России — список и обзор",
           "https://ofickazik.com/otvetstvennaya-igra/": "Игра без риска для бюджета: лимиты, перерывы и самоисключение",
           "https://ofickazik.com/luchshie-onlayn-sloty-etogo-goda/": "Лучшие онлайн слоты этого года — подборка и критерии выбора",
-          "https://ofickazik.com/": "Официальные казино онлайн: рейтинг площадок на 2026 год"
+          "https://ofickazik.com/": "Официальные казино онлайн: рейтинг площадок на 2026 год",
+          "https://ofickazik.com/top-onlayn-kazino/": "Рейтинг лицензионных онлайн казино России — список и обзор"
         }
       },
       "google": {
