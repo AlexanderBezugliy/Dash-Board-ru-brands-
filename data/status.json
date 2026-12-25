@@ -6771,7 +6771,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:36.727Z",
+        "checked_at": "2026-12-25T14:58:03.875Z",
         "pages": [
           "https://rubkaz.com/",
           "https://rubkaz.com/igrovoy-avtomat-na-dengi-sberbank/",
@@ -6786,10 +6786,8 @@
         "missing": [
           "https://rubkaz.com/reyting-kazino-rf/"
         ],
-        "dropped": [
-          "https://rubkaz.com/reyting-kazino-rf/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:09.950Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://rubkaz.com/zashchita-dannyh/": "Защита данных на ТОП Казино на рубли: что известно сайту",
           "https://rubkaz.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение ТОП Казино на рубли: правила сайта",
@@ -6799,8 +6797,7 @@
           "https://rubkaz.com/": "ТОП казино на рубли 2026: как выбрать площадку с выводом",
           "https://rubkaz.com/promokod-kazino/": "Промокод казино: где вводить, что дают и как отыгрывать",
           "https://rubkaz.com/obratnaya-svyaz/": "Контакты редакции ТОП Казино на рубли: вопросы и уточнения",
-          "https://rubkaz.com/igrovoy-avtomat-na-dengi-sberbank/": "Игровой автомат на деньги: Сбербанк карта и вывод без верификации",
-          "https://rubkaz.com/reyting-kazino-rf/": "Рейтинг казино рф: честный взгляд на русские площадки"
+          "https://rubkaz.com/igrovoy-avtomat-na-dengi-sberbank/": "Игровой автомат на деньги: Сбербанк карта и вывод без верификации"
         }
       },
       "google": {
