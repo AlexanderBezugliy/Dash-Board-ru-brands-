@@ -6355,7 +6355,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:16:31.588Z",
+        "checked_at": "2026-12-25T14:57:59.557Z",
         "pages": [
           "https://kaz100.com/",
           "https://kaz100.com/na-realnye-dengi/",
@@ -6370,19 +6370,14 @@
           "https://kaz100.com/o-sajte/",
           "https://kaz100.com/pravila/"
         ],
-        "dropped": [
-          "https://kaz100.com/o-sajte/",
-          "https://kaz100.com/pravila/"
-        ],
-        "previous_checked_at": "2026-12-24T22:51:06.073Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://kaz100.com/": "Казино минимальный депозит 100 рублей — с чего начать в 2026",
           "https://kaz100.com/na-realnye-dengi/": "Лучшие игровые автоматы онлайн на деньги — рейтинг без обмана",
           "https://kaz100.com/obrabotka-dannyh/": "Обработка данных посетителей: какие сведения получает сайт",
           "https://kaz100.com/pomoshch/": "Контакты редакции: как написать с вопросом или уточнением",
-          "https://kaz100.com/bezopasnaya-igra/": "Безопасная игра: личный бюджет, перерывы и куда обратиться",
-          "https://kaz100.com/o-sajte/": "О сайте Казино от 100 Рублей: кто ведёт справочник и зачем",
-          "https://kaz100.com/pravila/": "Правила сайта: как пользоваться обзорами и подборками"
+          "https://kaz100.com/bezopasnaya-igra/": "Безопасная игра: личный бюджет, перерывы и куда обратиться"
         }
       },
       "google": {
