@@ -17416,13 +17416,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:34.901Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:29.548Z",
+        "pages": [
           "https://topcasino-rf.com/",
           "https://topcasino-rf.com/vyvod-na-kartu/",
           "https://topcasino-rf.com/popolnenie-mir/",
@@ -17434,9 +17433,21 @@
           "https://topcasino-rf.com/usloviya-ispolzovaniya/",
           "https://topcasino-rf.com/privacy/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://topcasino-rf.com/usloviya-ispolzovaniya/": "Условия использования и пользовательское соглашение",
+          "https://topcasino-rf.com/popolnenie-mir/": "Казино с пополнением через карту мир без обмана",
+          "https://topcasino-rf.com/privacy/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://topcasino-rf.com/kazino-igrat/": "Казино онлайн играть: с чего начать и что проверить",
+          "https://topcasino-rf.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://topcasino-rf.com/": "ТОП лучших казино: ТОП-10 для новичков на деньги",
+          "https://topcasino-rf.com/bitkoin-kazino/": "Биткоин казино на русском языке: слоты и демо",
+          "https://topcasino-rf.com/vyvod-na-kartu/": "Игровые автоматы с выводом на карту Виза и рубли",
+          "https://topcasino-rf.com/o-nas/": "О нас: кто стоит за сайтом и для кого он нужен",
+          "https://topcasino-rf.com/kontakty/": "Контакты: как написать в службу поддержки сайта"
+        }
       },
       "google": {
         "indexed": null,
