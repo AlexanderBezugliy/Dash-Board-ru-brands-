@@ -17276,13 +17276,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:33.432Z",
-        "pages": [],
-        "missing": [
+        "checked_at": "2026-12-25T14:18:27.740Z",
+        "pages": [
           "https://nadengi-casino.com/",
           "https://nadengi-casino.com/top-kazino/",
           "https://nadengi-casino.com/avtomaty-na-realnye-dengi/",
@@ -17294,9 +17293,21 @@
           "https://nadengi-casino.com/usloviya/",
           "https://nadengi-casino.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
-        "titles": {}
+        "titles": {
+          "https://nadengi-casino.com/bonus-kazino/": "Бонусы казино: условия, вейджер и лучшее предложение",
+          "https://nadengi-casino.com/avtomaty-na-realnye-dengi/": "Игровые автоматы на реальные деньги: слоты и приложение",
+          "https://nadengi-casino.com/luchshee-na-telefon/": "Лучшее мобильное казино: приложения для iOS и Android",
+          "https://nadengi-casino.com/zashchita-igroka/": "Ответственная игра: самоисключение и личные лимиты",
+          "https://nadengi-casino.com/top-kazino/": "ТОП казино 2027: как читать рейтинги и подборки",
+          "https://nadengi-casino.com/": "Казино онлайн на деньги: рубли и минимальные ставки",
+          "https://nadengi-casino.com/usloviya/": "Условия использования сайта и пользовательское соглашение",
+          "https://nadengi-casino.com/o-kompanii/": "О нас: чем занимается Nadengi Casino и для кого он",
+          "https://nadengi-casino.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
+          "https://nadengi-casino.com/kontakty/": "Контакты: как написать в редакцию Nadengi Casino"
+        }
       },
       "google": {
         "indexed": null,
