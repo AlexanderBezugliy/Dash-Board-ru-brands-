@@ -19656,15 +19656,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:57.146Z",
+        "checked_at": "2026-12-25T14:19:00.435Z",
         "pages": [
-          "https://avtomaty-nadengi.com/o-proekte/"
-        ],
-        "missing": [
           "https://avtomaty-nadengi.com/",
           "https://avtomaty-nadengi.com/depozit-50/",
           "https://avtomaty-nadengi.com/nadezhnye-kazino/",
@@ -19672,13 +19669,24 @@
           "https://avtomaty-nadengi.com/vyvod-na-kartu/",
           "https://avtomaty-nadengi.com/kontakty/",
           "https://avtomaty-nadengi.com/bezopasnaya-igra/",
+          "https://avtomaty-nadengi.com/o-proekte/",
           "https://avtomaty-nadengi.com/usloviya/",
           "https://avtomaty-nadengi.com/privacy/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://avtomaty-nadengi.com/o-proekte/": "О нас: чем занимается сайт и кому он будет полезен"
+          "https://avtomaty-nadengi.com/o-proekte/": "О нас: чем занимается сайт и кому он будет полезен",
+          "https://avtomaty-nadengi.com/nadezhnye-kazino/": "Надежные казино по версии игроков: как отличить сайты",
+          "https://avtomaty-nadengi.com/usloviya/": "Пользовательское соглашение и правовые условия сайта",
+          "https://avtomaty-nadengi.com/kontakty/": "Контакты и служба поддержки: как написать в редакцию",
+          "https://avtomaty-nadengi.com/": "Игровые автоматы на деньги: приложения и выплаты 2027",
+          "https://avtomaty-nadengi.com/privacy/": "Политика конфиденциальности, защита данных и файлы cookie",
+          "https://avtomaty-nadengi.com/depozit-50/": "Казино от 50 рублей — онлайн-площадки с малым депозитом",
+          "https://avtomaty-nadengi.com/luchshie-kazino-na-dengi/": "Лучшие казино на реальные деньги: критерии и сравнение",
+          "https://avtomaty-nadengi.com/bezopasnaya-igra/": "Ответственная игра: самоисключение, лимиты и помощь игроку",
+          "https://avtomaty-nadengi.com/vyvod-na-kartu/": "Казино с выводом денег на карту банка: сроки и лимиты"
         }
       },
       "google": {
