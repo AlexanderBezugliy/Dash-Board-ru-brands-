@@ -3360,36 +3360,40 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:50:35.408Z",
+        "checked_at": "2026-12-25T14:15:53.364Z",
         "pages": [
           "https://slotplayru.com/",
           "https://slotplayru.com/novye-kazino-onlayn/",
           "https://slotplayru.com/spisok-luchshih/",
-          "https://slotplayru.com/internet-kazino-na-realnye-dengi/",
-          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/",
           "https://slotplayru.com/obratnaya-svyaz/",
           "https://slotplayru.com/zashchita-igroka/",
           "https://slotplayru.com/o-sajte/",
           "https://slotplayru.com/polzovatelskoe-soglashenie/",
           "https://slotplayru.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://slotplayru.com/internet-kazino-na-realnye-dengi/",
+          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/"
+        ],
+        "dropped": [
+          "https://slotplayru.com/internet-kazino-na-realnye-dengi/",
+          "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/"
+        ],
+        "previous_checked_at": "2026-12-24T22:50:35.408Z",
         "titles": {
-          "https://slotplayru.com/internet-kazino-na-realnye-dengi/": "Интернет казино на реальные деньги — лучшие и с отзывами",
+          "https://slotplayru.com/": "Рейтинг игровых автоматов с наилучшим отыгрышем и отзывами",
           "https://slotplayru.com/spisok-luchshih/": "Список лучших казино — честные интернет-площадки на рубли",
           "https://slotplayru.com/o-sajte/": "О сайте Рейтинг Игровых Автоматов: цели и принципы обзоров",
           "https://slotplayru.com/novye-kazino-onlayn/": "Новые казино онлайн с лицензией и выплатами на рубли",
           "https://slotplayru.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта — порядок работы с обзорами",
           "https://slotplayru.com/zashchita-igroka/": "Защита игрока: самоконтроль, личные лимиты и куда обратиться",
-          "https://slotplayru.com/": "Рейтинг игровых автоматов с наилучшим отыгрышем и отзывами",
           "https://slotplayru.com/konfidencialnost/": "Конфиденциальность посетителей — какие сведения собирает сайт",
           "https://slotplayru.com/obratnaya-svyaz/": "Связаться с редакцией Рейтинга Игровых Автоматов — вопросы",
+          "https://slotplayru.com/internet-kazino-na-realnye-dengi/": "Интернет казино на реальные деньги — лучшие и с отзывами",
           "https://slotplayru.com/igrovye-avtomaty-igrat-na-dengi/": "Игровые автоматы играть на деньги — хорошие слоты в России"
         }
       },
