@@ -22958,15 +22958,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2026-12-24T22:54:31.263Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-25T14:19:45.127Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-nakartu.com/",
+          "https://avtomaty-nakartu.com/na-ayfon/",
+          "https://avtomaty-nakartu.com/reyting-kazino-onlayn-2027/",
+          "https://avtomaty-nakartu.com/top-kazino-na-dengi/",
+          "https://avtomaty-nakartu.com/popolnenie-s-telefona/",
+          "https://avtomaty-nakartu.com/napisat-nam/",
+          "https://avtomaty-nakartu.com/zashchita-igroka/",
+          "https://avtomaty-nakartu.com/o-nas/",
+          "https://avtomaty-nakartu.com/polzovatelskoe-soglashenie/",
+          "https://avtomaty-nakartu.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
