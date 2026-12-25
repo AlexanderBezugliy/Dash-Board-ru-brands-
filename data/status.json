@@ -523,7 +523,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-25T14:15:15.630Z",
+        "checked_at": "2026-12-25T14:56:54.386Z",
         "pages": [
           "https://allkazino.com/",
           "https://allkazino.com/avtomaty-sber/",
@@ -538,10 +538,8 @@
         "missing": [
           "https://allkazino.com/bez-pasporta/"
         ],
-        "dropped": [
-          "https://allkazino.com/bez-pasporta/"
-        ],
-        "previous_checked_at": "2026-12-24T22:50:05.966Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://allkazino.com/": "Казино на деньги онлайн — рейтинг и ТОП с выводом на 2026 год",
           "https://allkazino.com/privacy/": "Политика данных AllKazino.com — что собирает сайт и зачем",
@@ -551,8 +549,7 @@
           "https://allkazino.com/igra-bez-riska/": "Игра без риска — как держать азарт под контролем",
           "https://allkazino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка — на реальные деньги",
           "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей",
-          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник",
-          "https://allkazino.com/bez-pasporta/": "Казино без паспорта на деньги — с быстрым выводом"
+          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник"
         }
       },
       "google": {
