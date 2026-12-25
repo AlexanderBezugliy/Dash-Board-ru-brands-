@@ -20076,16 +20076,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 2,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:53:01.327Z",
+        "checked_at": "2026-12-25T14:19:05.792Z",
         "pages": [
-          "https://avtomaty-top-ru.com/redakciya/",
-          "https://avtomaty-top-ru.com/usloviya-ispolzovaniya/"
-        ],
-        "missing": [
           "https://avtomaty-top-ru.com/",
           "https://avtomaty-top-ru.com/reyting-na-realnye-dengi/",
           "https://avtomaty-top-ru.com/spisok-kazino/",
@@ -20093,13 +20089,24 @@
           "https://avtomaty-top-ru.com/igrovoy-avtomat-na-dengi-sberbank/",
           "https://avtomaty-top-ru.com/obratnaya-svyaz/",
           "https://avtomaty-top-ru.com/kontrol-igry/",
+          "https://avtomaty-top-ru.com/redakciya/",
+          "https://avtomaty-top-ru.com/usloviya-ispolzovaniya/",
           "https://avtomaty-top-ru.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://avtomaty-top-ru.com/redakciya/": "О нас: кто стоит за этим справочником о слотах",
-          "https://avtomaty-top-ru.com/usloviya-ispolzovaniya/": "Условия использования: правила пользования сайтом"
+          "https://avtomaty-top-ru.com/usloviya-ispolzovaniya/": "Условия использования: правила пользования сайтом",
+          "https://avtomaty-top-ru.com/kontrol-igry/": "Ответственная игра: лимиты, самоисключение, помощь",
+          "https://avtomaty-top-ru.com/reyting-na-realnye-dengi/": "Рейтинг онлайн казино на реальные деньги: отзывы",
+          "https://avtomaty-top-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: данные и cookie",
+          "https://avtomaty-top-ru.com/igrovoy-avtomat-na-dengi-sberbank/": "Игровой автомат на деньги: Сбербанк карта и рубли",
+          "https://avtomaty-top-ru.com/obratnaya-svyaz/": "Контакты: как связаться с редакцией справочника",
+          "https://avtomaty-top-ru.com/": "Игровые автоматы с моментальным выводом денег 2027",
+          "https://avtomaty-top-ru.com/spisok-kazino/": "Список казино онлайн: лицензированные сайты и ТОП",
+          "https://avtomaty-top-ru.com/mobilnoe-na-dengi-bez-pasporta/": "Мобильное казино на деньги без паспорта и верификации"
         }
       },
       "google": {
