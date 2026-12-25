@@ -17556,15 +17556,12 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 10,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2026-12-24T22:52:36.246Z",
+        "checked_at": "2026-12-25T14:18:31.658Z",
         "pages": [
-          "https://topcasino-ru.com/o-kompanii/"
-        ],
-        "missing": [
           "https://topcasino-ru.com/",
           "https://topcasino-ru.com/reyting-avtomatov/",
           "https://topcasino-ru.com/momentalnyy-vyvod/",
@@ -17572,13 +17569,24 @@
           "https://topcasino-ru.com/luchshee-na-telefon/",
           "https://topcasino-ru.com/obratnaya-svyaz/",
           "https://topcasino-ru.com/igra-bez-riska/",
+          "https://topcasino-ru.com/o-kompanii/",
           "https://topcasino-ru.com/pravila/",
           "https://topcasino-ru.com/obrabotka-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://topcasino-ru.com/o-kompanii/": "О нас: кто ведёт справочник и зачем он нужен"
+          "https://topcasino-ru.com/pravila/": "Условия использования сайта и пользовательское соглашение",
+          "https://topcasino-ru.com/momentalnyy-vyvod/": "Казино с моментальным выводом денег на карту и через СБП",
+          "https://topcasino-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://topcasino-ru.com/luchshee-na-telefon/": "Казино на телефон: рейтинг честных для игры на деньги",
+          "https://topcasino-ru.com/o-kompanii/": "О нас: кто ведёт справочник и зачем он нужен",
+          "https://topcasino-ru.com/reyting-avtomatov/": "Рейтинг игровых автоматов онлайн: ТОП легальных в России",
+          "https://topcasino-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://topcasino-ru.com/bez-pasporta/": "Казино на деньги без паспорта: где дают играть без обмана",
+          "https://topcasino-ru.com/": "ТОП лучших казино 2027 для новичков: рейтинг на деньги",
+          "https://topcasino-ru.com/obratnaya-svyaz/": "Контакты редакции: поддержка и помощь читателям"
         }
       },
       "google": {
