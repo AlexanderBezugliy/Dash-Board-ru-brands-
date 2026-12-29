@@ -20660,27 +20660,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
-        "total": 10,
-        "home": false,
-        "error": null,
-        "checked_at": "2026-12-28T15:19:20.582Z",
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-29T13:02:01.581Z",
         "pages": [],
-        "missing": [
-          "https://sloty-ru.com/",
-          "https://sloty-ru.com/top-kazino-na-dengi/",
-          "https://sloty-ru.com/bez-pasporta/",
-          "https://sloty-ru.com/na-dengi-s-telefona/",
-          "https://sloty-ru.com/russkoe-kazino-onlayn/",
-          "https://sloty-ru.com/napisat-nam/",
-          "https://sloty-ru.com/otvetstvennaya-igra/",
-          "https://sloty-ru.com/o-proekte/",
-          "https://sloty-ru.com/polzovatelskoe-soglashenie/",
-          "https://sloty-ru.com/konfidencialnost/"
-        ],
+        "missing": [],
         "dropped": [],
-        "previous_checked_at": null,
-        "titles": {}
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
