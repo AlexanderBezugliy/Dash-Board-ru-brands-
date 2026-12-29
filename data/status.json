@@ -20309,15 +20309,27 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "fetch failed",
-        "checked_at": "2026-12-29T13:01:56.656Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2026-12-29T13:03:59.625Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://best-avtomaty-ru.com/",
+          "https://best-avtomaty-ru.com/top-kazino-na-dengi/",
+          "https://best-avtomaty-ru.com/novye-kazino/",
+          "https://best-avtomaty-ru.com/depozit-100/",
+          "https://best-avtomaty-ru.com/reyting-kazino/",
+          "https://best-avtomaty-ru.com/svyaz/",
+          "https://best-avtomaty-ru.com/bezopasnaya-igra/",
+          "https://best-avtomaty-ru.com/o-proekte/",
+          "https://best-avtomaty-ru.com/soglashenie/",
+          "https://best-avtomaty-ru.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
