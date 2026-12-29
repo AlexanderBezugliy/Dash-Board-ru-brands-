@@ -20426,27 +20426,15 @@
         "error": "реестр РКН не получен"
       },
       "yandex": {
-        "indexed": 0,
-        "total": 10,
-        "home": false,
-        "error": null,
-        "checked_at": "2026-12-28T15:19:17.380Z",
+        "indexed": null,
+        "total": null,
+        "home": null,
+        "error": "fetch failed",
+        "checked_at": "2026-12-29T13:01:58.520Z",
         "pages": [],
-        "missing": [
-          "https://caziknadengi.com/",
-          "https://caziknadengi.com/horoshaya-otdacha/",
-          "https://caziknadengi.com/igrovoy-avtomat-na-dengi-sberbank/",
-          "https://caziknadengi.com/spisok-kazino-rossii/",
-          "https://caziknadengi.com/bez-pasporta/",
-          "https://caziknadengi.com/kontakty/",
-          "https://caziknadengi.com/bezopasnaya-igra/",
-          "https://caziknadengi.com/o-nas/",
-          "https://caziknadengi.com/pravila/",
-          "https://caziknadengi.com/zashchita-dannyh/"
-        ],
+        "missing": [],
         "dropped": [],
-        "previous_checked_at": null,
-        "titles": {}
+        "previous_checked_at": null
       },
       "google": {
         "indexed": null,
