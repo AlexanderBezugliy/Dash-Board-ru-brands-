@@ -20179,7 +20179,7 @@
         "indexed": 2,
         "total": 10,
         "home": false,
-        "error": null,
+        "error": "fetch failed",
         "checked_at": "2026-12-28T15:19:14.168Z",
         "pages": [
           "https://luchshie-avtomaty.com/o-proekte/",
