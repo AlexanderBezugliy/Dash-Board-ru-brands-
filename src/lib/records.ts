@@ -283,14 +283,17 @@ function siteDomains(value: unknown): string[] {
   return value.domains.filter((item): item is string => typeof item === "string" && item.length > 0)
 }
 
-export function loadRows(): { checkedAt: string | null; rows: DomainCheck[] } {
+const remoteStatusUrl =
+  "https://raw.githubusercontent.com/AlexanderBezugliy/Dash-Board-ru-brands-/main/data/status.json"
+
+export function loadRows(status: unknown = statusDocument): { checkedAt: string | null; rows: DomainCheck[] } {
   const sites = siteDomains(sitesDocument)
   const byDomain = new Map<string, unknown>()
   let checkedAt: string | null = null
-  if (isRecord(statusDocument)) {
-    checkedAt = nullableString(statusDocument.checkedAt)
-    if (Array.isArray(statusDocument.domains)) {
-      for (const item of statusDocument.domains) {
+  if (isRecord(status)) {
+    checkedAt = nullableString(status.checkedAt)
+    if (Array.isArray(status.domains)) {
+      for (const item of status.domains) {
         if (isRecord(item) && typeof item.domain === "string") {
           byDomain.set(item.domain, item)
         }
@@ -300,6 +303,16 @@ export function loadRows(): { checkedAt: string | null; rows: DomainCheck[] } {
   return {
     checkedAt,
     rows: sites.map((domain) => readCheck(domain, byDomain.get(domain))),
+  }
+}
+
+export async function loadLiveRows(): Promise<{ checkedAt: string | null; rows: DomainCheck[] }> {
+  try {
+    const response = await fetch(`${remoteStatusUrl}?t=${Date.now()}`)
+    if (!response.ok) throw new Error(`HTTP ${response.status}`)
+    return loadRows(await response.json())
+  } catch {
+    return loadRows()
   }
 }
 

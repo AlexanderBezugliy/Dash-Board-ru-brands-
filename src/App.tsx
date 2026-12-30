@@ -3,9 +3,7 @@ import { Moon, Sun } from "lucide-react"
 import { AppSidebar } from "@/components/app-sidebar"
 import { DomainTable } from "@/components/domain-table"
 import { Input } from "@/components/ui/input"
-import { filterRows, loadRows, type FilterId } from "@/lib/records"
-
-const loaded = loadRows()
+import { filterRows, loadLiveRows, loadRows, type FilterId } from "@/lib/records"
 
 export default function App() {
   const [filter, setFilter] = useState<FilterId>("all")
@@ -14,6 +12,7 @@ export default function App() {
   const [selected, setSelected] = useState<Set<string>>(() => new Set())
   const [checking, setChecking] = useState(false)
   const [checkNote, setCheckNote] = useState("")
+  const [loaded, setLoaded] = useState(loadRows)
   const visible = filterRows(loaded.rows, filter, query)
 
   function toggleSelected(domain: string) {
@@ -72,6 +71,22 @@ export default function App() {
     document.documentElement.classList.toggle("dark", isDark)
     document.documentElement.style.colorScheme = isDark ? "dark" : "light"
   }, [isDark])
+
+  useEffect(() => {
+    let cancelled = false
+    async function refresh() {
+      const next = await loadLiveRows()
+      if (!cancelled) setLoaded(next)
+    }
+    void refresh()
+    const timer = window.setInterval(() => {
+      void refresh()
+    }, 5 * 60 * 1000)
+    return () => {
+      cancelled = true
+      window.clearInterval(timer)
+    }
+  }, [])
 
   return (
     <div className="flex min-h-screen w-full bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100">

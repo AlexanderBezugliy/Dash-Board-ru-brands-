@@ -406,12 +406,16 @@ async function main() {
   const previous = await previousGoogle()
   const yandexPrevious = await previousBlock("yandex")
   const httpPrevious = await previousBlock("http")
+  const ruPrevious = await previousBlock("ru")
   const rknPrevious = await previousBlock("rkn")
   const availabilityPrevious = await previousBlock("availability")
   const networkPrevious = await previousBlock("network")
+  if (!token) console.error("GLOBALPING_TOKEN не задан: доступ из РФ оставлен с прошлой проверки.")
   const [httpList, ruList, google] = await Promise.all([
     mapPool(domains, 6, (domain) => checkHttp(domain)),
-    mapPool(domains, 3, (domain) => checkRu(domain, token)),
+    token
+      ? mapPool(domains, 3, (domain) => checkRu(domain, token))
+      : Promise.resolve(domains.map((domain) => ruPrevious.get(domain) ?? { code: null, state: "pending", error: null })),
     loadGoogleIndex(domains, previous).catch((error) => {
       console.error(error instanceof Error ? error.message : "Проверка Google не выполнена.")
       return new Map()
