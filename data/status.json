@@ -11255,8 +11255,12 @@
         "error": null
       },
       "rkn": {
-        "listed": null,
-        "error": "реестр РКН не получен"
+        "listed": true,
+        "error": null,
+        "checked_at": "2026-12-30T21:36:05+07:00",
+        "result_url": "https://roskompozor.ru/check/3de9f1d32e33f49c39fe4bb3/",
+        "summary_code": "listed_ru",
+        "summary_title": "Сайт есть в публичных списках ограничений, но отвечает со всех проверенных российских точек"
       },
       "yandex": {
         "indexed": 14,
@@ -11448,6 +11452,23 @@
             "status_from": null
           }
         ]
+      },
+      "availability": {
+        "ok": true,
+        "ru_ok": 4,
+        "ru_total": 4,
+        "error": null,
+        "checked_at": "2026-12-30T21:36:05+07:00",
+        "result_url": "https://roskompozor.ru/check/3de9f1d32e33f49c39fe4bb3/",
+        "summary_code": "listed_ru",
+        "summary_title": "Сайт есть в публичных списках ограничений, но отвечает со всех проверенных российских точек"
+      },
+      "network": {
+        "ip": "185.195.236.151",
+        "asn": 215467,
+        "provider": "Skhron",
+        "score": 65.8,
+        "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       }
     },
     {
