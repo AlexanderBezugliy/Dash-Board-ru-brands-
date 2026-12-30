@@ -43,7 +43,7 @@
         "total": 11,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T14:52:05.136Z",
+        "checked_at": "2026-12-30T21:12:12.138Z",
         "pages": [
           "https://casinotopru.com/",
           "https://casinotopru.com/momentalnyy-vyvod/",
@@ -175,7 +175,7 @@
         "total": 11,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-29T12:58:15.021Z",
+        "checked_at": "2026-12-30T21:12:12.189Z",
         "pages": [
           "https://cazrank.com/",
           "https://cazrank.com/luchshee-rossiyskoe/",
@@ -193,6 +193,7 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://cazrank.com/": "Рейтинг казино онлайн на деньги — лучшие площадки 2026 года",
           "https://cazrank.com/luchshee-rossiyskoe/": "Лучшее российское онлайн казино — ТОП проверенных на 2026 год",
           "https://cazrank.com/redakciya/": "О нас — кто ведёт справочник CazRank.com и зачем он нужен",
           "https://cazrank.com/popolnenie-tinkoff/": "Пополнение казино через тинькофф 2026: где вывод денег на карту без обмана",
@@ -202,8 +203,7 @@
           "https://cazrank.com/obrabotka-dannyh/": "Политика конфиденциальности CazRank.com — как защищены данные",
           "https://cazrank.com/avtomaty-top/": "Игровые автоматы ТОП онлайн: на деньги, по отдаче, с выводом на карту Мир",
           "https://cazrank.com/obratnaya-svyaz/": "Контакты редакции CazRank.com — связь с командой ресурса",
-          "https://cazrank.com/kontrol-igry/": "Ответственная игра — лимиты, самоисключение и помощь игроку",
-          "https://cazrank.com/": "Рейтинг казино онлайн на деньги — лучшие площадки 2026 года"
+          "https://cazrank.com/kontrol-igry/": "Ответственная игра — лимиты, самоисключение и помощь игроку"
         }
       },
       "google": {
@@ -308,7 +308,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-29T12:58:15.028Z",
+        "checked_at": "2026-12-30T21:12:12.233Z",
         "pages": [
           "https://topkazik.com/",
           "https://topkazik.com/avtomaty-mts/",
