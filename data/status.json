@@ -8078,8 +8078,12 @@
         "error": null
       },
       "rkn": {
-        "listed": null,
-        "error": "реестр РКН не получен"
+        "listed": false,
+        "error": null,
+        "checked_at": "2026-12-30T20:06:18+07:00",
+        "result_url": "https://roskompozor.ru/check/18af303193f8dfd7af82b2dd/",
+        "summary_code": "partial",
+        "summary_title": "Доступность сайта различается между российскими точками проверки"
       },
       "yandex": {
         "indexed": 12,
@@ -8270,6 +8274,23 @@
             "status_from": null
           }
         ]
+      },
+      "availability": {
+        "ok": false,
+        "ru_ok": 3,
+        "ru_total": 4,
+        "error": null,
+        "checked_at": "2026-12-30T20:06:18+07:00",
+        "result_url": "https://roskompozor.ru/check/18af303193f8dfd7af82b2dd/",
+        "summary_code": "partial",
+        "summary_title": "Доступность сайта различается между российскими точками проверки"
+      },
+      "network": {
+        "ip": "199.19.76.212",
+        "asn": 215467,
+        "provider": "Skhron",
+        "score": 65.8,
+        "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       }
     },
     {
