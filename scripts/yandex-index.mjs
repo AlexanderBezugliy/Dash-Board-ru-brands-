@@ -1,12 +1,9 @@
-import { execFile } from "node:child_process"
 import { readFile, rename, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
-import { promisify } from "node:util"
 import { fileURLToPath, pathToFileURL } from "node:url"
 import { droppedSince, yandexRecord } from "./yandex-serp.mjs"
 import { fetchInSearchPages, loadWebmasterAccounts, loadWebmasterIndex } from "./yandex-webmaster.mjs"
-
-const git = promisify(execFile)
+import { PUBLISH_EVERY, publishStatusBatch } from "./publish-status-batch.mjs"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 
@@ -155,40 +152,14 @@ export function mergeYandexStatus(base, update) {
   return applyYandexUpdates(base, incoming)
 }
 
-async function runGit(args) {
-  return git("git", args, { cwd: root, maxBuffer: 20 * 1024 * 1024 })
-}
-
-async function publishStatus(domain, record) {
-  if (process.env.GITHUB_ACTIONS !== "true") return
-  const branch = process.env.GITHUB_REF_NAME || "main"
-  const statusPath = join(root, "data", "status.json")
-  for (let attempt = 1; attempt <= 3; attempt += 1) {
-    try {
-      await runGit(["fetch", "origin", branch])
-      const shown = await runGit(["show", `origin/${branch}:data/status.json`])
-      const base = JSON.parse(shown.stdout)
-      const merged = applyYandexUpdates(base, new Map([[normalizeDomain(domain), record]]))
-      await runGit(["checkout", "-f", "-B", "publish-yandex", `origin/${branch}`])
-      const temporary = `${statusPath}.tmp`
-      await writeFile(temporary, `${JSON.stringify(merged, null, 2)}\n`)
-      await rename(temporary, statusPath)
-      await runGit(["add", "--", "data/status.json"])
-      try {
-        await runGit(["diff", "--cached", "--quiet"])
-        return
-      } catch (error) {
-        if (error?.code !== 1) throw error
-      }
-      await runGit(["commit", "-m", `Update Yandex index for ${domain}`])
-      await runGit(["push", "origin", `HEAD:${branch}`])
-      console.log(`Опубликовано: ${domain}`)
-      return
-    } catch (error) {
-      const message = error instanceof Error ? error.message : "не опубликовано"
-      console.error(`Публикация ${domain}, попытка ${attempt}: ${message}`)
-    }
-  }
+async function publishStatus(updates) {
+  return publishStatusBatch({
+    root,
+    branchName: "publish-yandex",
+    updates,
+    apply: applyYandexUpdates,
+    label: "Yandex index",
+  })
 }
 
 async function loadPrevious() {
@@ -232,6 +203,17 @@ async function main() {
 
   console.log(`Яндекс Вебмастер: ${domains.length} ${domains.length === 1 ? domains[0] : "доменов"}`)
   let writeChain = Promise.resolve()
+  const pendingPublish = new Map()
+
+  async function flushPublish(force = false) {
+    if (pendingPublish.size === 0) return
+    if (!force && pendingPublish.size < PUBLISH_EVERY) return
+    const batch = new Map(pendingPublish)
+    const published = await publishStatus(batch)
+    if (!published) return
+    for (const domain of batch.keys()) pendingPublish.delete(domain)
+  }
+
   function saveDomain(domain, record) {
     writeChain = writeChain.then(async () => {
       const current = JSON.parse(await readFile(statusPath, "utf8"))
@@ -241,7 +223,8 @@ async function main() {
       const temporary = `${statusPath}.tmp`
       await writeFile(temporary, `${JSON.stringify(current, null, 2)}\n`)
       await rename(temporary, statusPath)
-      await publishStatus(domain, record)
+      pendingPublish.set(domain, record)
+      await flushPublish()
     })
     return writeChain
   }
@@ -291,6 +274,8 @@ async function main() {
     const byRetry = new Map(retried)
     found = found.map(([domain, record]) => [domain, byRetry.get(domain) || record])
   }
+  await writeChain
+  await flushPublish(true)
   const byDomain = new Map(found)
   const homes = [...byDomain.values()].filter((item) => item.home === true).length
   console.log(`Записано ${byDomain.size}. Главная в поиске у ${homes}.`)
