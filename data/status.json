@@ -27157,8 +27157,12 @@
         "error": null
       },
       "rkn": {
-        "listed": null,
-        "error": "реестр РКН не получен"
+        "listed": false,
+        "error": null,
+        "checked_at": "2026-12-30T21:51:07+07:00",
+        "result_url": "https://roskompozor.ru/check/cab4c827a19924e8ab2ca7fc/",
+        "summary_code": "all",
+        "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
       "yandex": {
         "indexed": null,
@@ -27259,6 +27263,23 @@
             "status_from": null
           }
         ]
+      },
+      "availability": {
+        "ok": true,
+        "ru_ok": 4,
+        "ru_total": 4,
+        "error": null,
+        "checked_at": "2026-12-30T21:51:07+07:00",
+        "result_url": "https://roskompozor.ru/check/cab4c827a19924e8ab2ca7fc/",
+        "summary_code": "all",
+        "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
+      },
+      "network": {
+        "ip": "199.244.183.202",
+        "asn": 8553,
+        "provider": null,
+        "score": null,
+        "rating_url": null
       }
     },
     {
