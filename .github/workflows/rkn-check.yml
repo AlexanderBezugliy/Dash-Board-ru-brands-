@@ -50,6 +50,8 @@ jobs:
       - name: Check RKN and availability
         env:
           RKP_API_KEY: ${{ secrets.RKP_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DOMAINS: ${{ inputs.domains }}
           RKN_RESUME: ${{ inputs.resume == 'true' && 'true' || 'false' }}
         run: |

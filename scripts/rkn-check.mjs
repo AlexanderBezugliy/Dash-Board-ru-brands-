@@ -4,6 +4,7 @@ import { readFile, rename, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { promisify } from "node:util"
 import { fileURLToPath, pathToFileURL } from "node:url"
+import { notifyRknAlert } from "./telegram.mjs"
 
 const git = promisify(execFile)
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
@@ -500,6 +501,12 @@ async function main() {
         record.availability.ok === true ? "OK" : record.availability.ok === false ? "нет" : "нет данных"
       console.log(`Роскомпозор ${domain}: РКН ${listed}, доступность ${available}`)
       await saveDomain(domain, record)
+      try {
+        await notifyRknAlert(domain, previous.get(domain), record)
+      } catch (error) {
+        const message = error instanceof Error ? error.message : "сообщение не отправлено"
+        console.error(`Telegram ${domain}: ${message}`)
+      }
       checked += 1
     } catch (error) {
       const message = error instanceof Error ? error.message : "проверка не выполнена"

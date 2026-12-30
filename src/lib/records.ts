@@ -5,7 +5,6 @@ import yandexPagesDocument from "../../data/yandex-pages.json" with { type: "jso
 export const filters = [
   { id: "all", label: "Все домены" },
   { id: "ru", label: "Не открылись в РФ" },
-  { id: "blocked", label: "В блокировке" },
   { id: "rkn", label: "В реестре" },
   { id: "index", label: "Без индекса" },
 ] as const
@@ -306,14 +305,7 @@ export function loadRows(): { checkedAt: string | null; rows: DomainCheck[] } {
 
 export function matchesFilter(row: DomainCheck, filter: FilterId): boolean {
   if (filter === "all") return true
-  if (filter === "ru") {
-    if (row.availability.ok === false) return true
-    if (row.availability.ok === true) return false
-    if (row.ru.state === "pending" || row.ru.state === "no-probe") return false
-    if (row.ru.state === "done") return row.ru.code !== 200
-    return row.ru.error !== "нет токена Globalping"
-  }
-  if (filter === "blocked") return row.availability.ok === false
+  if (filter === "ru") return row.availability.ok === false
   if (filter === "rkn") return row.rkn.listed === true
   return row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false
 }
@@ -404,11 +396,37 @@ export function rknLabel(row: DomainCheck): string {
   return "ожидание"
 }
 
+function ruAccessPhrase(row: DomainCheck): string {
+  if (row.availability.ruOk !== null && row.availability.ruTotal) {
+    if (row.availability.ruOk === 0) return "из РФ не открылся"
+    return `из РФ открылся не полностью: ${row.availability.ruOk} из ${row.availability.ruTotal}`
+  }
+  return "из РФ открылся не полностью"
+}
+
 export function blockLabel(row: DomainCheck): string {
-  if (row.rkn.listed === true) return "Есть совпадение в списках ограничений"
-  if (row.rkn.listed === false) return "Блокировок нет"
+  const accessFailed = row.availability.ok === false
+  if (row.rkn.listed === true) {
+    if (accessFailed) return `Есть совпадение в списках ограничений, ${ruAccessPhrase(row)}`
+    return "Есть совпадение в списках ограничений"
+  }
+  if (row.rkn.listed === false) {
+    if (accessFailed) return `В реестре нет, но ${ruAccessPhrase(row)}`
+    return "Нет в реестре РКН"
+  }
+  if (accessFailed) {
+    const phrase = ruAccessPhrase(row)
+    return phrase.charAt(0).toUpperCase() + phrase.slice(1)
+  }
   if (row.rkn.error && row.rkn.error !== "реестр РКН не получен") return row.rkn.error
-  return "Блокировки ещё не проверялись"
+  return "Проверка РКН ещё не запускалась"
+}
+
+export function blockTone(row: DomainCheck): "alive" | "alarm" | "quiet" {
+  if (row.rkn.listed === true || row.availability.ok === false) return "alarm"
+  if (row.rkn.error && row.rkn.error !== "реестр РКН не получен") return "alarm"
+  if (row.rkn.listed === false && row.availability.ok === true) return "alive"
+  return "quiet"
 }
 
 export function networkLine(row: DomainCheck): string {
@@ -452,7 +470,6 @@ export function availabilityLabel(row: DomainCheck): string {
 export function rowHasProblem(row: DomainCheck): boolean {
   if ((row.http.code !== null || row.http.error !== null) && row.http.code !== 503) return true
   if (row.availability.ok === false) return true
-  if (row.availability.ok === null && row.ru.state === "done" && row.ru.code !== 200) return true
   if (row.rkn.listed === true) return true
   return row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false
 }

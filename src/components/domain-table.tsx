@@ -2,6 +2,7 @@ import { Fragment, useEffect, useRef, useState } from "react"
 import {
   availabilityLabel,
   blockLabel,
+  blockTone,
   networkLine,
   rknLabel,
   rowHasProblem,
@@ -44,6 +45,13 @@ function toneClass(tone: "plain" | "quiet" | "stamp" | "alive" | "alarm"): strin
   if (tone === "alarm") return "text-alarm"
   if (tone === "quiet") return "text-muted-foreground"
   return "text-foreground"
+}
+
+function blockBadgeClass(tone: "alive" | "alarm" | "quiet"): string {
+  const base = "inline-flex max-w-full items-center rounded-md border px-2 py-1 text-sm font-medium"
+  if (tone === "alive") return `${base} border-alive/50 bg-alive/10 text-alive`
+  if (tone === "alarm") return `${base} border-alarm/50 bg-alarm/10 text-alarm`
+  return `${base} border-gray-200 bg-transparent text-muted-foreground dark:border-gray-700`
 }
 
 function HttpCell({ row }: { row: DomainCheck }) {
@@ -99,11 +107,12 @@ function RknDetails({ row }: { row: DomainCheck }) {
       </p>
     )
   }
-  const blockTone =
-    row.rkn.listed === true ? "alarm" : row.rkn.listed === false ? "alive" : "quiet"
+  const tone = blockTone(row)
   return (
     <div className="mb-4 text-sm text-gray-700 dark:text-gray-300">
-      <p className={toneClass(blockTone)}>{blockLabel(row)}</p>
+      <p>
+        <span className={blockBadgeClass(tone)}>{blockLabel(row)}</span>
+      </p>
       {network ? (
         <p className="mt-1 text-gray-600 dark:text-gray-400">
           {network}

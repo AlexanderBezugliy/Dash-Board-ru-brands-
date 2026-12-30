@@ -9,10 +9,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 // Из России страница открывается только с этим параметром и cookie.
 const OPEN_QUERY = "view=d7Fm2Kp9Qx4Nw8Rz"
 
-// Позже: если заданы TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID,
-// после записи data/status.json отправить одно сообщение со списком доменов,
-// которые не ответили, не открылись из России, попали в реестр РКН
-// или остались без доступа к Яндексу. Сейчас Telegram не вызывается.
+// Алерты РКН и доступности из РФ отправляет scripts/rkn-check.mjs
+// в ту же группу MONITOR, если заданы TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID.
 
 async function loadEnvFile() {
   let text = ""
