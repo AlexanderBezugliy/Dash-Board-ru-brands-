@@ -1,5 +1,14 @@
 import { Fragment, useEffect, useRef, useState } from "react"
-import { rowHasProblem, yandexGroups, yandexLabel, type DomainCheck } from "@/lib/records"
+import {
+  availabilityLabel,
+  blockLabel,
+  networkLine,
+  rknLabel,
+  rowHasProblem,
+  yandexGroups,
+  yandexLabel,
+  type DomainCheck,
+} from "@/lib/records"
 
 function SelectAllCheckbox({
   checked,
@@ -44,6 +53,114 @@ function HttpCell({ row }: { row: DomainCheck }) {
   if (row.http.code === 200) return <span className={toneClass("alive")}>200</span>
   if (row.http.code !== null) return <span className={toneClass("alarm")}>{row.http.code}</span>
   return <span className={toneClass("alarm")}>{row.http.error ?? "нет ответа"}</span>
+}
+
+function RknCell({ row }: { row: DomainCheck }) {
+  const label = rknLabel(row)
+  if (row.rkn.listed === false) return <span className={toneClass("alive")}>{label}</span>
+  if (row.rkn.listed === true) return <span className={toneClass("alarm")}>{label}</span>
+  if (row.rkn.error && row.rkn.error !== "реестр РКН не получен") {
+    return <span className={toneClass("alarm")}>{label}</span>
+  }
+  return <span className={toneClass("quiet")}>{label}</span>
+}
+
+function AvailabilityCell({ row }: { row: DomainCheck }) {
+  const label = availabilityLabel(row)
+  if (row.availability.ok === true) return <span className={toneClass("alive")}>{label}</span>
+  if (row.availability.ok === false || row.availability.error) {
+    return <span className={toneClass("alarm")}>{label}</span>
+  }
+  return <span className={toneClass("quiet")}>{label}</span>
+}
+
+function formatCheckTime(value: string | null): string {
+  if (!value) return "—"
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return "—"
+  return date.toLocaleString("ru-RU", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  })
+}
+
+function RknDetails({ row }: { row: DomainCheck }) {
+  const resultUrl = row.availability.resultUrl || row.rkn.resultUrl
+  const checkedAt = row.availability.checkedAt || row.rkn.checkedAt
+  const summary = row.availability.summaryTitle || row.rkn.summaryTitle
+  const network = networkLine(row)
+  if (!checkedAt && !resultUrl && !summary) {
+    return (
+      <p className="mb-3 text-sm text-gray-500 dark:text-gray-400">
+        РКН и доступность ещё не проверялись.
+      </p>
+    )
+  }
+  const blockTone =
+    row.rkn.listed === true ? "alarm" : row.rkn.listed === false ? "alive" : "quiet"
+  return (
+    <div className="mb-4 text-sm text-gray-700 dark:text-gray-300">
+      <p className={toneClass(blockTone)}>{blockLabel(row)}</p>
+      {network ? (
+        <p className="mt-1 text-gray-600 dark:text-gray-400">
+          {network}
+          {row.network.ratingUrl ? (
+            <>
+              {" · "}
+              <a
+                href={row.network.ratingUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="underline-offset-2 hover:underline"
+                onClick={(event) => event.stopPropagation()}
+              >
+                рейтинг сети
+              </a>
+            </>
+          ) : null}
+        </p>
+      ) : (
+        <p className="mt-1 text-gray-500 dark:text-gray-400">Проверка: {formatCheckTime(checkedAt)}</p>
+      )}
+      <p className="mt-1">
+        Доступность: {availabilityLabel(row)}.
+        {row.availability.ruOk !== null && row.availability.ruTotal
+          ? ` Российские точки: ${row.availability.ruOk} из ${row.availability.ruTotal}.`
+          : ""}
+      </p>
+      {summary ? <p className="mt-1 text-gray-600 dark:text-gray-400">{summary}</p> : null}
+      {resultUrl ? (
+        <p className="mt-1">
+          Источник:{" "}
+          <a
+            href={resultUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="underline-offset-2 hover:underline"
+            onClick={(event) => event.stopPropagation()}
+          >
+            Роскомпозор
+          </a>
+        </p>
+      ) : (
+        <p className="mt-1">
+          Источник:{" "}
+          <a
+            href="https://roskompozor.ru/"
+            target="_blank"
+            rel="noreferrer"
+            className="underline-offset-2 hover:underline"
+            onClick={(event) => event.stopPropagation()}
+          >
+            Роскомпозор
+          </a>
+        </p>
+      )}
+    </div>
+  )
 }
 
 function yandexTone(row: DomainCheck): "plain" | "quiet" | "stamp" | "alarm" {
@@ -168,7 +285,7 @@ export function DomainTable({
   const someVisibleSelected = visibleSelected > 0 && !allVisibleSelected
   return (
     <div className="min-h-0 flex-1 overflow-auto">
-      <table className="w-full min-w-[920px] border-collapse text-left">
+      <table className="w-full min-w-[1080px] border-collapse text-left">
         <caption className="sr-only">Результаты проверки доменов</caption>
         <thead className="sticky top-0 z-10 bg-white dark:bg-gray-900">
           <tr className="border-b border-gray-200 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
@@ -187,6 +304,12 @@ export function DomainTable({
               Ответ сервера
             </th>
             <th scope="col" className="px-3 py-3 font-normal">
+              РКН
+            </th>
+            <th scope="col" className="px-3 py-3 font-normal">
+              Доступность
+            </th>
+            <th scope="col" className="px-3 py-3 font-normal">
               Главная
             </th>
             <th scope="col" className="px-3 py-3 font-normal">
@@ -203,7 +326,7 @@ export function DomainTable({
         <tbody>
           {rows.length === 0 ? (
             <tr>
-              <td colSpan={7} className="px-4 py-8 text-gray-500 dark:text-gray-400">
+              <td colSpan={9} className="px-4 py-8 text-gray-500 dark:text-gray-400">
                 {query.trim()
                   ? "Такого домена нет в списке."
                   : "В этом списке пусто."}
@@ -249,6 +372,12 @@ export function DomainTable({
                       <HttpCell row={row} />
                     </td>
                     <td className="px-3 py-3 text-sm">
+                      <RknCell row={row} />
+                    </td>
+                    <td className="px-3 py-3 text-sm tabular-nums">
+                      <AvailabilityCell row={row} />
+                    </td>
+                    <td className="px-3 py-3 text-sm">
                       <HomeCell row={row} />
                     </td>
                     <td className="px-3 py-3 text-sm">
@@ -263,7 +392,8 @@ export function DomainTable({
                   </tr>
                   {open ? (
                     <tr className="border-b border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-gray-950">
-                      <td colSpan={7} className="px-4 py-3">
+                      <td colSpan={9} className="px-4 py-3">
+                        <RknDetails row={row} />
                         <YandexPages row={row} />
                       </td>
                     </tr>

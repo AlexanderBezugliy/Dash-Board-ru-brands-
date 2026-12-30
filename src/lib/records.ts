@@ -5,6 +5,7 @@ import yandexPagesDocument from "../../data/yandex-pages.json" with { type: "jso
 export const filters = [
   { id: "all", label: "Все домены" },
   { id: "ru", label: "Не открылись в РФ" },
+  { id: "blocked", label: "В блокировке" },
   { id: "rkn", label: "В реестре" },
   { id: "index", label: "Без индекса" },
 ] as const
@@ -17,7 +18,29 @@ export type DomainCheck = {
   domain: string
   http: { code: number | null; alive: boolean | null; error: string | null }
   ru: { code: number | null; state: RuState; error: string | null }
-  rkn: { listed: boolean | null; error: string | null }
+  rkn: {
+    listed: boolean | null
+    error: string | null
+    checkedAt: string | null
+    resultUrl: string | null
+    summaryTitle: string | null
+  }
+  availability: {
+    ok: boolean | null
+    ruOk: number | null
+    ruTotal: number | null
+    error: string | null
+    checkedAt: string | null
+    resultUrl: string | null
+    summaryTitle: string | null
+  }
+  network: {
+    ip: string | null
+    asn: number | null
+    provider: string | null
+    score: number | null
+    ratingUrl: string | null
+  }
   yandex: YandexIndex
   google: GoogleIndex
 }
@@ -185,7 +208,17 @@ function pendingCheck(domain: string): DomainCheck {
     domain,
     http: { code: null, alive: null, error: null },
     ru: { code: null, state: "pending", error: null },
-    rkn: { listed: null, error: null },
+    rkn: { listed: null, error: null, checkedAt: null, resultUrl: null, summaryTitle: null },
+    availability: {
+      ok: null,
+      ruOk: null,
+      ruTotal: null,
+      error: null,
+      checkedAt: null,
+      resultUrl: null,
+      summaryTitle: null,
+    },
+    network: { ip: null, asn: null, provider: null, score: null, ratingUrl: null },
     yandex: pendingYandex(),
     google: pendingGoogle(),
   }
@@ -203,6 +236,8 @@ function readCheck(domain: string, value: unknown): DomainCheck {
   const http = isRecord(value.http) ? value.http : {}
   const ru = isRecord(value.ru) ? value.ru : {}
   const rkn = isRecord(value.rkn) ? value.rkn : {}
+  const availability = isRecord(value.availability) ? value.availability : {}
+  const network = isRecord(value.network) ? value.network : {}
   const yandex = isRecord(value.yandex) ? value.yandex : {}
   return {
     domain,
@@ -219,6 +254,25 @@ function readCheck(domain: string, value: unknown): DomainCheck {
     rkn: {
       listed: nullableBoolean(rkn.listed),
       error: nullableString(rkn.error),
+      checkedAt: nullableString(rkn.checked_at),
+      resultUrl: nullableString(rkn.result_url),
+      summaryTitle: nullableString(rkn.summary_title),
+    },
+    availability: {
+      ok: nullableBoolean(availability.ok),
+      ruOk: nullableNumber(availability.ru_ok),
+      ruTotal: nullableNumber(availability.ru_total),
+      error: nullableString(availability.error),
+      checkedAt: nullableString(availability.checked_at),
+      resultUrl: nullableString(availability.result_url),
+      summaryTitle: nullableString(availability.summary_title),
+    },
+    network: {
+      ip: nullableString(network.ip),
+      asn: nullableNumber(network.asn),
+      provider: nullableString(network.provider),
+      score: nullableNumber(network.score),
+      ratingUrl: nullableString(network.rating_url),
     },
     yandex: readYandex(yandex),
     google: readGoogle(value.google),
@@ -253,10 +307,13 @@ export function loadRows(): { checkedAt: string | null; rows: DomainCheck[] } {
 export function matchesFilter(row: DomainCheck, filter: FilterId): boolean {
   if (filter === "all") return true
   if (filter === "ru") {
+    if (row.availability.ok === false) return true
+    if (row.availability.ok === true) return false
     if (row.ru.state === "pending" || row.ru.state === "no-probe") return false
     if (row.ru.state === "done") return row.ru.code !== 200
     return row.ru.error !== "нет токена Globalping"
   }
+  if (filter === "blocked") return row.availability.ok === false
   if (filter === "rkn") return row.rkn.listed === true
   return row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false
 }
@@ -340,9 +397,62 @@ export function formatIndexed(value: number): string {
   return numberFormat.format(value)
 }
 
+export function rknLabel(row: DomainCheck): string {
+  if (row.rkn.listed === true) return "в списках"
+  if (row.rkn.listed === false) return "OK"
+  if (row.rkn.error && row.rkn.error !== "реестр РКН не получен") return row.rkn.error
+  return "ожидание"
+}
+
+export function blockLabel(row: DomainCheck): string {
+  if (row.rkn.listed === true) return "Есть совпадение в списках ограничений"
+  if (row.rkn.listed === false) return "Блокировок нет"
+  if (row.rkn.error && row.rkn.error !== "реестр РКН не получен") return row.rkn.error
+  return "Блокировки ещё не проверялись"
+}
+
+export function networkLine(row: DomainCheck): string {
+  const parts: string[] = []
+  const checkedAt = row.availability.checkedAt || row.rkn.checkedAt
+  if (checkedAt) {
+    const date = new Date(checkedAt)
+    if (!Number.isNaN(date.getTime())) {
+      parts.push(
+        date.toLocaleString("ru-RU", {
+          day: "2-digit",
+          month: "2-digit",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+        }),
+      )
+    }
+  }
+  if (row.network.ip) parts.push(row.network.ip)
+  if (row.network.provider) parts.push(row.network.provider)
+  if (row.network.asn) parts.push(`AS${row.network.asn}`)
+  if (row.network.score !== null) {
+    parts.push(`${row.network.score.toLocaleString("ru-RU", { maximumFractionDigits: 1 })}/100`)
+  }
+  return parts.join(" · ")
+}
+
+export function availabilityLabel(row: DomainCheck): string {
+  if (row.availability.ok === true) return "OK"
+  if (row.availability.ok === false) {
+    if (row.availability.ruOk !== null && row.availability.ruTotal) {
+      return `${row.availability.ruOk}/${row.availability.ruTotal}`
+    }
+    return "нет"
+  }
+  if (row.availability.error) return row.availability.error
+  return "ожидание"
+}
+
 export function rowHasProblem(row: DomainCheck): boolean {
   if ((row.http.code !== null || row.http.error !== null) && row.http.code !== 503) return true
-  if (row.ru.state === "done" && row.ru.code !== 200) return true
+  if (row.availability.ok === false) return true
+  if (row.availability.ok === null && row.ru.state === "done" && row.ru.code !== 200) return true
   if (row.rkn.listed === true) return true
   return row.yandex.dropped.length > 0 || row.yandex.missing.length > 0 || row.yandex.home === false
 }

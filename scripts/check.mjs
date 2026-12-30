@@ -239,36 +239,6 @@ async function checkRu(domain, token) {
   }
 }
 
-async function loadRkn() {
-  try {
-    const response = await fetch("https://rknweb.ru/api/v3/domains/", {
-      headers: { accept: "application/json" },
-      signal: AbortSignal.timeout(60000),
-    })
-    if (!response.ok) return { error: "реестр РКН не получен" }
-    const body = await readJsonResponse(response)
-    if (!body || typeof body !== "object") return { error: "реестр РКН не получен" }
-    if (!Array.isArray(body) && typeof body.error === "string") {
-      return { error: "реестр РКН не получен" }
-    }
-    const set = new Set()
-    const values = Array.isArray(body) ? body : Object.values(body)
-    for (const value of values) {
-      if (typeof value === "string") {
-        const domain = normalizeDomain(value)
-        if (domain) set.add(domain)
-      } else if (value && typeof value === "object" && typeof value.domain === "string") {
-        const domain = normalizeDomain(value.domain)
-        if (domain) set.add(domain)
-      }
-    }
-    if (set.size === 0) return { error: "реестр РКН не получен" }
-    return { set }
-  } catch {
-    return { error: "реестр РКН не получен" }
-  }
-}
-
 // Новый refresh_token из ответа Яндекса не записываем: это секрет, его место в окружении.
 async function yandexToken() {
   const refresh = process.env.YANDEX_REFRESH_TOKEN?.trim() ?? ""
@@ -438,10 +408,12 @@ async function main() {
   const previous = await previousGoogle()
   const yandexPrevious = await previousBlock("yandex")
   const httpPrevious = await previousBlock("http")
-  const [httpList, ruList, rkn, google] = await Promise.all([
+  const rknPrevious = await previousBlock("rkn")
+  const availabilityPrevious = await previousBlock("availability")
+  const networkPrevious = await previousBlock("network")
+  const [httpList, ruList, google] = await Promise.all([
     mapPool(domains, 6, (domain) => checkHttp(domain)),
     mapPool(domains, 3, (domain) => checkRu(domain, token)),
-    loadRkn(),
     loadGoogleIndex(domains, previous).catch((error) => {
       console.error(error instanceof Error ? error.message : "Проверка Google не выполнена.")
       return new Map()
@@ -454,9 +426,21 @@ async function main() {
       domain,
       http: publishedHttp(httpList[index], httpPrevious.get(domain)),
       ru: ruList[index],
-      rkn: rkn.set
-        ? { listed: rkn.set.has(normalizeDomain(domain)), error: null }
-        : { listed: null, error: rkn.error },
+      rkn: rknPrevious.get(domain) ?? { listed: null, error: null },
+      availability: availabilityPrevious.get(domain) ?? {
+        ok: null,
+        ru_ok: null,
+        ru_total: null,
+        error: null,
+        checked_at: null,
+      },
+      network: networkPrevious.get(domain) ?? {
+        ip: null,
+        asn: null,
+        provider: null,
+        score: null,
+        rating_url: null,
+      },
       yandex: yandexPrevious.get(domain) ?? {
         indexed: null,
         total: null,
@@ -493,7 +477,7 @@ async function main() {
   }).length
   const alive = status.domains.filter((item) => item.http.alive).length
   const noProbe = status.domains.filter((item) => item.ru.state === "no-probe").length
-  const listed = status.domains.filter((item) => item.rkn.listed).length
+  const listed = status.domains.filter((item) => item.rkn?.listed).length
   const yandexHome = status.domains.filter((item) => item.yandex.home === true).length
   const googleIndexed = status.domains.filter((item) => item.google.indexed === true).length
   const googleMissing = status.domains.filter((item) => item.google.indexed === false).length

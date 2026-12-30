@@ -1,0 +1,97 @@
+name: RKN and availability
+
+on:
+  schedule:
+    # Once a day at 06:30 UTC (08:30 Kyiv), after the daily site check.
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      domains:
+        description: "Домены через запятую. Пусто — проверить все."
+        required: false
+        type: string
+      resume:
+        description: "true — продолжить только с доменов без свежей проверки."
+        required: false
+        type: string
+        default: "false"
+      pass:
+        description: "Номер прохода общего цикла."
+        required: false
+        type: string
+        default: "1"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.domains != '' && 'rkn-check-manual' || 'rkn-check' }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Check RKN and availability
+        env:
+          RKP_API_KEY: ${{ secrets.RKP_API_KEY }}
+          DOMAINS: ${{ inputs.domains }}
+          RKN_RESUME: ${{ inputs.resume == 'true' && 'true' || 'false' }}
+        run: |
+          if [ -n "$DOMAINS" ]; then
+            node scripts/rkn-check.mjs ${DOMAINS//,/ }
+          elif [ "$RKN_RESUME" = "true" ]; then
+            node scripts/rkn-check.mjs --resume
+          else
+            node scripts/rkn-check.mjs
+          fi
+
+      - name: Commit status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/status.json
+          if git diff --cached --quiet; then
+            echo "status.json unchanged"
+            exit 0
+          fi
+          git commit -m "Update RKN and availability"
+          git push origin HEAD:main
+
+  continue:
+    needs: check
+    if: always() && (github.event.inputs.domains == null || github.event.inputs.domains == '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Continue remaining domains
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECK_RESULT: ${{ needs.check.result }}
+          PASS: ${{ inputs.pass || '1' }}
+        run: node scripts/rkn-continue.mjs
