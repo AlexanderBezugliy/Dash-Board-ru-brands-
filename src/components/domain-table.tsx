@@ -54,6 +54,13 @@ function blockBadgeClass(tone: "alive" | "alarm" | "quiet"): string {
   return `${base} border-gray-200 bg-transparent text-muted-foreground dark:border-gray-700`
 }
 
+function blockPanelClass(tone: "alive" | "alarm" | "quiet"): string {
+  const base = "mb-4 rounded-lg border p-3 text-sm text-gray-700 dark:text-gray-300"
+  if (tone === "alive") return `${base} border-alive/50 bg-alive/10`
+  if (tone === "alarm") return `${base} border-alarm/50 bg-alarm/10`
+  return `${base} border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900`
+}
+
 function HttpCell({ row }: { row: DomainCheck }) {
   if (row.http.code === null && row.http.alive === null && row.http.error === null) {
     return <span className={toneClass("quiet")}>ожидание</span>
@@ -96,20 +103,21 @@ function formatCheckTime(value: string | null): string {
 }
 
 function RknDetails({ row }: { row: DomainCheck }) {
-  const resultUrl = row.availability.resultUrl || row.rkn.resultUrl
   const checkedAt = row.availability.checkedAt || row.rkn.checkedAt
   const summary = row.availability.summaryTitle || row.rkn.summaryTitle
   const network = networkLine(row)
-  if (!checkedAt && !resultUrl && !summary) {
+  if (!checkedAt && !summary) {
     return (
-      <p className="mb-3 text-sm text-gray-500 dark:text-gray-400">
-        РКН и доступность ещё не проверялись.
-      </p>
+      <div className={blockPanelClass("quiet")}>
+        <p className="text-sm text-gray-500 dark:text-gray-400">
+          РКН и доступность ещё не проверялись.
+        </p>
+      </div>
     )
   }
   const tone = blockTone(row)
   return (
-    <div className="mb-4 text-sm text-gray-700 dark:text-gray-300">
+    <div className={blockPanelClass(tone)}>
       <p>
         <span className={blockBadgeClass(tone)}>{blockLabel(row)}</span>
       </p>
@@ -141,33 +149,6 @@ function RknDetails({ row }: { row: DomainCheck }) {
           : ""}
       </p>
       {summary ? <p className="mt-1 text-gray-600 dark:text-gray-400">{summary}</p> : null}
-      {resultUrl ? (
-        <p className="mt-1">
-          Источник:{" "}
-          <a
-            href={resultUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="underline-offset-2 hover:underline"
-            onClick={(event) => event.stopPropagation()}
-          >
-            Роскомпозор
-          </a>
-        </p>
-      ) : (
-        <p className="mt-1">
-          Источник:{" "}
-          <a
-            href="https://roskompozor.ru/"
-            target="_blank"
-            rel="noreferrer"
-            className="underline-offset-2 hover:underline"
-            onClick={(event) => event.stopPropagation()}
-          >
-            Роскомпозор
-          </a>
-        </p>
-      )}
     </div>
   )
 }
