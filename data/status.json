@@ -1586,7 +1586,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.558Z",
+        "checked_at": "2027-01-01T20:03:49.532Z",
         "pages": [
           "https://surecaz.com/",
           "https://surecaz.com/vyvod-na-mir/",
@@ -1747,7 +1747,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.590Z",
+        "checked_at": "2027-01-01T20:03:49.564Z",
         "pages": [
           "https://rucazrank.com/",
           "https://rucazrank.com/avtomaty-mir/",
@@ -1908,7 +1908,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.683Z",
+        "checked_at": "2027-01-01T20:03:51.667Z",
         "pages": [
           "https://slotvyvod.com/",
           "https://slotvyvod.com/spisok-luchshih/",
@@ -2069,7 +2069,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.728Z",
+        "checked_at": "2027-01-01T20:03:51.685Z",
         "pages": [
           "https://vyvodcasino.com/",
           "https://vyvodcasino.com/popolnenie-megafon/",
@@ -2228,7 +2228,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.729Z",
+        "checked_at": "2027-01-01T20:03:51.783Z",
         "pages": [
           "https://avtomatyru.com/",
           "https://avtomatyru.com/avtomaty-sms/",
@@ -2243,10 +2243,8 @@
           "https://avtomatyru.com/top-3/",
           "https://avtomatyru.com/vyvod-tinkoff/"
         ],
-        "dropped": [
-          "https://avtomatyru.com/vyvod-tinkoff/"
-        ],
-        "previous_checked_at": "2026-12-29T12:58:35.465Z",
+        "dropped": [],
+        "previous_checked_at": null,
         "titles": {
           "https://avtomatyru.com/kontrol-igry/": "Безопасная игра: личные лимиты, самоисключение и помощь",
           "https://avtomatyru.com/avtomaty-sms/": "Игровые автоматы — пополнение через смс на деньги",
@@ -2255,8 +2253,7 @@
           "https://avtomatyru.com/spisok-chestnyh/": "Список честных казино онлайн — без обмана и с контролем",
           "https://avtomatyru.com/redakciya/": "Что за ресурс: редакция и принципы подготовки обзоров",
           "https://avtomatyru.com/kontakty/": "Контакты редакции: как написать авторам справочника",
-          "https://avtomatyru.com/": "Игровые автоматы на деньги — лучшие с выводом на карту",
-          "https://avtomatyru.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф без комиссии"
+          "https://avtomatyru.com/": "Игровые автоматы на деньги — лучшие с выводом на карту"
         }
       },
       "google": {
@@ -2391,7 +2388,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.846Z",
+        "checked_at": "2027-01-01T20:03:51.961Z",
         "pages": [
           "https://topsloty.com/",
           "https://topsloty.com/megafon/",
@@ -2551,7 +2548,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.870Z",
+        "checked_at": "2027-01-01T20:03:52.031Z",
         "pages": [
           "https://avtomatyrf.com/",
           "https://avtomatyrf.com/top-2026/",
@@ -2712,7 +2709,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:25.903Z",
+        "checked_at": "2027-01-01T20:03:52.068Z",
         "pages": [
           "https://rfcazrank.com/",
           "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/",
@@ -2873,7 +2870,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:26.012Z",
+        "checked_at": "2027-01-01T20:03:52.259Z",
         "pages": [
           "https://nadengirf.com/",
           "https://nadengirf.com/na-realnye-dengi/",
@@ -3034,7 +3031,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2026-12-30T21:12:26.029Z",
+        "checked_at": "2027-01-01T20:03:52.350Z",
         "pages": [
           "https://igradengi.com/",
           "https://igradengi.com/reyting-kazino-onlayn-2026/",
