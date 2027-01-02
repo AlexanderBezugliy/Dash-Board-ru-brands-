@@ -6452,14 +6452,13 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:57.568Z",
+        "checked_at": "2027-01-02T17:27:31.054Z",
         "pages": [
           "https://gidkaz.com/",
-          "https://gidkaz.com/reytingi-luchshih-kazino/",
           "https://gidkaz.com/luchshie-avtomaty-na-dengi/",
           "https://gidkaz.com/top-chestnyh/",
           "https://gidkaz.com/top-onlayn-kazino/",
@@ -6469,20 +6468,24 @@
           "https://gidkaz.com/usloviya-ispolzovaniya/",
           "https://gidkaz.com/obrabotka-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://gidkaz.com/reytingi-luchshih-kazino/"
+        ],
+        "dropped": [
+          "https://gidkaz.com/reytingi-luchshih-kazino/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:57.568Z",
         "titles": {
-          "https://gidkaz.com/reytingi-luchshih-kazino/": "Рейтинги лучших казино по отзывам игроков и на деньги",
-          "https://gidkaz.com/top-chestnyh/": "ТОП честных онлайн казино — ТОП 10 для новичков",
-          "https://gidkaz.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы 2026 года с высокой отдачей",
-          "https://gidkaz.com/obrabotka-dannyh/": "Политика обработки данных: что известно сайту о посетителях",
           "https://gidkaz.com/kontrol-igry/": "Ответственная игра: лимиты, пауза, самоисключение и помощь",
-          "https://gidkaz.com/usloviya-ispolzovaniya/": "Условия использования сайта: порядок работы с материалами",
+          "https://gidkaz.com/": "Рейтинг интернет казино для России: рубли и биткоин на 2026 год",
           "https://gidkaz.com/top-onlayn-kazino/": "Рейтинг интернет казино онлайн: на деньги и мобильные",
+          "https://gidkaz.com/luchshie-avtomaty-na-dengi/": "Лучшие игровые автоматы 2026 года с высокой отдачей",
+          "https://gidkaz.com/top-chestnyh/": "ТОП честных онлайн казино — ТОП 10 для новичков",
+          "https://gidkaz.com/obrabotka-dannyh/": "Политика обработки данных: что известно сайту о посетителях",
+          "https://gidkaz.com/usloviya-ispolzovaniya/": "Условия использования сайта: порядок работы с материалами",
           "https://gidkaz.com/o-kompanii/": "О справочнике Рейтинг интернет казино: задачи и подход",
           "https://gidkaz.com/pomoshch/": "Как связаться с редакцией справочника Рейтинг интернет казино",
-          "https://gidkaz.com/": "Рейтинг интернет казино для России: рубли и биткоин на 2026 год"
+          "https://gidkaz.com/reytingi-luchshih-kazino/": "Рейтинги лучших казино по отзывам игроков и на деньги"
         }
       },
       "google": {
@@ -6613,14 +6616,13 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:57.741Z",
+        "checked_at": "2027-01-02T17:27:31.262Z",
         "pages": [
           "https://ruskaz.com/",
-          "https://ruskaz.com/top-kazino-na-dengi/",
           "https://ruskaz.com/igrovye-apparaty-na-dengi/",
           "https://ruskaz.com/top-kazino-rossiya/",
           "https://ruskaz.com/napisat-nam/",
@@ -6630,20 +6632,23 @@
           "https://ruskaz.com/privacy/"
         ],
         "missing": [
-          "https://ruskaz.com/kazino-popolnenie-ot-50-rubley/"
+          "https://ruskaz.com/kazino-popolnenie-ot-50-rubley/",
+          "https://ruskaz.com/top-kazino-na-dengi/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://ruskaz.com/top-kazino-na-dengi/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:57.741Z",
         "titles": {
           "https://ruskaz.com/top-kazino-rossiya/": "ТОП казино россия на сегодня: лицензированные площадки",
           "https://ruskaz.com/napisat-nam/": "Связаться с редакцией ТОП Казино России: вопросы и замечания",
-          "https://ruskaz.com/top-kazino-na-dengi/": "Интернет казино на деньги для телефона: как выбрать",
           "https://ruskaz.com/privacy/": "Политика конфиденциальности ТОП Казино России: данные",
           "https://ruskaz.com/soglashenie/": "Пользовательское соглашение сайта ТОП Казино России",
           "https://ruskaz.com/otvetstvennaya-igra/": "Ответственная игра: свои лимиты, паузы и куда обратиться",
           "https://ruskaz.com/o-proekte/": "О справочнике ТОП Казино России: цели и принципы обзоров",
           "https://ruskaz.com/igrovye-apparaty-na-dengi/": "Игровые аппараты на деньги — лучшие онлайн от 10 рублей",
-          "https://ruskaz.com/": "ТОП казино россии на деньги: рейтинг площадок 2026"
+          "https://ruskaz.com/": "ТОП казино россии на деньги: рейтинг площадок 2026",
+          "https://ruskaz.com/top-kazino-na-dengi/": "Интернет казино на деньги для телефона: как выбрать"
         }
       },
       "google": {
@@ -6774,14 +6779,13 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:59.472Z",
+        "checked_at": "2027-01-02T17:27:32.734Z",
         "pages": [
           "https://igrocaz.com/",
-          "https://igrocaz.com/realnye-dengi-za-registratsiyu/",
           "https://igrocaz.com/spisok-novyh-kazino/",
           "https://igrocaz.com/novoe-onlayn/",
           "https://igrocaz.com/kazino-na-dengi-kivi/",
@@ -6791,9 +6795,13 @@
           "https://igrocaz.com/polzovatelskoe-soglashenie/",
           "https://igrocaz.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://igrocaz.com/realnye-dengi-za-registratsiyu/"
+        ],
+        "dropped": [
+          "https://igrocaz.com/realnye-dengi-za-registratsiyu/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:59.472Z",
         "titles": {
           "https://igrocaz.com/novoe-onlayn/": "Новое казино онлайн: новинка для начинающих на 2026 год",
           "https://igrocaz.com/kazino-na-dengi-kivi/": "Казино на деньги киви: отзывы и играть на андроид",
@@ -6803,8 +6811,8 @@
           "https://igrocaz.com/redakciya/": "Справочник Играющие казино: кто его ведёт и для чего",
           "https://igrocaz.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение сайта Играющие казино",
           "https://igrocaz.com/otvetstvennaya-igra/": "Игра как досуг: границы трат, время и самоисключение",
-          "https://igrocaz.com/realnye-dengi-za-registratsiyu/": "Игровые автоматы на реальные деньги за регистрацию",
-          "https://igrocaz.com/obratnaya-svyaz/": "Написать в редакцию Играющих казино: вопросы и правки"
+          "https://igrocaz.com/obratnaya-svyaz/": "Написать в редакцию Играющих казино: вопросы и правки",
+          "https://igrocaz.com/realnye-dengi-za-registratsiyu/": "Игровые автоматы на реальные деньги за регистрацию"
         }
       },
       "google": {
@@ -6939,7 +6947,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:59.401Z",
+        "checked_at": "2027-01-02T17:27:32.766Z",
         "pages": [
           "https://godnykazik.com/",
           "https://godnykazik.com/top-onlayn-kazino/",
@@ -6956,16 +6964,16 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://godnykazik.com/otvetstvennaya-igra/": "Игра без вреда: бюджет, перерывы и помощь при зависимости",
-          "https://godnykazik.com/o-proekte/": "О справочнике Самые Надежные Казино: цели и принципы работы",
-          "https://godnykazik.com/usloviya-ispolzovaniya/": "Правила пользования сайтом: условия работы с обзорами",
+          "https://godnykazik.com/luchshie-mobilnye-kazino/": "Лучшие мобильные онлайн казино — рейтинг надежных слотов",
+          "https://godnykazik.com/": "Самые надежные онлайн казино 2026 — лучшие на рубли",
+          "https://godnykazik.com/reyting-litsenzionnyh-kazino/": "Рейтинг лицензионных казино — лучшие и лицензированные",
           "https://godnykazik.com/politika-konfidencialnosti/": "Конфиденциальность: как сайт хранит данные посетителей",
           "https://godnykazik.com/svyaz/": "Написать в редакцию Самых Надежных Казино: вопросы и правки",
           "https://godnykazik.com/top-onlayn-kazino/": "ТОП онлайн казино россии — российские слоты сейчас",
-          "https://godnykazik.com/reyting-litsenzionnyh-kazino/": "Рейтинг лицензионных казино — лучшие и лицензированные",
-          "https://godnykazik.com/na-realnye-dengi-na-kartu/": "Игровые автоматы на деньги на карту — онлайн, без верификации",
-          "https://godnykazik.com/luchshie-mobilnye-kazino/": "Лучшие мобильные онлайн казино — рейтинг надежных слотов",
-          "https://godnykazik.com/": "Самые надежные онлайн казино 2026 — лучшие на рубли"
+          "https://godnykazik.com/o-proekte/": "О справочнике Самые Надежные Казино: цели и принципы работы",
+          "https://godnykazik.com/otvetstvennaya-igra/": "Игра без вреда: бюджет, перерывы и помощь при зависимости",
+          "https://godnykazik.com/usloviya-ispolzovaniya/": "Правила пользования сайтом: условия работы с обзорами",
+          "https://godnykazik.com/na-realnye-dengi-na-kartu/": "Игровые автоматы на деньги на карту — онлайн, без верификации"
         }
       },
       "google": {
@@ -7100,7 +7108,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:59.454Z",
+        "checked_at": "2027-01-02T17:27:32.786Z",
         "pages": [
           "https://avtomatytop.com/",
           "https://avtomatytop.com/luchshie-kazino-na-dengi/",
@@ -7117,14 +7125,14 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://avtomatytop.com/kontakty/": "Как написать редакции Автоматов без KYC: вопросы и правки",
+          "https://avtomatytop.com/zashchita-igroka/": "Игра под контролем: лимиты, самоисключение и поддержка",
+          "https://avtomatytop.com/top-onlayn-kazino/": "ТОП рейтинг казино — слоты и бонус за пополнение счета",
           "https://avtomatytop.com/luchshie-kazino-na-dengi/": "Лучшие онлайн казино на реальные деньги — на что смотреть",
+          "https://avtomatytop.com/kontakty/": "Как написать редакции Автоматов без KYC: вопросы и правки",
           "https://avtomatytop.com/obrabotka-dannyh/": "Какие данные собирает сайт и как их защищает: конфиденциальность",
           "https://avtomatytop.com/o-nas/": "Справочник Автоматы без KYC: чем занимается редакция",
           "https://avtomatytop.com/usloviya/": "Правила пользования сайтом Автоматы без KYC и материалами",
           "https://avtomatytop.com/": "Игровые автоматы с выводом без верификации документов",
-          "https://avtomatytop.com/top-onlayn-kazino/": "ТОП рейтинг казино — слоты и бонус за пополнение счета",
-          "https://avtomatytop.com/zashchita-igroka/": "Игра под контролем: лимиты, самоисключение и поддержка",
           "https://avtomatytop.com/top-2026/": "ТОП сайтов казино 2026 — мастерград и стратегиум",
           "https://avtomatytop.com/russkoe-kazino-onlayn/": "Русское казино онлайн — лицензия и интернет казино для русских"
         }
@@ -7261,7 +7269,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:59.718Z",
+        "checked_at": "2027-01-02T17:27:33.032Z",
         "pages": [
           "https://ofickazik.com/",
           "https://ofickazik.com/top-onlayn-kazino/",
@@ -7422,7 +7430,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:59.736Z",
+        "checked_at": "2027-01-02T17:27:33.013Z",
         "pages": [
           "https://kaz100.com/",
           "https://kaz100.com/reyting-10-luchshih-onlayn-kazino/",
@@ -7442,10 +7450,10 @@
         "titles": {
           "https://kaz100.com/obrabotka-dannyh/": "Обработка данных посетителей: какие сведения получает сайт",
           "https://kaz100.com/pravila/": "Правила сайта: как пользоваться обзорами и подборками",
-          "https://kaz100.com/na-realnye-dengi/": "Лучшие игровые автоматы онлайн на деньги — рейтинг без обмана",
-          "https://kaz100.com/pomoshch/": "Контакты редакции: как написать с вопросом или уточнением",
           "https://kaz100.com/reyting-10-luchshih-onlayn-kazino/": "Рейтинг лучших онлайн казино на деньги с большой отдачей",
           "https://kaz100.com/kazino-popolnenie-ot-50-rubley/": "Казино от 50 рублей — депозит и лучшие казино без вложений",
+          "https://kaz100.com/na-realnye-dengi/": "Лучшие игровые автоматы онлайн на деньги — рейтинг без обмана",
+          "https://kaz100.com/pomoshch/": "Контакты редакции: как написать с вопросом или уточнением",
           "https://kaz100.com/bezopasnaya-igra/": "Безопасная игра: личный бюджет, перерывы и куда обратиться",
           "https://kaz100.com/": "Казино минимальный депозит 100 рублей — с чего начать в 2026"
         }
@@ -7582,7 +7590,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:59.869Z",
+        "checked_at": "2027-01-02T17:27:33.053Z",
         "pages": [
           "https://topslotru.com/",
           "https://topslotru.com/luchshie-mobilnye-kazino/",
@@ -7739,15 +7747,14 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:00.037Z",
+        "checked_at": "2027-01-02T17:27:33.260Z",
         "pages": [
           "https://bestslotru.com/",
           "https://bestslotru.com/spisok-kazino-rossii/",
-          "https://bestslotru.com/reyting-luchshih-internet-kazino/",
           "https://bestslotru.com/luchshee-na-realnye-dengi/",
           "https://bestslotru.com/avtomaty-vyvod-vtb/",
           "https://bestslotru.com/svyaz/",
@@ -7756,9 +7763,13 @@
           "https://bestslotru.com/pravila/",
           "https://bestslotru.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://bestslotru.com/reyting-luchshih-internet-kazino/"
+        ],
+        "dropped": [
+          "https://bestslotru.com/reyting-luchshih-internet-kazino/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:00.037Z",
         "titles": {
           "https://bestslotru.com/avtomaty-vyvod-vtb/": "Игровые автоматы с выводом на втб — онлайн на карту",
           "https://bestslotru.com/": "Казино слоты онлайн — ТОП слотов и игры 2026",
@@ -7768,8 +7779,8 @@
           "https://bestslotru.com/otvetstvennaya-igra/": "Разумный подход к слотам: бюджет, паузы и где искать помощь",
           "https://bestslotru.com/o-kompanii/": "О справочнике Лучшие Онлайн Слоты: цели и подход к обзорам",
           "https://bestslotru.com/svyaz/": "Связь с редакцией Лучших Онлайн Слотов: письмо и вопросы",
-          "https://bestslotru.com/reyting-luchshih-internet-kazino/": "Рейтинг лучших интернет казино — ТОП 10 на 2026 год",
-          "https://bestslotru.com/luchshee-na-realnye-dengi/": "Лучшее казино на реальные деньги для новичков и мобильных"
+          "https://bestslotru.com/luchshee-na-realnye-dengi/": "Лучшее казино на реальные деньги для новичков и мобильных",
+          "https://bestslotru.com/reyting-luchshih-internet-kazino/": "Рейтинг лучших интернет казино — ТОП 10 на 2026 год"
         }
       },
       "google": {
@@ -7904,7 +7915,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:00.068Z",
+        "checked_at": "2027-01-02T17:27:33.280Z",
         "pages": [
           "https://rubkaz.com/",
           "https://rubkaz.com/igrovoy-avtomat-na-dengi-sberbank/",
@@ -7921,6 +7932,7 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://rubkaz.com/igrovoy-avtomat-na-dengi-sberbank/": "Игровой автомат на деньги: Сбербанк карта и вывод без верификации",
           "https://rubkaz.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение ТОП Казино на рубли: правила сайта",
           "https://rubkaz.com/igra-bez-riska/": "Ответственная игра: границы бюджета, паузы и поддержка",
           "https://rubkaz.com/zashchita-dannyh/": "Защита данных на ТОП Казино на рубли: что известно сайту",
@@ -7929,7 +7941,6 @@
           "https://rubkaz.com/top-2026/": "ТОП казино 2026 года: ТОП 10 онлайн и критерии отбора",
           "https://rubkaz.com/promokod-kazino/": "Промокод казино: где вводить, что дают и как отыгрывать",
           "https://rubkaz.com/obratnaya-svyaz/": "Контакты редакции ТОП Казино на рубли: вопросы и уточнения",
-          "https://rubkaz.com/igrovoy-avtomat-na-dengi-sberbank/": "Игровой автомат на деньги: Сбербанк карта и вывод без верификации",
           "https://rubkaz.com/": "ТОП казино на рубли 2026: как выбрать площадку с выводом"
         }
       },
