@@ -39,30 +39,31 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 11,
         "total": 11,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:48.314Z",
+        "checked_at": "2027-01-02T17:27:22.833Z",
         "pages": [
           "https://casinotopru.com/",
+          "https://casinotopru.com/mobilnoe-kazino/",
           "https://casinotopru.com/momentalnyy-vyvod/",
           "https://casinotopru.com/popolnenie-mir/",
           "https://casinotopru.com/dlya-novichkov/",
+          "https://casinotopru.com/krupnye-vyigryshi/",
           "https://casinotopru.com/svyaz/",
           "https://casinotopru.com/bezopasnaya-igra/",
           "https://casinotopru.com/o-sajte/",
           "https://casinotopru.com/usloviya/",
           "https://casinotopru.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://casinotopru.com/mobilnoe-kazino/",
-          "https://casinotopru.com/krupnye-vyigryshi/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://casinotopru.com/bezopasnaya-igra/": "Ответственная игра — лимиты, самоисключение и помощь",
+          "https://casinotopru.com/krupnye-vyigryshi/": "Рейтинг казино с крупными выигрышами в слотах 2026",
+          "https://casinotopru.com/mobilnoe-kazino/": "Мобильное казино на деньги без паспорта — рейтинг и ТОП 10",
           "https://casinotopru.com/dlya-novichkov/": "Лучшие казино для новичков с бонусами без депозита 2026",
           "https://casinotopru.com/usloviya/": "Условия использования — правила работы с материалами сайта",
           "https://casinotopru.com/": "ТОП казино онлайн на деньги — подборка площадок на 2026 год",
@@ -175,7 +176,7 @@
         "total": 11,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:48.647Z",
+        "checked_at": "2027-01-02T17:27:23.062Z",
         "pages": [
           "https://cazrank.com/",
           "https://cazrank.com/luchshee-rossiyskoe/",
@@ -193,17 +194,17 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://cazrank.com/kontrol-igry/": "Ответственная игра — лимиты, самоисключение и помощь игроку",
+          "https://cazrank.com/popolnenie-tinkoff/": "Пополнение казино через тинькофф 2026: где вывод денег на карту без обмана",
+          "https://cazrank.com/avtomaty-na-kartu/": "Игровые автоматы с выводом на карту — играть на деньги онлайн",
           "https://cazrank.com/": "Рейтинг казино онлайн на деньги — лучшие площадки 2026 года",
           "https://cazrank.com/luchshee-rossiyskoe/": "Лучшее российское онлайн казино — ТОП проверенных на 2026 год",
           "https://cazrank.com/redakciya/": "О нас — кто ведёт справочник CazRank.com и зачем он нужен",
-          "https://cazrank.com/popolnenie-tinkoff/": "Пополнение казино через тинькофф 2026: где вывод денег на карту без обмана",
           "https://cazrank.com/pravila/": "Условия использования сайта CazRank.com — правила для читателей",
-          "https://cazrank.com/avtomaty-na-kartu/": "Игровые автоматы с выводом на карту — играть на деньги онлайн",
           "https://cazrank.com/popolnenie-sbp/": "Казино с пополнением через систему быстрых платежей на реальные деньги онлайн",
           "https://cazrank.com/obrabotka-dannyh/": "Политика конфиденциальности CazRank.com — как защищены данные",
           "https://cazrank.com/avtomaty-top/": "Игровые автоматы ТОП онлайн: на деньги, по отдаче, с выводом на карту Мир",
-          "https://cazrank.com/obratnaya-svyaz/": "Контакты редакции CazRank.com — связь с командой ресурса",
-          "https://cazrank.com/kontrol-igry/": "Ответственная игра — лимиты, самоисключение и помощь игроку"
+          "https://cazrank.com/obratnaya-svyaz/": "Контакты редакции CazRank.com — связь с командой ресурса"
         }
       },
       "google": {
@@ -304,35 +305,37 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:48.646Z",
+        "checked_at": "2027-01-02T17:27:23.112Z",
         "pages": [
           "https://topkazik.com/",
+          "https://topkazik.com/chestnye/",
+          "https://topkazik.com/avtomaty-bystryy-vyvod/",
           "https://topkazik.com/avtomaty-mts/",
           "https://topkazik.com/bonus-za-registratsiyu/",
           "https://topkazik.com/kontakty/",
           "https://topkazik.com/bezopasnaya-igra/",
           "https://topkazik.com/o-nas/",
-          "https://topkazik.com/pravila/"
-        ],
-        "missing": [
-          "https://topkazik.com/chestnye/",
-          "https://topkazik.com/avtomaty-bystryy-vyvod/",
+          "https://topkazik.com/pravila/",
           "https://topkazik.com/zashchita-dannyh/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://topkazik.com/": "ТОП 10 казино онлайн на деньги — рейтинг России 2026",
+          "https://topkazik.com/zashchita-dannyh/": "Политика конфиденциальности TopKazik.com — данные",
+          "https://topkazik.com/chestnye/": "Честные казино онлайн — какое выбрать из лучших",
           "https://topkazik.com/avtomaty-mts/": "Игровые автоматы, которые оплачиваются с телефона МТС",
           "https://topkazik.com/pravila/": "Правила пользования сайтом TopKazik.com — условия",
           "https://topkazik.com/bezopasnaya-igra/": "Безопасная игра: лимиты, самоисключение и помощь игроку",
           "https://topkazik.com/kontakty/": "Контакты редакции TopKazik.com — связаться с нами",
           "https://topkazik.com/o-nas/": "О проекте TopKazik.com — независимый обзор казино",
           "https://topkazik.com/bonus-za-registratsiyu/": "Казино с бонусом за регистрацию без депозита — ТОП",
-          "https://topkazik.com/": "ТОП 10 казино онлайн на деньги — рейтинг России 2026"
+          "https://topkazik.com/avtomaty-bystryy-vyvod/": "Игровые автоматы с быстрым выводом на карту Мир"
         }
       },
       "google": {
@@ -463,37 +466,41 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:48.710Z",
+        "checked_at": "2027-01-02T17:27:23.105Z",
         "pages": [
           "https://obzorcaz.com/",
-          "https://obzorcaz.com/kriptokazino/",
           "https://obzorcaz.com/vyvod-na-kartu/",
           "https://obzorcaz.com/popolnenie-s-telefona/",
-          "https://obzorcaz.com/na-android/",
           "https://obzorcaz.com/svyaz/",
           "https://obzorcaz.com/zashchita-igroka/",
           "https://obzorcaz.com/o-nas/",
           "https://obzorcaz.com/pravila/",
           "https://obzorcaz.com/politika-konfidencialnosti/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://obzorcaz.com/kriptokazino/",
+          "https://obzorcaz.com/na-android/"
+        ],
+        "dropped": [
+          "https://obzorcaz.com/kriptokazino/",
+          "https://obzorcaz.com/na-android/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:48.710Z",
         "titles": {
-          "https://obzorcaz.com/o-nas/": "О проекте — чем занимается обзорный справочник",
-          "https://obzorcaz.com/kriptokazino/": "Крипто казино без верификации — лучшие площадки 2026 года",
-          "https://obzorcaz.com/pravila/": "Пользовательское соглашение — правила работы с сайтом",
           "https://obzorcaz.com/popolnenie-s-telefona/": "Казино пополнение с телефона 2026 — с баланса и Самсунг",
-          "https://obzorcaz.com/na-android/": "Казино на андроид — онлайн на реальные деньги с выводом",
+          "https://obzorcaz.com/": "Рейтинг лучших казино на реальные деньги по отзывам игроков",
+          "https://obzorcaz.com/vyvod-na-kartu/": "Казино с выводом на карту Сбербанка — быстро и онлайн",
+          "https://obzorcaz.com/o-nas/": "О проекте — чем занимается обзорный справочник",
+          "https://obzorcaz.com/pravila/": "Пользовательское соглашение — правила работы с сайтом",
           "https://obzorcaz.com/zashchita-igroka/": "Осознанная игра — лимиты, пауза и где получить поддержку",
           "https://obzorcaz.com/svyaz/": "Связаться с редакцией — контакты и обратная связь",
           "https://obzorcaz.com/politika-konfidencialnosti/": "Политика приватности — как сайт обращается с данными",
-          "https://obzorcaz.com/vyvod-na-kartu/": "Казино с выводом на карту Сбербанка — быстро и онлайн",
-          "https://obzorcaz.com/": "Рейтинг лучших казино на реальные деньги по отзывам игроков"
+          "https://obzorcaz.com/kriptokazino/": "Крипто казино без верификации — лучшие площадки 2026 года",
+          "https://obzorcaz.com/na-android/": "Казино на андроид — онлайн на реальные деньги с выводом"
         }
       },
       "google": {
@@ -628,12 +635,12 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:48.937Z",
+        "checked_at": "2027-01-02T17:27:23.314Z",
         "pages": [
           "https://allkazino.com/",
           "https://allkazino.com/avtomaty-sber/",
+          "https://allkazino.com/bez-pasporta/",
           "https://allkazino.com/minimalnyy-depozit/",
-          "https://allkazino.com/reyting-avtomatov/",
           "https://allkazino.com/kontakty/",
           "https://allkazino.com/igra-bez-riska/",
           "https://allkazino.com/o-proekte/",
@@ -641,11 +648,14 @@
           "https://allkazino.com/privacy/"
         ],
         "missing": [
-          "https://allkazino.com/bez-pasporta/"
+          "https://allkazino.com/reyting-avtomatov/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://allkazino.com/reyting-avtomatov/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:48.937Z",
         "titles": {
+          "https://allkazino.com/bez-pasporta/": "Казино без паспорта на деньги — с быстрым выводом",
           "https://allkazino.com/": "Казино на деньги онлайн — рейтинг и ТОП с выводом на 2026 год",
           "https://allkazino.com/privacy/": "Политика данных AllKazino.com — что собирает сайт и зачем",
           "https://allkazino.com/usloviya-ispolzovaniya/": "Условия использования AllKazino.com — правила для посетителей",
@@ -653,8 +663,8 @@
           "https://allkazino.com/minimalnyy-depozit/": "ТОП казино с минимальным депозитом — на реальные деньги в руб",
           "https://allkazino.com/igra-bez-riska/": "Игра без риска — как держать азарт под контролем",
           "https://allkazino.com/avtomaty-sber/": "Игровые автоматы с выводом на карту сбербанка — на реальные деньги",
-          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей",
-          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник"
+          "https://allkazino.com/o-proekte/": "О проекте AllKazino.com — зачем нужен независимый справочник",
+          "https://allkazino.com/reyting-avtomatov/": "Игровые автоматы: рейтинг лучших сайтов с высокой отдачей"
         }
       },
       "google": {
@@ -785,34 +795,36 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:49.004Z",
+        "checked_at": "2027-01-02T17:27:23.380Z",
         "pages": [
           "https://cazlist.com/",
+          "https://cazlist.com/vyvod-sber/",
           "https://cazlist.com/depozit-50/",
+          "https://cazlist.com/bezdepositnyy-bonus/",
+          "https://cazlist.com/bitkoin-kazino/",
           "https://cazlist.com/svyaz/",
           "https://cazlist.com/kontrol-igry/",
           "https://cazlist.com/o-sajte/",
           "https://cazlist.com/polzovatelskoe-soglashenie/",
           "https://cazlist.com/politika-konfidencialnosti/"
         ],
-        "missing": [
-          "https://cazlist.com/vyvod-sber/",
-          "https://cazlist.com/bezdepositnyy-bonus/",
-          "https://cazlist.com/bitkoin-kazino/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://cazlist.com/bitkoin-kazino/": "Биткоин казино на русском языке — с моментальным выводом",
           "https://cazlist.com/depozit-50/": "Казино с минимальным депозитом 50 рублей — без комиссии",
           "https://cazlist.com/svyaz/": "Как связаться с редакцией ТОП казино — форма и почта",
           "https://cazlist.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение ТОП казино — правила сайта",
           "https://cazlist.com/o-sajte/": "О сайте ТОП казино — чем занимается наш справочник",
           "https://cazlist.com/politika-konfidencialnosti/": "Политика конфиденциальности ТОП казино — работа с данными",
           "https://cazlist.com/kontrol-igry/": "Игра без вреда: самоконтроль, лимиты и где искать помощь",
+          "https://cazlist.com/vyvod-sber/": "Казино с выводом на карту сбербанка — на деньги и с телефона",
+          "https://cazlist.com/bezdepositnyy-bonus/": "Бездепозитный бонус казино на реальные деньги — 2026",
           "https://cazlist.com/": "Список казино онлайн: новые и проверенные площадки 2026"
         }
       },
@@ -944,34 +956,37 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 6,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:48.987Z",
+        "checked_at": "2027-01-02T17:27:23.378Z",
         "pages": [
           "https://freshcaz.com/",
+          "https://freshcaz.com/po-vyplatam/",
           "https://freshcaz.com/popolnenie-sber/",
+          "https://freshcaz.com/horoshaya-otdacha/",
+          "https://freshcaz.com/avtomaty-top-10/",
           "https://freshcaz.com/kontakty/",
+          "https://freshcaz.com/otvetstvennaya-igra/",
           "https://freshcaz.com/redakciya/",
           "https://freshcaz.com/soglashenie/",
           "https://freshcaz.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://freshcaz.com/po-vyplatam/",
-          "https://freshcaz.com/horoshaya-otdacha/",
-          "https://freshcaz.com/avtomaty-top-10/",
-          "https://freshcaz.com/otvetstvennaya-igra/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://freshcaz.com/": "Новые казино 2026 — онлайн на деньги, ТОП и рейтинг",
+          "https://freshcaz.com/po-vyplatam/": "ТОП онлайн казино на реальные деньги по выплатам и отзывам",
           "https://freshcaz.com/kontakty/": "Как связаться с редакцией Новые Казино — контакты",
+          "https://freshcaz.com/avtomaty-top-10/": "Игровые автоматы онлайн: ТОП 10 в казино на деньги",
           "https://freshcaz.com/zashchita-dannyh/": "Защита данных на сайте Новые Казино — как мы их храним",
           "https://freshcaz.com/redakciya/": "Редакция Новые Казино — кто готовит обзоры и подборки",
+          "https://freshcaz.com/otvetstvennaya-igra/": "Ответственная игра: контроль лимитов и поддержка при риске",
           "https://freshcaz.com/soglashenie/": "Пользовательское соглашение — правила работы с материалами",
-          "https://freshcaz.com/popolnenie-sber/": "Казино, где можно пополнить баланс через Сбер картой или СБП"
+          "https://freshcaz.com/popolnenie-sber/": "Казино, где можно пополнить баланс через Сбер картой или СБП",
+          "https://freshcaz.com/horoshaya-otdacha/": "Игровые автоматы с хорошей отдачей — высокий процент и ТОП"
         }
       },
       "google": {
@@ -1102,14 +1117,16 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:49.225Z",
+        "checked_at": "2027-01-02T17:27:23.589Z",
         "pages": [
           "https://legalcaz.com/",
           "https://legalcaz.com/bez-verifikatsii-vyvod/",
+          "https://legalcaz.com/top-2026/",
+          "https://legalcaz.com/depozit-ot-100/",
           "https://legalcaz.com/legalnoe/",
           "https://legalcaz.com/napisat-nam/",
           "https://legalcaz.com/otvetstvennaya-igra/",
@@ -1117,21 +1134,20 @@
           "https://legalcaz.com/usloviya-ispolzovaniya/",
           "https://legalcaz.com/obrabotka-dannyh/"
         ],
-        "missing": [
-          "https://legalcaz.com/top-2026/",
-          "https://legalcaz.com/depozit-ot-100/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://legalcaz.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, пауза и поддержка при зависимости",
+          "https://legalcaz.com/top-2026/": "ТОП казино 2026 в россии — рейтинг лицензионных на деньги",
           "https://legalcaz.com/legalnoe/": "Легальное казино: рейтинг площадок с лицензией без обмана",
           "https://legalcaz.com/napisat-nam/": "Как написать в редакцию Казино с Лицензией — контакты",
           "https://legalcaz.com/bez-verifikatsii-vyvod/": "Казино без верификации и паспорта с выводом выигрышей на карту",
           "https://legalcaz.com/usloviya-ispolzovaniya/": "Условия использования сайта: правила для читателей и материалов",
           "https://legalcaz.com/o-sajte/": "О сайте Казино с Лицензией — независимый обзорный справочник",
           "https://legalcaz.com/": "Казино с лицензией — ТОП 10 лучших казино 2026 года",
-          "https://legalcaz.com/obrabotka-dannyh/": "Обработка данных на сайте — политика приватности читателей"
+          "https://legalcaz.com/obrabotka-dannyh/": "Обработка данных на сайте — политика приватности читателей",
+          "https://legalcaz.com/depozit-ot-100/": "Игровые автоматы с депозитом от 100 рублей — вывод на карту"
         }
       },
       "google": {
@@ -1262,15 +1278,16 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:49.286Z",
+        "checked_at": "2027-01-02T17:27:23.687Z",
         "pages": [
           "https://turbovyvod.com/",
           "https://turbovyvod.com/reyting-avtomatov-online/",
           "https://turbovyvod.com/avtomaty-megafon/",
+          "https://turbovyvod.com/bez-depozita/",
           "https://turbovyvod.com/napisat-nam/",
           "https://turbovyvod.com/igra-bez-riska/",
           "https://turbovyvod.com/o-kompanii/",
@@ -1278,7 +1295,6 @@
           "https://turbovyvod.com/obrabotka-dannyh/"
         ],
         "missing": [
-          "https://turbovyvod.com/bez-depozita/",
           "https://turbovyvod.com/top-1/"
         ],
         "dropped": [],
@@ -1290,6 +1306,7 @@
           "https://turbovyvod.com/obrabotka-dannyh/": "Обработка данных на Турбо Вывод — политика приватности",
           "https://turbovyvod.com/usloviya/": "Условия пользования сайтом Турбо Вывод — правила чтения",
           "https://turbovyvod.com/napisat-nam/": "Написать в Турбо Вывод — контакты для вопросов и отзывов",
+          "https://turbovyvod.com/bez-depozita/": "Казино без депозита — бонусы и лицензионные площадки",
           "https://turbovyvod.com/avtomaty-megafon/": "Игровые автоматы: оплата с Мегафон без верификации",
           "https://turbovyvod.com/reyting-avtomatov-online/": "Рейтинг игровых автоматов онлайн на деньги — ТОП 2026"
         }
@@ -1422,14 +1439,16 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:49.372Z",
+        "checked_at": "2027-01-02T17:27:23.665Z",
         "pages": [
           "https://realbablo.com/",
+          "https://realbablo.com/top-bystryy-vyvod/",
           "https://realbablo.com/ruletka/",
+          "https://realbablo.com/na-telefon/",
           "https://realbablo.com/zarubezhnye/",
           "https://realbablo.com/obratnaya-svyaz/",
           "https://realbablo.com/zashchita-igroka/",
@@ -1437,17 +1456,16 @@
           "https://realbablo.com/pravila/",
           "https://realbablo.com/privacy/"
         ],
-        "missing": [
-          "https://realbablo.com/top-bystryy-vyvod/",
-          "https://realbablo.com/na-telefon/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://realbablo.com/zashchita-igroka/": "Защита игрока: лимиты, перерывы и где получить поддержку",
           "https://realbablo.com/privacy/": "Privacy Real Bablo.com — как сайт обращается с данными",
+          "https://realbablo.com/na-telefon/": "Лучшее казино на телефон — ТОП без верификации и с мини-депозитом",
+          "https://realbablo.com/zashchita-igroka/": "Защита игрока: лимиты, перерывы и где получить поддержку",
           "https://realbablo.com/pravila/": "Правила сайта Real Bablo.com — условия для читателей",
           "https://realbablo.com/o-proekte/": "О проекте Real Bablo.com — чем занимается обзорный справочник",
+          "https://realbablo.com/top-bystryy-vyvod/": "ТОП казино с быстрым выводом без паспорта — честные площадки",
           "https://realbablo.com/zarubezhnye/": "Лучшие зарубежные онлайн казино — ТОП новых и популярных",
           "https://realbablo.com/ruletka/": "Казино рулетка на рубли с минимальным депозитом — рейтинг",
           "https://realbablo.com/obratnaya-svyaz/": "Контакты Real Bablo.com — как написать редакции справочника",
