@@ -19804,37 +19804,42 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:18.012Z",
+        "checked_at": "2027-01-02T17:27:47.306Z",
         "pages": [
           "https://topcasino-rf.com/",
           "https://topcasino-rf.com/vyvod-na-kartu/",
-          "https://topcasino-rf.com/popolnenie-mir/",
-          "https://topcasino-rf.com/kazino-igrat/",
           "https://topcasino-rf.com/bitkoin-kazino/",
           "https://topcasino-rf.com/kontakty/",
           "https://topcasino-rf.com/igra-bez-riska/",
           "https://topcasino-rf.com/o-nas/",
-          "https://topcasino-rf.com/usloviya-ispolzovaniya/",
+          "https://topcasino-rf.com/usloviya-ispolzovaniya/"
+        ],
+        "missing": [
+          "https://topcasino-rf.com/popolnenie-mir/",
+          "https://topcasino-rf.com/kazino-igrat/",
           "https://topcasino-rf.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topcasino-rf.com/popolnenie-mir/",
+          "https://topcasino-rf.com/kazino-igrat/",
+          "https://topcasino-rf.com/privacy/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:18.012Z",
         "titles": {
-          "https://topcasino-rf.com/kazino-igrat/": "Казино онлайн играть: с чего начать и что проверить",
+          "https://topcasino-rf.com/vyvod-na-kartu/": "Игровые автоматы с выводом на карту Виза и рубли",
           "https://topcasino-rf.com/usloviya-ispolzovaniya/": "Условия использования и пользовательское соглашение",
-          "https://topcasino-rf.com/privacy/": "Политика конфиденциальности: данные и файлы cookie",
           "https://topcasino-rf.com/o-nas/": "О нас: кто стоит за сайтом и для кого он нужен",
-          "https://topcasino-rf.com/popolnenie-mir/": "Казино с пополнением через карту мир без обмана",
           "https://topcasino-rf.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://topcasino-rf.com/bitkoin-kazino/": "Биткоин казино на русском языке: слоты и демо",
-          "https://topcasino-rf.com/vyvod-na-kartu/": "Игровые автоматы с выводом на карту Виза и рубли",
           "https://topcasino-rf.com/kontakty/": "Контакты: как написать в службу поддержки сайта",
-          "https://topcasino-rf.com/": "ТОП лучших казино: ТОП-10 для новичков на деньги"
+          "https://topcasino-rf.com/": "ТОП лучших казино: ТОП-10 для новичков на деньги",
+          "https://topcasino-rf.com/popolnenie-mir/": "Казино с пополнением через карту мир без обмана",
+          "https://topcasino-rf.com/kazino-igrat/": "Казино онлайн играть: с чего начать и что проверить",
+          "https://topcasino-rf.com/privacy/": "Политика конфиденциальности: данные и файлы cookie"
         }
       },
       "google": {
@@ -19965,37 +19970,40 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:18.095Z",
+        "checked_at": "2027-01-02T17:27:47.521Z",
         "pages": [
           "https://topcasino-ru.com/",
           "https://topcasino-ru.com/reyting-avtomatov/",
           "https://topcasino-ru.com/momentalnyy-vyvod/",
           "https://topcasino-ru.com/bez-pasporta/",
-          "https://topcasino-ru.com/luchshee-na-telefon/",
           "https://topcasino-ru.com/obratnaya-svyaz/",
           "https://topcasino-ru.com/igra-bez-riska/",
           "https://topcasino-ru.com/o-kompanii/",
           "https://topcasino-ru.com/pravila/",
           "https://topcasino-ru.com/obrabotka-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://topcasino-ru.com/luchshee-na-telefon/"
+        ],
+        "dropped": [
+          "https://topcasino-ru.com/luchshee-na-telefon/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:18.095Z",
         "titles": {
+          "https://topcasino-ru.com/": "ТОП лучших казино 2027 для новичков: рейтинг на деньги",
           "https://topcasino-ru.com/obratnaya-svyaz/": "Контакты редакции: поддержка и помощь читателям",
           "https://topcasino-ru.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
           "https://topcasino-ru.com/pravila/": "Условия использования сайта и пользовательское соглашение",
-          "https://topcasino-ru.com/": "ТОП лучших казино 2027 для новичков: рейтинг на деньги",
           "https://topcasino-ru.com/o-kompanii/": "О нас: кто ведёт справочник и зачем он нужен",
-          "https://topcasino-ru.com/luchshee-na-telefon/": "Казино на телефон: рейтинг честных для игры на деньги",
           "https://topcasino-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://topcasino-ru.com/bez-pasporta/": "Казино на деньги без паспорта: где дают играть без обмана",
           "https://topcasino-ru.com/reyting-avtomatov/": "Рейтинг игровых автоматов онлайн: ТОП легальных в России",
-          "https://topcasino-ru.com/momentalnyy-vyvod/": "Казино с моментальным выводом денег на карту и через СБП"
+          "https://topcasino-ru.com/momentalnyy-vyvod/": "Казино с моментальным выводом денег на карту и через СБП",
+          "https://topcasino-ru.com/luchshee-na-telefon/": "Казино на телефон: рейтинг честных для игры на деньги"
         }
       },
       "google": {
@@ -20126,37 +20134,42 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.268Z",
+        "checked_at": "2027-01-02T17:27:48.928Z",
         "pages": [
           "https://casinotop-ru.com/",
-          "https://casinotop-ru.com/avtomaty-s-vyvodom/",
           "https://casinotop-ru.com/realnye-dengi/",
-          "https://casinotop-ru.com/novye-kazino/",
           "https://casinotop-ru.com/depozit-100/",
           "https://casinotop-ru.com/obratnaya-svyaz/",
           "https://casinotop-ru.com/igra-bez-riska/",
           "https://casinotop-ru.com/o-sajte/",
-          "https://casinotop-ru.com/polzovatelskoe-soglashenie/",
           "https://casinotop-ru.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://casinotop-ru.com/avtomaty-s-vyvodom/",
+          "https://casinotop-ru.com/novye-kazino/",
+          "https://casinotop-ru.com/polzovatelskoe-soglashenie/"
+        ],
+        "dropped": [
+          "https://casinotop-ru.com/avtomaty-s-vyvodom/",
+          "https://casinotop-ru.com/novye-kazino/",
+          "https://casinotop-ru.com/polzovatelskoe-soglashenie/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:20.268Z",
         "titles": {
           "https://casinotop-ru.com/depozit-100/": "Казино от 100 рублей: депозит и игра на деньги онлайн",
           "https://casinotop-ru.com/realnye-dengi/": "Казино на реальные деньги с выводом на русском языке",
           "https://casinotop-ru.com/konfidencialnost/": "Политика конфиденциальности и защита данных сайта",
-          "https://casinotop-ru.com/polzovatelskoe-soglashenie/": "Условия использования: правила пользования сайтом",
           "https://casinotop-ru.com/igra-bez-riska/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://casinotop-ru.com/obratnaya-svyaz/": "Контакты редакции — связаться со службой поддержки",
           "https://casinotop-ru.com/o-sajte/": "О нас — кто стоит за справочником Casino TOP Ru",
-          "https://casinotop-ru.com/novye-kazino/": "Рейтинг новых казино среди лучших казино 2027",
+          "https://casinotop-ru.com/": "ТОП лучших казино на деньги для новичков — ТОП-10 2027",
           "https://casinotop-ru.com/avtomaty-s-vyvodom/": "Игровые автоматы с быстрым выводом на карту — проверенные",
-          "https://casinotop-ru.com/": "ТОП лучших казино на деньги для новичков — ТОП-10 2027"
+          "https://casinotop-ru.com/novye-kazino/": "Рейтинг новых казино среди лучших казино 2027",
+          "https://casinotop-ru.com/polzovatelskoe-soglashenie/": "Условия использования: правила пользования сайтом"
         }
       },
       "google": {
@@ -20291,7 +20304,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.407Z",
+        "checked_at": "2027-01-02T17:27:48.979Z",
         "pages": [
           "https://vivod-casino.com/",
           "https://vivod-casino.com/reyting-kazino/",
@@ -20308,13 +20321,13 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://vivod-casino.com/polzovatelskoe-soglashenie/": "Условия использования: правовые рамки и соглашение",
           "https://vivod-casino.com/": "Казино с быстрым выводом средств: ТОП на 2027 год",
           "https://vivod-casino.com/o-kompanii/": "О нас: кто ведёт сайт и чем он полезен читателям",
           "https://vivod-casino.com/bonus-za-registraciyu/": "Казино с бонусом за регистрацию — онлайн, 2027",
           "https://vivod-casino.com/privacy/": "Политика конфиденциальности: защита данных и cookie",
           "https://vivod-casino.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение, помощь",
           "https://vivod-casino.com/reyting-kazino/": "Рейтинг казино по выплатам: обзор и мнения игроков",
-          "https://vivod-casino.com/polzovatelskoe-soglashenie/": "Условия использования: правовые рамки и соглашение",
           "https://vivod-casino.com/napisat-nam/": "Контакты редакции: поддержка и помощь читателям",
           "https://vivod-casino.com/avtomaty-sberbank/": "Игровые автоматы сбербанк: вывод на карту в рублях",
           "https://vivod-casino.com/avtomaty-za-registraciyu/": "Игровые автоматы на реальные деньги за регистрацию"
@@ -20448,16 +20461,14 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.424Z",
+        "checked_at": "2027-01-02T17:27:48.976Z",
         "pages": [
           "https://fastcaz-ru.com/",
           "https://fastcaz-ru.com/reyting-kazino/",
-          "https://fastcaz-ru.com/oplata-megafon/",
-          "https://fastcaz-ru.com/novye-kazino/",
           "https://fastcaz-ru.com/luchshee-na-telefon/",
           "https://fastcaz-ru.com/svyaz/",
           "https://fastcaz-ru.com/otvetstvennaya-igra/",
@@ -20465,20 +20476,26 @@
           "https://fastcaz-ru.com/usloviya-ispolzovaniya/",
           "https://fastcaz-ru.com/zashchita-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://fastcaz-ru.com/oplata-megafon/",
+          "https://fastcaz-ru.com/novye-kazino/"
+        ],
+        "dropped": [
+          "https://fastcaz-ru.com/oplata-megafon/",
+          "https://fastcaz-ru.com/novye-kazino/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:20.424Z",
         "titles": {
           "https://fastcaz-ru.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и cookie",
           "https://fastcaz-ru.com/usloviya-ispolzovaniya/": "Условия использования сайта и пользовательское соглашение",
           "https://fastcaz-ru.com/svyaz/": "Контакты и связь с редакцией Fastcaz RU",
           "https://fastcaz-ru.com/redakciya/": "О нас: кто стоит за сайтом Fastcaz RU",
           "https://fastcaz-ru.com/otvetstvennaya-igra/": "Ответственная игра: лимиты и самоисключение игроку",
-          "https://fastcaz-ru.com/oplata-megafon/": "Игровые автоматы с пополнением через мегафон без верификации",
-          "https://fastcaz-ru.com/novye-kazino/": "Новые казино на деньги: на что смотреть перед игрой",
           "https://fastcaz-ru.com/luchshee-na-telefon/": "Лучшие мобильные онлайн казино: слоты и рейтинг",
           "https://fastcaz-ru.com/reyting-kazino/": "Рейтинг онлайн казино по отзывам и репутации",
-          "https://fastcaz-ru.com/": "Казино с быстрым выводом средств на карту Сбербанка"
+          "https://fastcaz-ru.com/": "Казино с быстрым выводом средств на карту Сбербанка",
+          "https://fastcaz-ru.com/oplata-megafon/": "Игровые автоматы с пополнением через мегафон без верификации",
+          "https://fastcaz-ru.com/novye-kazino/": "Новые казино на деньги: на что смотреть перед игрой"
         }
       },
       "google": {
@@ -20609,37 +20626,45 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 4,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.570Z",
+        "checked_at": "2027-01-02T17:27:49.212Z",
         "pages": [
           "https://topcasino-2027.com/",
-          "https://topcasino-2027.com/luchshie-sloty/",
           "https://topcasino-2027.com/reyting-na-dengi/",
+          "https://topcasino-2027.com/o-nas/",
+          "https://topcasino-2027.com/usloviya-ispolzovaniya/"
+        ],
+        "missing": [
+          "https://topcasino-2027.com/luchshie-sloty/",
           "https://topcasino-2027.com/bez-pasporta/",
           "https://topcasino-2027.com/popolnenie-sms/",
           "https://topcasino-2027.com/obratnaya-svyaz/",
           "https://topcasino-2027.com/bezopasnaya-igra/",
-          "https://topcasino-2027.com/o-nas/",
-          "https://topcasino-2027.com/usloviya-ispolzovaniya/",
           "https://topcasino-2027.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topcasino-2027.com/luchshie-sloty/",
+          "https://topcasino-2027.com/bez-pasporta/",
+          "https://topcasino-2027.com/popolnenie-sms/",
+          "https://topcasino-2027.com/obratnaya-svyaz/",
+          "https://topcasino-2027.com/bezopasnaya-igra/",
+          "https://topcasino-2027.com/privacy/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:20.570Z",
         "titles": {
-          "https://topcasino-2027.com/bez-pasporta/": "Казино без верификации и паспорта с выводом выигрышей",
-          "https://topcasino-2027.com/privacy/": "Политика конфиденциальности: данные и файлы cookie",
           "https://topcasino-2027.com/o-nas/": "О нас: кто стоит за сайтом и для чего он создан",
           "https://topcasino-2027.com/usloviya-ispolzovaniya/": "Условия использования сайта и правовые положения",
-          "https://topcasino-2027.com/obratnaya-svyaz/": "Контакты редакции: связь, помощь и служба поддержки",
           "https://topcasino-2027.com/reyting-na-dengi/": "Рейтинг казино онлайн на деньги: проверенные и надежные",
-          "https://topcasino-2027.com/popolnenie-sms/": "Интернет казино: пополнить по смс с баланса телефона",
+          "https://topcasino-2027.com/": "ТОП казино 2027: как читать рейтинг и что проверить",
           "https://topcasino-2027.com/luchshie-sloty/": "Лучшие слоты на деньги: игровые автоматы и приложения",
+          "https://topcasino-2027.com/bez-pasporta/": "Казино без верификации и паспорта с выводом выигрышей",
+          "https://topcasino-2027.com/popolnenie-sms/": "Интернет казино: пополнить по смс с баланса телефона",
+          "https://topcasino-2027.com/obratnaya-svyaz/": "Контакты редакции: связь, помощь и служба поддержки",
           "https://topcasino-2027.com/bezopasnaya-igra/": "Ответственная игра: лимиты и самоисключение для игрока",
-          "https://topcasino-2027.com/": "ТОП казино 2027: как читать рейтинг и что проверить"
+          "https://topcasino-2027.com/privacy/": "Политика конфиденциальности: данные и файлы cookie"
         }
       },
       "google": {
@@ -20774,7 +20799,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.725Z",
+        "checked_at": "2027-01-02T17:27:49.249Z",
         "pages": [
           "https://bestcasino-ru.com/",
           "https://bestcasino-ru.com/reyting-avtomatov/",
@@ -20792,14 +20817,14 @@
         "previous_checked_at": null,
         "titles": {
           "https://bestcasino-ru.com/politika-konfidencialnosti/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://bestcasino-ru.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
           "https://bestcasino-ru.com/reyting-avtomatov/": "Рейтинг игровых автоматов по отдаче: слоты и отзывы",
+          "https://bestcasino-ru.com/realnye-dengi/": "Онлайн казино на реальные деньги: быстрый вывод",
           "https://bestcasino-ru.com/o-kompanii/": "О нас: чем занимается сайт BEST Casino и для кого он",
           "https://bestcasino-ru.com/usloviya/": "Условия использования BEST Casino и пользовательское соглашение",
           "https://bestcasino-ru.com/depozit-50/": "Казино с минимальным депозитом 50 рублей и от 100",
-          "https://bestcasino-ru.com/realnye-dengi/": "Онлайн казино на реальные деньги: быстрый вывод",
           "https://bestcasino-ru.com/popolnenie-megafon/": "Казино: пополнение с телефона Мегафон без обмана",
           "https://bestcasino-ru.com/obratnaya-svyaz/": "Связаться с BEST Casino: контакты и служба поддержки",
-          "https://bestcasino-ru.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
           "https://bestcasino-ru.com/": "ТОП казино 2027: как читать рейтинг и сверять кассу"
         }
       },
@@ -20935,7 +20960,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.811Z",
+        "checked_at": "2027-01-02T17:27:49.268Z",
         "pages": [
           "https://na-dengi-casino.com/",
           "https://na-dengi-casino.com/top-kazino/",
@@ -21092,11 +21117,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:20.842Z",
+        "checked_at": "2027-01-02T17:27:49.465Z",
         "pages": [
           "https://top-na-dengi.com/",
           "https://top-na-dengi.com/luchshie-sloty/",
@@ -21104,25 +21129,29 @@
           "https://top-na-dengi.com/vyvod-na-kartu/",
           "https://top-na-dengi.com/popolnenie-mts/",
           "https://top-na-dengi.com/kontakty/",
-          "https://top-na-dengi.com/igra-bez-riska/",
           "https://top-na-dengi.com/o-sajte/",
-          "https://top-na-dengi.com/usloviya/",
+          "https://top-na-dengi.com/usloviya/"
+        ],
+        "missing": [
+          "https://top-na-dengi.com/igra-bez-riska/",
           "https://top-na-dengi.com/obrabotka-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://top-na-dengi.com/igra-bez-riska/",
+          "https://top-na-dengi.com/obrabotka-dannyh/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:20.842Z",
         "titles": {
           "https://top-na-dengi.com/": "Казино на реальные деньги с выводом: игры и касса",
+          "https://top-na-dengi.com/kontakty/": "Контакты: служба поддержки и связь с редакцией",
           "https://top-na-dengi.com/top-kazino/": "ТОП 10 казино — лучшие площадки для игры в 2027",
           "https://top-na-dengi.com/usloviya/": "Условия использования — пользовательское соглашение",
-          "https://top-na-dengi.com/obrabotka-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
           "https://top-na-dengi.com/vyvod-na-kartu/": "Казино с выводом на карту: рейтинг площадок на рубли",
           "https://top-na-dengi.com/popolnenie-mts/": "Игровые автоматы с оплатой с телефона МТС",
           "https://top-na-dengi.com/o-sajte/": "О нас: сайт, компания и принципы работы ресурса",
-          "https://top-na-dengi.com/igra-bez-riska/": "Ответственная игра — лимиты и самоисключение игроку",
           "https://top-na-dengi.com/luchshie-sloty/": "Лучшие онлайн слоты этого года — выбор на 2027",
-          "https://top-na-dengi.com/kontakty/": "Контакты: служба поддержки и связь с редакцией"
+          "https://top-na-dengi.com/igra-bez-riska/": "Ответственная игра — лимиты и самоисключение игроку",
+          "https://top-na-dengi.com/obrabotka-dannyh/": "Политика конфиденциальности: данные и файлы cookie"
         }
       },
       "google": {
@@ -21253,11 +21282,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:21.135Z",
+        "checked_at": "2027-01-02T17:27:49.519Z",
         "pages": [
           "https://nadengitop.com/",
           "https://nadengitop.com/luchshie-sloty/",
@@ -21267,23 +21296,26 @@
           "https://nadengitop.com/obratnaya-svyaz/",
           "https://nadengitop.com/zashchita-igroka/",
           "https://nadengitop.com/o-kompanii/",
-          "https://nadengitop.com/polzovatelskoe-soglashenie/",
+          "https://nadengitop.com/polzovatelskoe-soglashenie/"
+        ],
+        "missing": [
           "https://nadengitop.com/zashchita-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://nadengitop.com/zashchita-dannyh/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:21.135Z",
         "titles": {
           "https://nadengitop.com/reyting-luchshih/": "Рейтинг лучших казино: лицензия, выплаты и бонусы",
-          "https://nadengitop.com/polzovatelskoe-soglashenie/": "Условия использования сайта: правовые положения",
-          "https://nadengitop.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение, помощь игроку",
-          "https://nadengitop.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie",
-          "https://nadengitop.com/o-kompanii/": "О нас: чем занимается независимый обзорный ресурс",
           "https://nadengitop.com/obratnaya-svyaz/": "Контакты: как написать редакции и получить помощь",
           "https://nadengitop.com/luchshie-sloty/": "ТОП лучших слотов: RTP, волатильность и хиты провайдеров",
-          "https://nadengitop.com/luchshee-na-telefon/": "Лучшие мобильные казино для игры на телефоне",
           "https://nadengitop.com/bonus-kazino/": "ТОП бонусы казино 2027 для игроков из России",
-          "https://nadengitop.com/": "Казино на реальные деньги с выводом на карту и СБП"
+          "https://nadengitop.com/polzovatelskoe-soglashenie/": "Условия использования сайта: правовые положения",
+          "https://nadengitop.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение, помощь игроку",
+          "https://nadengitop.com/o-kompanii/": "О нас: чем занимается независимый обзорный ресурс",
+          "https://nadengitop.com/luchshee-na-telefon/": "Лучшие мобильные казино для игры на телефоне",
+          "https://nadengitop.com/": "Казино на реальные деньги с выводом на карту и СБП",
+          "https://nadengitop.com/zashchita-dannyh/": "Политика конфиденциальности: данные и файлы cookie"
         }
       },
       "google": {
