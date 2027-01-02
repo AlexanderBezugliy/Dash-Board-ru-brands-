@@ -31223,29 +31223,37 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 1,
+        "indexed": 9,
         "total": 10,
-        "home": false,
+        "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:36.100Z",
+        "checked_at": "2027-01-02T17:28:03.148Z",
         "pages": [
-          "https://proverennye-casino.com/soglashenie/"
-        ],
-        "missing": [
           "https://proverennye-casino.com/",
           "https://proverennye-casino.com/oplata-megafon/",
-          "https://proverennye-casino.com/depozit-50/",
           "https://proverennye-casino.com/reyting-na-dengi/",
           "https://proverennye-casino.com/po-vyplatam/",
           "https://proverennye-casino.com/kontakty/",
           "https://proverennye-casino.com/otvetstvennaya-igra/",
           "https://proverennye-casino.com/o-kompanii/",
+          "https://proverennye-casino.com/soglashenie/",
           "https://proverennye-casino.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://proverennye-casino.com/depozit-50/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://proverennye-casino.com/soglashenie/": "Условия использования: пользовательское соглашение сайта"
+          "https://proverennye-casino.com/": "Проверенные казино онлайн: честные площадки на 2027 год",
+          "https://proverennye-casino.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://proverennye-casino.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь",
+          "https://proverennye-casino.com/soglashenie/": "Условия использования: пользовательское соглашение сайта",
+          "https://proverennye-casino.com/kontakty/": "Контакты — как написать в поддержку и службу помощи",
+          "https://proverennye-casino.com/oplata-megafon/": "Игровые автоматы с пополнением с мобильного мегафон",
+          "https://proverennye-casino.com/o-kompanii/": "О нас — что за сайт и чем занимается компания",
+          "https://proverennye-casino.com/po-vyplatam/": "ТОП онлайн казино на реальные деньги по выплатам 2027",
+          "https://proverennye-casino.com/reyting-na-dengi/": "Рейтинг казино онлайн на деньги: надежные и проверенные"
         }
       },
       "google": {
@@ -31376,15 +31384,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.527Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:03.312Z",
+        "pages": [
+          "https://casino-proverka.com/",
+          "https://casino-proverka.com/reyting-rossii-sloty/",
+          "https://casino-proverka.com/kazino-s-vyvodom-na-kartu/",
+          "https://casino-proverka.com/bez-pasporta/",
+          "https://casino-proverka.com/na-android/",
+          "https://casino-proverka.com/pomoshch/",
+          "https://casino-proverka.com/zashchita-igroka/",
+          "https://casino-proverka.com/o-kompanii/",
+          "https://casino-proverka.com/polzovatelskoe-soglashenie/",
+          "https://casino-proverka.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casino-proverka.com/na-android/": "Казино на андроид: скачать приложение и играть онлайн",
+          "https://casino-proverka.com/reyting-rossii-sloty/": "Рейтинг казино онлайн для России: слоты на деньги",
+          "https://casino-proverka.com/": "Проверенные казино онлайн: честные площадки на рубли 2027",
+          "https://casino-proverka.com/polzovatelskoe-soglashenie/": "Условия использования сайта: правовые положения",
+          "https://casino-proverka.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://casino-proverka.com/bez-pasporta/": "Казино без верификации паспорта: что нужно знать",
+          "https://casino-proverka.com/kazino-s-vyvodom-na-kartu/": "Казино с выводом денег на карту банка — быстро и просто",
+          "https://casino-proverka.com/pomoshch/": "Контакты редакции: поддержка и помощь читателям",
+          "https://casino-proverka.com/o-kompanii/": "О нас: независимый справочник по онлайн-казино",
+          "https://casino-proverka.com/zashchita-igroka/": "Ответственная игра: лимиты и самоисключение"
+        }
       },
       "google": {
         "indexed": null,
@@ -31514,15 +31545,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.586Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:04.932Z",
+        "pages": [
+          "https://mobilnoe-casino.com/",
+          "https://mobilnoe-casino.com/luchshie-sayty-avtomatov/",
+          "https://mobilnoe-casino.com/chestnye-kazino/",
+          "https://mobilnoe-casino.com/luchshie-kazino-na-dengi/",
+          "https://mobilnoe-casino.com/novye-kazino/",
+          "https://mobilnoe-casino.com/svyaz/",
+          "https://mobilnoe-casino.com/bezopasnaya-igra/",
+          "https://mobilnoe-casino.com/o-sajte/",
+          "https://mobilnoe-casino.com/soglashenie/",
+          "https://mobilnoe-casino.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://mobilnoe-casino.com/luchshie-kazino-na-dengi/": "Лучшее казино на деньги — проверенные площадки без обмана",
+          "https://mobilnoe-casino.com/soglashenie/": "Условия использования сайта — пользовательское соглашение",
+          "https://mobilnoe-casino.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://mobilnoe-casino.com/chestnye-kazino/": "ТОП честных казино 2027 — игры с проверенным RTP без обмана",
+          "https://mobilnoe-casino.com/bezopasnaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь игроку",
+          "https://mobilnoe-casino.com/svyaz/": "Контакты редакции — связь и помощь по материалам сайта",
+          "https://mobilnoe-casino.com/o-sajte/": "О нас — кто стоит за обзорами мобильных казино",
+          "https://mobilnoe-casino.com/novye-kazino/": "Новое казино 2027 года — на что смотреть перед стартом",
+          "https://mobilnoe-casino.com/luchshie-sayty-avtomatov/": "Рейтинг казино: лучшие сайты игровых автоматов на деньги",
+          "https://mobilnoe-casino.com/": "Мобильное казино на деньги без паспорта — вход без верификации"
+        }
       },
       "google": {
         "indexed": null,
@@ -31652,15 +31706,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.567Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:04.961Z",
+        "pages": [
+          "https://topcasino-nadengi.com/",
+          "https://topcasino-nadengi.com/igrayushchie-sloty/",
+          "https://topcasino-nadengi.com/chestnye-kazino/",
+          "https://topcasino-nadengi.com/vyvod-na-sber/",
+          "https://topcasino-nadengi.com/bez-pasporta/",
+          "https://topcasino-nadengi.com/napisat-nam/",
+          "https://topcasino-nadengi.com/bezopasnaya-igra/",
+          "https://topcasino-nadengi.com/o-proekte/",
+          "https://topcasino-nadengi.com/pravila/",
+          "https://topcasino-nadengi.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://topcasino-nadengi.com/napisat-nam/": "Контакты редакции — поддержка и помощь читателям",
+          "https://topcasino-nadengi.com/": "ТОП казино онлайн на деньги: 10 надёжных для новичков",
+          "https://topcasino-nadengi.com/bezopasnaya-igra/": "Ответственная игра: лимиты и самоисключение игрока",
+          "https://topcasino-nadengi.com/igrayushchie-sloty/": "Рейтинг онлайн казино: слоты, играющие хорошо",
+          "https://topcasino-nadengi.com/chestnye-kazino/": "Честные онлайн казино 2027: какое выбрать без обмана",
+          "https://topcasino-nadengi.com/vyvod-na-sber/": "Казино с выводом на карту сбербанка с телефона",
+          "https://topcasino-nadengi.com/pravila/": "Условия использования сайта: пользовательское соглашение",
+          "https://topcasino-nadengi.com/bez-pasporta/": "Казино без верификации: ТОП на телефон и андроид",
+          "https://topcasino-nadengi.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://topcasino-nadengi.com/o-proekte/": "О нас: кто ведёт сайт и зачем он создан"
+        }
       },
       "google": {
         "indexed": null,
@@ -31790,15 +31867,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.727Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.088Z",
+        "pages": [
+          "https://casinodengi-ru.com/",
+          "https://casinodengi-ru.com/nadezhnye-kazino/",
+          "https://casinodengi-ru.com/igrovye-avtomaty/",
+          "https://casinodengi-ru.com/novye-kazino/",
+          "https://casinodengi-ru.com/mobilnoe-kazino/",
+          "https://casinodengi-ru.com/kontakty/",
+          "https://casinodengi-ru.com/bezopasnaya-igra/",
+          "https://casinodengi-ru.com/o-kompanii/",
+          "https://casinodengi-ru.com/soglashenie/",
+          "https://casinodengi-ru.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casinodengi-ru.com/mobilnoe-kazino/": "Мобильные казино онлайн — лицензированные и честные",
+          "https://casinodengi-ru.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://casinodengi-ru.com/nadezhnye-kazino/": "Самые надежные онлайн казино на рубли — рейтинг 2027",
+          "https://casinodengi-ru.com/o-kompanii/": "О нас — кто ведёт сайт и для чего он нужен",
+          "https://casinodengi-ru.com/novye-kazino/": "Новые онлайн казино: рейтинг для новичков на 2027 год",
+          "https://casinodengi-ru.com/bezopasnaya-igra/": "Ответственная игра — лимиты, самоисключение, помощь",
+          "https://casinodengi-ru.com/igrovye-avtomaty/": "Игровые автоматы — лицензионные слоты на деньги",
+          "https://casinodengi-ru.com/soglashenie/": "Условия использования сайта: пользовательское соглашение",
+          "https://casinodengi-ru.com/kontakty/": "Контакты: служба поддержки и помощь по сайту",
+          "https://casinodengi-ru.com/": "ТОП казино онлайн на деньги — 10 лучших на 2027 год"
+        }
       },
       "google": {
         "indexed": null,
@@ -31928,15 +32028,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.767Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 9,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.184Z",
+        "pages": [
+          "https://casinovyvod.com/",
+          "https://casinovyvod.com/avtomaty-na-dengi/",
+          "https://casinovyvod.com/top-kazino-na-dengi/",
+          "https://casinovyvod.com/bez-pasporta/",
+          "https://casinovyvod.com/pomoshch/",
+          "https://casinovyvod.com/zashchita-igroka/",
+          "https://casinovyvod.com/redakciya/",
+          "https://casinovyvod.com/polzovatelskoe-soglashenie/",
+          "https://casinovyvod.com/politika-konfidencialnosti/"
+        ],
+        "missing": [
+          "https://casinovyvod.com/reyting-kazino-onlayn-2027/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casinovyvod.com/redakciya/": "О нас: независимый ресурс о казино с быстрым выводом",
+          "https://casinovyvod.com/pomoshch/": "Связаться с редакцией: контакты и служба поддержки",
+          "https://casinovyvod.com/polzovatelskoe-soglashenie/": "Условия использования — правовые положения и соглашение",
+          "https://casinovyvod.com/bez-pasporta/": "Казино без верификации в России — онлайн и без обмана",
+          "https://casinovyvod.com/avtomaty-na-dengi/": "Игровые автоматы на деньги с моментальными выплатами",
+          "https://casinovyvod.com/zashchita-igroka/": "Ответственная игра — лимиты, самоисключение, помощь",
+          "https://casinovyvod.com/": "Казино с быстрыми выплатами: надёжные площадки онлайн",
+          "https://casinovyvod.com/top-kazino-na-dengi/": "ТОП казино онлайн на деньги — 10 надёжных для новичков",
+          "https://casinovyvod.com/politika-konfidencialnosti/": "Политика конфиденциальности: данные и файлы cookie"
+        }
       },
       "google": {
         "indexed": null,
@@ -32066,15 +32189,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.782Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.223Z",
+        "pages": [
+          "https://casino-vyvod-ru.com/",
+          "https://casino-vyvod-ru.com/top-2027/",
+          "https://casino-vyvod-ru.com/luchshie-avtomaty/",
+          "https://casino-vyvod-ru.com/depozit-100/",
+          "https://casino-vyvod-ru.com/reyting-na-realnye-dengi/",
+          "https://casino-vyvod-ru.com/obratnaya-svyaz/",
+          "https://casino-vyvod-ru.com/zashchita-igroka/",
+          "https://casino-vyvod-ru.com/o-nas/",
+          "https://casino-vyvod-ru.com/pravila/",
+          "https://casino-vyvod-ru.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casino-vyvod-ru.com/top-2027/": "ТОП казино 2027 в россии для россиян — Мастерград",
+          "https://casino-vyvod-ru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги по выплатам и отзывам",
+          "https://casino-vyvod-ru.com/o-nas/": "О нас — кто ведёт справочник и зачем он нужен читателям",
+          "https://casino-vyvod-ru.com/pravila/": "Условия использования — правовые положения и соглашение",
+          "https://casino-vyvod-ru.com/depozit-100/": "Казино, где можно пополнить от 100 рублей, онлайн-ТОП",
+          "https://casino-vyvod-ru.com/": "ТОП казино с быстрым выводом денег — слоты и рейтинг",
+          "https://casino-vyvod-ru.com/zashchita-igroka/": "Ответственная игра — лимиты, самоисключение, помощь игроку",
+          "https://casino-vyvod-ru.com/obratnaya-svyaz/": "Контакты редакции: как написать и получить ответ",
+          "https://casino-vyvod-ru.com/luchshie-avtomaty/": "Лучшие игровые автоматы на деньги для мобильного в России",
+          "https://casino-vyvod-ru.com/zashchita-dannyh/": "Политика конфиденциальности — данные и файлы cookie"
+        }
       },
       "google": {
         "indexed": null,
@@ -32204,15 +32350,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.926Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.367Z",
+        "pages": [
+          "https://casinos-russia.com/",
+          "https://casinos-russia.com/avtomaty-s-vyvodom/",
+          "https://casinos-russia.com/kazino-onlayn-na-dengi-2027/",
+          "https://casinos-russia.com/kazino-sberbank/",
+          "https://casinos-russia.com/bez-pasporta/",
+          "https://casinos-russia.com/svyaz/",
+          "https://casinos-russia.com/bezopasnaya-igra/",
+          "https://casinos-russia.com/o-proekte/",
+          "https://casinos-russia.com/polzovatelskoe-soglashenie/",
+          "https://casinos-russia.com/obrabotka-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casinos-russia.com/bezopasnaya-igra/": "Ответственная игра — лимиты, самоисключение и помощь",
+          "https://casinos-russia.com/polzovatelskoe-soglashenie/": "Условия использования: пользовательское соглашение сайта",
+          "https://casinos-russia.com/kazino-sberbank/": "Казино сбербанк: карта, онлайн-вывод и выплаты денег",
+          "https://casinos-russia.com/svyaz/": "Контакты и служба поддержки: помощь по вопросам сайта",
+          "https://casinos-russia.com/o-proekte/": "О нас: кто ведёт справочник и зачем он нужен читателям",
+          "https://casinos-russia.com/": "Рейтинг онлайн казино россии по выплатам — 2027",
+          "https://casinos-russia.com/avtomaty-s-vyvodom/": "Игровые автоматы с выводом денег на Киви и карту",
+          "https://casinos-russia.com/bez-pasporta/": "Казино без подтверждения паспорта и без обмана",
+          "https://casinos-russia.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://casinos-russia.com/kazino-onlayn-na-dengi-2027/": "Казино на реальные деньги 2027: азартные игры без обмана"
+        }
       },
       "google": {
         "indexed": null,
@@ -32342,15 +32511,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.965Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.463Z",
+        "pages": [
+          "https://casinorossii.com/",
+          "https://casinorossii.com/momentalnyy-vyvod/",
+          "https://casinorossii.com/novye-kazino/",
+          "https://casinorossii.com/igrat-na-realnye-dengi/",
+          "https://casinorossii.com/igrovoy-avtomat-na-dengi-sberbank/",
+          "https://casinorossii.com/obratnaya-svyaz/",
+          "https://casinorossii.com/kontrol-igry/",
+          "https://casinorossii.com/o-proekte/",
+          "https://casinorossii.com/soglashenie/",
+          "https://casinorossii.com/privacy/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://casinorossii.com/igrat-na-realnye-dengi/": "Казино играть на деньги: где слоты на реальные деньги",
+          "https://casinorossii.com/igrovoy-avtomat-na-dengi-sberbank/": "Игровой автомат на деньги: Сбербанк карта и рубли",
+          "https://casinorossii.com/soglashenie/": "Условия использования: правовые положения и соглашение",
+          "https://casinorossii.com/": "Рейтинг онлайн казино россии по выплатам — 2027",
+          "https://casinorossii.com/momentalnyy-vyvod/": "Игровые автоматы с моментальным выводом денег онлайн",
+          "https://casinorossii.com/privacy/": "Политика конфиденциальности — защита данных и cookie",
+          "https://casinorossii.com/novye-kazino/": "ТОП новых казино — слоты и время выплат, ТОП 24",
+          "https://casinorossii.com/o-proekte/": "О нас: чем занимается сайт и что за компания за ним",
+          "https://casinorossii.com/kontrol-igry/": "Ответственная игра: лимиты, помощь игроку и самоисключение",
+          "https://casinorossii.com/obratnaya-svyaz/": "Контакты — поддержка и служба помощи по сайту"
+        }
       },
       "google": {
         "indexed": null,
@@ -32480,15 +32672,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:58.980Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.510Z",
+        "pages": [
+          "https://top-casino-rf.com/",
+          "https://top-casino-rf.com/nadezhnye-kazino/",
+          "https://top-casino-rf.com/avtomaty-igrat/",
+          "https://top-casino-rf.com/kazino-na-dengi/",
+          "https://top-casino-rf.com/bez-pasporta/",
+          "https://top-casino-rf.com/napisat-nam/",
+          "https://top-casino-rf.com/bezopasnaya-igra/",
+          "https://top-casino-rf.com/o-sajte/",
+          "https://top-casino-rf.com/usloviya/",
+          "https://top-casino-rf.com/zashchita-dannyh/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://top-casino-rf.com/": "ТОП новых казино 2027: слоты и время выплат",
+          "https://top-casino-rf.com/kazino-na-dengi/": "Интернет казино на деньги: игра с телефона и приложение",
+          "https://top-casino-rf.com/usloviya/": "Условия использования: правила и соглашение с читателем",
+          "https://top-casino-rf.com/bez-pasporta/": "Казино, которые выводят без паспорта: отзывы и риски",
+          "https://top-casino-rf.com/bezopasnaya-igra/": "Ответственная игра: лимиты, пауза и помощь игроку",
+          "https://top-casino-rf.com/o-sajte/": "О нас: чем занимается справочник новых казино",
+          "https://top-casino-rf.com/napisat-nam/": "Как связаться с нами: контакты и помощь по сайту",
+          "https://top-casino-rf.com/zashchita-dannyh/": "Политика конфиденциальности: защита данных и cookie",
+          "https://top-casino-rf.com/nadezhnye-kazino/": "Надежные казино 2027: сайты на рубли без обмана",
+          "https://top-casino-rf.com/avtomaty-igrat/": "Игровые автоматы играть онлайн: лучшие слоты сейчас"
+        }
       },
       "google": {
         "indexed": null,
