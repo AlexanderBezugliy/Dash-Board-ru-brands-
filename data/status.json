@@ -3217,7 +3217,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:52.443Z",
+        "checked_at": "2027-01-02T17:27:26.082Z",
         "pages": [
           "https://avtomaty777ru.com/",
           "https://avtomaty777ru.com/top-onlayn-kazino/",
@@ -3235,14 +3235,14 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://avtomaty777ru.com/": "Игровые автоматы 777 для андроид — слоты на настоящие деньги",
+          "https://avtomaty777ru.com/mobilnye-kazino/": "Мобильные казино 2026 — приложения и лицензированные площадки",
+          "https://avtomaty777ru.com/top-onlayn-kazino/": "ТОП лучших онлайн казино — ТОП 10 и как читать рейтинг",
           "https://avtomaty777ru.com/luchshee-kazino-na-dengi/": "Лучшее казино на деньги — проверенные площадки для выигрыша",
           "https://avtomaty777ru.com/politika-konfidencialnosti/": "Политика конфиденциальности — как защищены данные читателей",
           "https://avtomaty777ru.com/otvetstvennaya-igra/": "Осознанная игра: границы, паузы и где искать поддержку",
           "https://avtomaty777ru.com/pomoshch/": "Помощь и контакты — связь с редакцией Автоматов 777",
-          "https://avtomaty777ru.com/o-nas/": "Что такое Автоматы 777 — справочник по слотам и казино",
-          "https://avtomaty777ru.com/top-onlayn-kazino/": "ТОП лучших онлайн казино — ТОП 10 и как читать рейтинг",
-          "https://avtomaty777ru.com/mobilnye-kazino/": "Мобильные казино 2026 — приложения и лицензированные площадки",
-          "https://avtomaty777ru.com/": "Игровые автоматы 777 для андроид — слоты на настоящие деньги"
+          "https://avtomaty777ru.com/o-nas/": "Что такое Автоматы 777 — справочник по слотам и казино"
         }
       },
       "google": {
@@ -3373,14 +3373,13 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:52.659Z",
+        "checked_at": "2027-01-02T17:27:26.312Z",
         "pages": [
           "https://topspinreel.com/",
-          "https://topspinreel.com/kazino-onlayn-na-dengi-2026/",
           "https://topspinreel.com/kazino-ot-100-rubley/",
           "https://topspinreel.com/kazino-onlayn-igrat/",
           "https://topspinreel.com/kontakty/",
@@ -3390,10 +3389,13 @@
           "https://topspinreel.com/obrabotka-dannyh/"
         ],
         "missing": [
+          "https://topspinreel.com/kazino-onlayn-na-dengi-2026/",
           "https://topspinreel.com/reyting-10-luchshih-onlayn-kazino/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topspinreel.com/kazino-onlayn-na-dengi-2026/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:52.659Z",
         "titles": {
           "https://topspinreel.com/o-sajte/": "О сайте Лучшие Игровые Автоматы — зачем нужен справочник",
           "https://topspinreel.com/kazino-ot-100-rubley/": "Казино от 100 рублей — депозит и ставки от 10 на деньги",
@@ -3402,8 +3404,8 @@
           "https://topspinreel.com/kontakty/": "Как написать редакции Лучших Игровых Автоматов — контакты",
           "https://topspinreel.com/kazino-onlayn-igrat/": "Казино онлайн играть — с чего начать новичку",
           "https://topspinreel.com/igra-bez-riska/": "Игра без риска: личные лимиты, паузы и помощь специалистов",
-          "https://topspinreel.com/kazino-onlayn-na-dengi-2026/": "Казино на реальные деньги 2026 — азартные игры без сюрпризов",
-          "https://topspinreel.com/": "Игровые автоматы онлайн: честные слоты и популярные игры"
+          "https://topspinreel.com/": "Игровые автоматы онлайн: честные слоты и популярные игры",
+          "https://topspinreel.com/kazino-onlayn-na-dengi-2026/": "Казино на реальные деньги 2026 — азартные игры без сюрпризов"
         }
       },
       "google": {
@@ -3534,15 +3536,16 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.250Z",
+        "checked_at": "2027-01-02T17:27:28.128Z",
         "pages": [
           "https://popcasinoru.com/",
           "https://popcasinoru.com/top-onlayn-kazino/",
           "https://popcasinoru.com/reyting-na-realnye-dengi/",
+          "https://popcasinoru.com/bez-pasporta/",
           "https://popcasinoru.com/sloty-onlayn-na-dengi/",
           "https://popcasinoru.com/pomoshch/",
           "https://popcasinoru.com/bezopasnaya-igra/",
@@ -3550,20 +3553,19 @@
           "https://popcasinoru.com/polzovatelskoe-soglashenie/",
           "https://popcasinoru.com/privacy/"
         ],
-        "missing": [
-          "https://popcasinoru.com/bez-pasporta/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и отзывы",
           "https://popcasinoru.com/privacy/": "Политика конфиденциальности: какие данные получает сайт",
           "https://popcasinoru.com/o-kompanii/": "О проекте «Популярные Казино»: что это за справочник",
           "https://popcasinoru.com/pomoshch/": "Связаться с редакцией справочника: вопросы, правки, жалобы",
           "https://popcasinoru.com/bezopasnaya-igra/": "Игра в меру: личные лимиты, паузы и самоисключение",
           "https://popcasinoru.com/top-onlayn-kazino/": "ТОП лучших казино на деньги — рейтинг для новичков, ТОП 10",
           "https://popcasinoru.com/sloty-onlayn-na-dengi/": "Слоты онлайн на деньги: честные автоматы, вывод на карту",
-          "https://popcasinoru.com/reyting-na-realnye-dengi/": "Рейтинг казино на реальные деньги: выплаты и отзывы",
           "https://popcasinoru.com/polzovatelskoe-soglashenie/": "Условия пользования сайтом: правила работы с обзорами",
+          "https://popcasinoru.com/bez-pasporta/": "Казино без российского паспорта: онлайн, отзывы и риски",
           "https://popcasinoru.com/": "Популярные казино для игроков: сайты на рубли и деньги"
         }
       },
@@ -3699,7 +3701,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.253Z",
+        "checked_at": "2027-01-02T17:27:28.181Z",
         "pages": [
           "https://stelefona.com/",
           "https://stelefona.com/kazino-onlayn-na-dengi-2026/",
@@ -3860,7 +3862,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.251Z",
+        "checked_at": "2027-01-02T17:27:28.200Z",
         "pages": [
           "https://slotplayru.com/",
           "https://slotplayru.com/novye-kazino-onlayn/",
@@ -4017,16 +4019,15 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.525Z",
+        "checked_at": "2027-01-02T17:27:28.384Z",
         "pages": [
           "https://topnadengi.com/",
           "https://topnadengi.com/sloty-na-dengi/",
           "https://topnadengi.com/top-onlayn-kazino/",
-          "https://topnadengi.com/bonus-kazino/",
           "https://topnadengi.com/svyaz/",
           "https://topnadengi.com/zashchita-igroka/",
           "https://topnadengi.com/o-sajte/",
@@ -4034,10 +4035,13 @@
           "https://topnadengi.com/privacy/"
         ],
         "missing": [
+          "https://topnadengi.com/bonus-kazino/",
           "https://topnadengi.com/spisok-kazino-novye/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topnadengi.com/bonus-kazino/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:54.525Z",
         "titles": {
           "https://topnadengi.com/privacy/": "Политика конфиденциальности — как сайт хранит данные посетителей",
           "https://topnadengi.com/zashchita-igroka/": "Ответственная игра: границы, паузы и где получить помощь",
@@ -4045,9 +4049,9 @@
           "https://topnadengi.com/o-sajte/": "Об издании ТОП Казино на реальные деньги — задачи справочника",
           "https://topnadengi.com/top-onlayn-kazino/": "ТОП рейтинг онлайн казино по выплатам — ТОП-20 надёжных",
           "https://topnadengi.com/svyaz/": "Связаться с редакцией ТОП Казино — вопросы и замечания",
-          "https://topnadengi.com/bonus-kazino/": "Бонус казино на депозит — лучшие предложения для игроков",
           "https://topnadengi.com/sloty-na-dengi/": "Слоты на деньги — играть с карты Сбербанка или Киви",
-          "https://topnadengi.com/": "ТОП казино на реальные деньги — онлайн, рубли, 2026"
+          "https://topnadengi.com/": "ТОП казино на реальные деньги — онлайн, рубли, 2026",
+          "https://topnadengi.com/bonus-kazino/": "Бонус казино на депозит — лучшие предложения для игроков"
         }
       },
       "google": {
@@ -4178,36 +4182,39 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 6,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.557Z",
+        "checked_at": "2027-01-02T17:27:28.443Z",
         "pages": [
           "https://casino100rub.com/",
           "https://casino100rub.com/nadezhnye-kazino-2026/",
           "https://casino100rub.com/top-2026/",
-          "https://casino100rub.com/luchshie-sloty-na-dengi/",
           "https://casino100rub.com/napisat-nam/",
           "https://casino100rub.com/zashchita-igroka/",
-          "https://casino100rub.com/redakciya/",
-          "https://casino100rub.com/usloviya-ispolzovaniya/"
+          "https://casino100rub.com/redakciya/"
         ],
         "missing": [
           "https://casino100rub.com/top-kazino-na-dengi/",
+          "https://casino100rub.com/luchshie-sloty-na-dengi/",
+          "https://casino100rub.com/usloviya-ispolzovaniya/",
           "https://casino100rub.com/politika-konfidencialnosti/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://casino100rub.com/luchshie-sloty-na-dengi/",
+          "https://casino100rub.com/usloviya-ispolzovaniya/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:54.557Z",
         "titles": {
           "https://casino100rub.com/napisat-nam/": "Написать в редакцию Автоматов от 100 Рублей: адрес для обращений",
           "https://casino100rub.com/": "Игровые автоматы от 100 рублей — играть онлайн на деньги",
-          "https://casino100rub.com/usloviya-ispolzovaniya/": "Условия использования сайта — правила работы с материалами",
-          "https://casino100rub.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на деньги — какие лучше выбрать и играть",
           "https://casino100rub.com/zashchita-igroka/": "Защита игрока: личный бюджет, паузы, самоисключение и поддержка",
           "https://casino100rub.com/top-2026/": "ТОП интернет казино 2026 — самых надежных казино по версии игроков",
           "https://casino100rub.com/redakciya/": "Редакция Автоматов от 100 Рублей — чем занимается справочник",
-          "https://casino100rub.com/nadezhnye-kazino-2026/": "Надежные казино 2026 — сайты без обмана и с выводом в рублях"
+          "https://casino100rub.com/nadezhnye-kazino-2026/": "Надежные казино 2026 — сайты без обмана и с выводом в рублях",
+          "https://casino100rub.com/luchshie-sloty-na-dengi/": "Лучшие онлайн слоты на деньги — какие лучше выбрать и играть",
+          "https://casino100rub.com/usloviya-ispolzovaniya/": "Условия использования сайта — правила работы с материалами"
         }
       },
       "google": {
@@ -4342,7 +4349,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.610Z",
+        "checked_at": "2027-01-02T17:27:28.472Z",
         "pages": [
           "https://nadengiru.com/",
           "https://nadengiru.com/popolnenie-ot-100/",
@@ -4503,7 +4510,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.816Z",
+        "checked_at": "2027-01-02T17:27:28.659Z",
         "pages": [
           "https://slotzoneru.com/",
           "https://slotzoneru.com/reyting-mobilnyh-kazino/",
@@ -4664,7 +4671,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:54.956Z",
+        "checked_at": "2027-01-02T17:27:28.685Z",
         "pages": [
           "https://chestnocaz.com/",
           "https://chestnocaz.com/reyting-na-realnye-dengi/",
@@ -4681,12 +4688,12 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://chestnocaz.com/reyting-na-realnye-dengi/": "Рейтинг казино онлайн на деньги: надежные и проверенные",
           "https://chestnocaz.com/o-nas/": "Справочник Честные Казино — кто стоит за обзорами и рейтингами",
           "https://chestnocaz.com/konfidencialnost/": "Конфиденциальность читателей: какие сведения получает сайт",
           "https://chestnocaz.com/pravila/": "Правила использования сайта Честные Казино для читателей",
           "https://chestnocaz.com/igra-bez-riska/": "Разумная игра: лимиты, перерывы и куда обратиться за помощью",
           "https://chestnocaz.com/top-onlayn-kazino/": "ТОП 100 казино онлайн — как читать большой список 2026",
-          "https://chestnocaz.com/reyting-na-realnye-dengi/": "Рейтинг казино онлайн на деньги: надежные и проверенные",
           "https://chestnocaz.com/pomoshch/": "Написать редакции Честных Казино — вопросы и уточнения",
           "https://chestnocaz.com/novye-kazino-onlayn/": "Самые новые онлайн казино — что проверить перед стартом",
           "https://chestnocaz.com/igrovye-avtomaty-popolnenie-s-mts/": "Игровые автоматы: пополнение с МТС без верификации",
