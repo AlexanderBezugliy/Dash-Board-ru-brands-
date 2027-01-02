@@ -1079,8 +1079,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:18:49+07:00",
-        "result_url": "https://roskompozor.ru/check/bbbd3357f34797f9bb382a54/",
+        "checked_at": "2027-01-02T21:01:48+07:00",
+        "result_url": "https://roskompozor.ru/check/a269ade74d08dc1cc65279f9/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -1089,8 +1089,8 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:18:49+07:00",
-        "result_url": "https://roskompozor.ru/check/bbbd3357f34797f9bb382a54/",
+        "checked_at": "2027-01-02T21:01:48+07:00",
+        "result_url": "https://roskompozor.ru/check/a269ade74d08dc1cc65279f9/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -1098,7 +1098,7 @@
         "ip": "199.19.76.165",
         "asn": 215467,
         "provider": "Skhron",
-        "score": 75.4,
+        "score": 75,
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
@@ -12892,7 +12892,7 @@
       },
       "rkn": {
         "listed": false,
-        "error": null,
+        "error": "таймаут проверки",
         "checked_at": "2027-01-01T20:18:19+07:00",
         "result_url": "https://roskompozor.ru/check/83b7f0e05937b09d21448119/",
         "summary_code": "all",
@@ -12902,7 +12902,7 @@
         "ok": true,
         "ru_ok": 4,
         "ru_total": 4,
-        "error": null,
+        "error": "таймаут проверки",
         "checked_at": "2027-01-01T20:18:19+07:00",
         "result_url": "https://roskompozor.ru/check/83b7f0e05937b09d21448119/",
         "summary_code": "all",
@@ -16544,7 +16544,7 @@
       },
       "rkn": {
         "listed": false,
-        "error": null,
+        "error": "таймаут проверки",
         "checked_at": "2027-01-01T20:19:10+07:00",
         "result_url": "https://roskompozor.ru/check/2ac9275e347b8e40d0047299/",
         "summary_code": "all",
@@ -16554,7 +16554,7 @@
         "ok": true,
         "ru_ok": 4,
         "ru_total": 4,
-        "error": null,
+        "error": "таймаут проверки",
         "checked_at": "2027-01-01T20:19:10+07:00",
         "result_url": "https://roskompozor.ru/check/2ac9275e347b8e40d0047299/",
         "summary_code": "all",
@@ -17504,8 +17504,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:16:56+07:00",
-        "result_url": "https://roskompozor.ru/check/b30c7e03f31160b0bb0d3d75/",
+        "checked_at": "2027-01-02T20:58:18+07:00",
+        "result_url": "https://roskompozor.ru/check/7929e695734c4cfcf21dece5/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -17514,8 +17514,8 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:16:56+07:00",
-        "result_url": "https://roskompozor.ru/check/b30c7e03f31160b0bb0d3d75/",
+        "checked_at": "2027-01-02T20:58:18+07:00",
+        "result_url": "https://roskompozor.ru/check/7929e695734c4cfcf21dece5/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -17523,7 +17523,7 @@
         "ip": "199.19.76.191",
         "asn": 215467,
         "provider": "Skhron",
-        "score": 75.4,
+        "score": 75,
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
@@ -19114,8 +19114,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:33:20+07:00",
-        "result_url": "https://roskompozor.ru/check/906313525470426438215fb8/",
+        "checked_at": "2027-01-02T21:13:54+07:00",
+        "result_url": "https://roskompozor.ru/check/b62d4422fcd718520e3b02ca/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -19124,8 +19124,8 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:33:20+07:00",
-        "result_url": "https://roskompozor.ru/check/906313525470426438215fb8/",
+        "checked_at": "2027-01-02T21:13:54+07:00",
+        "result_url": "https://roskompozor.ru/check/b62d4422fcd718520e3b02ca/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -19133,7 +19133,7 @@
         "ip": "199.19.76.201",
         "asn": 215467,
         "provider": "Skhron",
-        "score": 75.4,
+        "score": 75,
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
@@ -22978,8 +22978,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:32:07+07:00",
-        "result_url": "https://roskompozor.ru/check/b755b0cd0d431c1d779f557e/",
+        "checked_at": "2027-01-02T21:13:30+07:00",
+        "result_url": "https://roskompozor.ru/check/047a120bf6ec9288de190683/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -22988,17 +22988,17 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:32:07+07:00",
-        "result_url": "https://roskompozor.ru/check/b755b0cd0d431c1d779f557e/",
+        "checked_at": "2027-01-02T21:13:30+07:00",
+        "result_url": "https://roskompozor.ru/check/047a120bf6ec9288de190683/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
       "network": {
         "ip": "199.244.183.205",
         "asn": 8553,
-        "provider": null,
-        "score": null,
-        "rating_url": null
+        "provider": "HOSTAL",
+        "score": 75.5,
+        "rating_url": "https://roskompozor.ru/hosting-rating/as8553/"
       },
       "yandex": {
         "indexed": 10,
@@ -28900,8 +28900,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:31:06+07:00",
-        "result_url": "https://roskompozor.ru/check/103eab079ea3b1f67d514423/",
+        "checked_at": "2027-01-02T21:12:55+07:00",
+        "result_url": "https://roskompozor.ru/check/c299c139e1f7c21a87280548/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -28910,17 +28910,17 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:31:06+07:00",
-        "result_url": "https://roskompozor.ru/check/103eab079ea3b1f67d514423/",
+        "checked_at": "2027-01-02T21:12:55+07:00",
+        "result_url": "https://roskompozor.ru/check/c299c139e1f7c21a87280548/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
       "network": {
         "ip": "199.244.183.201",
         "asn": 8553,
-        "provider": null,
-        "score": null,
-        "rating_url": null
+        "provider": "HOSTAL",
+        "score": 75.5,
+        "rating_url": "https://roskompozor.ru/hosting-rating/as8553/"
       },
       "yandex": {
         "indexed": 0,
@@ -29350,8 +29350,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:33:50+07:00",
-        "result_url": "https://roskompozor.ru/check/4959d8cbbb63f1e734cdb1b8/",
+        "checked_at": "2027-01-02T21:16:49+07:00",
+        "result_url": "https://roskompozor.ru/check/8839a192fd55617030e74545/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -29360,8 +29360,8 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:33:50+07:00",
-        "result_url": "https://roskompozor.ru/check/4959d8cbbb63f1e734cdb1b8/",
+        "checked_at": "2027-01-02T21:16:49+07:00",
+        "result_url": "https://roskompozor.ru/check/8839a192fd55617030e74545/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -29369,7 +29369,7 @@
         "ip": "199.19.76.159",
         "asn": 215467,
         "provider": "Skhron",
-        "score": 75.4,
+        "score": 75,
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
@@ -32235,8 +32235,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:16:05+07:00",
-        "result_url": "https://roskompozor.ru/check/f52e981d7f9c019816333381/",
+        "checked_at": "2027-01-02T20:57:53+07:00",
+        "result_url": "https://roskompozor.ru/check/3bb7f6a7a813d587221b6164/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -32245,8 +32245,8 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:16:05+07:00",
-        "result_url": "https://roskompozor.ru/check/f52e981d7f9c019816333381/",
+        "checked_at": "2027-01-02T20:57:53+07:00",
+        "result_url": "https://roskompozor.ru/check/3bb7f6a7a813d587221b6164/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -32254,7 +32254,7 @@
         "ip": "199.19.76.179",
         "asn": 215467,
         "provider": "Skhron",
-        "score": 75.4,
+        "score": 75,
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
@@ -32511,8 +32511,8 @@
       "rkn": {
         "listed": false,
         "error": null,
-        "checked_at": "2027-01-01T20:30:24+07:00",
-        "result_url": "https://roskompozor.ru/check/62166c725d4682b895aa0130/",
+        "checked_at": "2027-01-02T21:05:17+07:00",
+        "result_url": "https://roskompozor.ru/check/7391ec5c76322f97382da445/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -32521,8 +32521,8 @@
         "ru_ok": 4,
         "ru_total": 4,
         "error": null,
-        "checked_at": "2027-01-01T20:30:24+07:00",
-        "result_url": "https://roskompozor.ru/check/62166c725d4682b895aa0130/",
+        "checked_at": "2027-01-02T21:05:17+07:00",
+        "result_url": "https://roskompozor.ru/check/7391ec5c76322f97382da445/",
         "summary_code": "all",
         "summary_title": "HTTP/HTTPS отвечает со всех источников проверки"
       },
@@ -32530,7 +32530,7 @@
         "ip": "199.19.76.181",
         "asn": 215467,
         "provider": "Skhron",
-        "score": 75.4,
+        "score": 75,
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
