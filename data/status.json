@@ -32833,15 +32833,38 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:59.107Z",
-        "pages": [],
+        "indexed": 10,
+        "total": 10,
+        "home": true,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.642Z",
+        "pages": [
+          "https://top-new-casino.com/",
+          "https://top-new-casino.com/chestnye-kazino/",
+          "https://top-new-casino.com/luchshie-sloty/",
+          "https://top-new-casino.com/depozit-100/",
+          "https://top-new-casino.com/bystryy-vyvod/",
+          "https://top-new-casino.com/pomoshch/",
+          "https://top-new-casino.com/otvetstvennaya-igra/",
+          "https://top-new-casino.com/o-sajte/",
+          "https://top-new-casino.com/soglashenie/",
+          "https://top-new-casino.com/privacy/"
+        ],
         "missing": [],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://top-new-casino.com/pomoshch/": "Контакты: связь с редакцией и служба поддержки сайта",
+          "https://top-new-casino.com/privacy/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://top-new-casino.com/bystryy-vyvod/": "Казино с быстрыми выплатами: надёжные, ТОП и рейтинг",
+          "https://top-new-casino.com/depozit-100/": "Казино с минимальным депозитом 100 рублей",
+          "https://top-new-casino.com/o-sajte/": "О нас: независимый справочник о новых онлайн-казино",
+          "https://top-new-casino.com/luchshie-sloty/": "Лучшие онлайн слоты на рубли в России — 2027",
+          "https://top-new-casino.com/": "ТОП новых казино — 24 площадки и слоты в 2027 году",
+          "https://top-new-casino.com/chestnye-kazino/": "Самое честное казино онлайн: какое выбрать, отзывы",
+          "https://top-new-casino.com/soglashenie/": "Условия использования: правовые положения и соглашение",
+          "https://top-new-casino.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение, помощь игроку"
+        }
       },
       "google": {
         "indexed": null,
@@ -32971,15 +32994,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:59.169Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:05.697Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://otzyvyocasino.com/",
+          "https://otzyvyocasino.com/igrovye-avtomaty/",
+          "https://otzyvyocasino.com/bez-verifikatsii-vyvod/",
+          "https://otzyvyocasino.com/kazino-onlayn-na-dengi-2027/",
+          "https://otzyvyocasino.com/bez-pasporta/",
+          "https://otzyvyocasino.com/pomoshch/",
+          "https://otzyvyocasino.com/bezopasnaya-igra/",
+          "https://otzyvyocasino.com/o-sajte/",
+          "https://otzyvyocasino.com/soglashenie/",
+          "https://otzyvyocasino.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33109,15 +33144,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:04:59.188Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.136Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://kazinonarubli.com/",
+          "https://kazinonarubli.com/avtomaty-na-realnye-dengi/",
+          "https://kazinonarubli.com/luchshie-kazino-na-dengi/",
+          "https://kazinonarubli.com/novye-kazino/",
+          "https://kazinonarubli.com/depozit-50/",
+          "https://kazinonarubli.com/svyaz/",
+          "https://kazinonarubli.com/kontrol-igry/",
+          "https://kazinonarubli.com/o-proekte/",
+          "https://kazinonarubli.com/pravila/",
+          "https://kazinonarubli.com/politika-konfidencialnosti/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33247,15 +33294,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.284Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.133Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://kazino-narubli.com/",
+          "https://kazino-narubli.com/vyvod-na-kartu/",
+          "https://kazino-narubli.com/igrovoy-avtomat-na-dengi-sberbank/",
+          "https://kazino-narubli.com/realnye-dengi/",
+          "https://kazino-narubli.com/bez-pasporta/",
+          "https://kazino-narubli.com/napisat-nam/",
+          "https://kazino-narubli.com/zashchita-igroka/",
+          "https://kazino-narubli.com/o-sajte/",
+          "https://kazino-narubli.com/polzovatelskoe-soglashenie/",
+          "https://kazino-narubli.com/konfidencialnost/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33385,15 +33444,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.308Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.175Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://lickazino.com/",
+          "https://lickazino.com/reyting-avtomatov/",
+          "https://lickazino.com/novye-kazino/",
+          "https://lickazino.com/vyvod-tinkoff/",
+          "https://lickazino.com/igrovye-avtomaty-igrat-na-dengi/",
+          "https://lickazino.com/svyaz/",
+          "https://lickazino.com/zashchita-igroka/",
+          "https://lickazino.com/redakciya/",
+          "https://lickazino.com/soglashenie/",
+          "https://lickazino.com/zashchita-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33523,15 +33594,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.335Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.345Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://topkazino-ru.com/",
+          "https://topkazino-ru.com/avtomaty-s-vyvodom/",
+          "https://topkazino-ru.com/luchshie-kazino-na-dengi/",
+          "https://topkazino-ru.com/luchshie-bez-pasporta/",
+          "https://topkazino-ru.com/na-dengi-s-telefona/",
+          "https://topkazino-ru.com/pomoshch/",
+          "https://topkazino-ru.com/kontrol-igry/",
+          "https://topkazino-ru.com/o-sajte/",
+          "https://topkazino-ru.com/soglashenie/",
+          "https://topkazino-ru.com/privacy/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33661,15 +33744,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.472Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.386Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://dengi-avtomaty.com/",
+          "https://dengi-avtomaty.com/reyting-onlayn-kazino-rossii/",
+          "https://dengi-avtomaty.com/popolnenie-ot-200-po-kodu/",
+          "https://dengi-avtomaty.com/bystryy-vyvod/",
+          "https://dengi-avtomaty.com/bez-pasporta/",
+          "https://dengi-avtomaty.com/kontakty/",
+          "https://dengi-avtomaty.com/kontrol-igry/",
+          "https://dengi-avtomaty.com/o-sajte/",
+          "https://dengi-avtomaty.com/soglashenie/",
+          "https://dengi-avtomaty.com/privacy/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33799,15 +33894,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.502Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.381Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://avtomaty-online.com/",
+          "https://avtomaty-online.com/reyting-luchshih/",
+          "https://avtomaty-online.com/vyvod-na-mir/",
+          "https://avtomaty-online.com/reyting-na-dengi-2027/",
+          "https://avtomaty-online.com/bez-pasporta/",
+          "https://avtomaty-online.com/svyaz/",
+          "https://avtomaty-online.com/kontrol-igry/",
+          "https://avtomaty-online.com/o-sajte/",
+          "https://avtomaty-online.com/polzovatelskoe-soglashenie/",
+          "https://avtomaty-online.com/privacy/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
@@ -33937,15 +34044,34 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.530Z",
-        "pages": [],
-        "missing": [],
+        "indexed": 5,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.584Z",
+        "pages": [
+          "https://mobilnye-casino.com/svyaz/",
+          "https://mobilnye-casino.com/kontrol-igry/",
+          "https://mobilnye-casino.com/o-sajte/",
+          "https://mobilnye-casino.com/polzovatelskoe-soglashenie/",
+          "https://mobilnye-casino.com/obrabotka-dannyh/"
+        ],
+        "missing": [
+          "https://mobilnye-casino.com/",
+          "https://mobilnye-casino.com/otzyvy-kazino/",
+          "https://mobilnye-casino.com/avtomaty-za-registraciyu/",
+          "https://mobilnye-casino.com/kazino-s-vyvodom/",
+          "https://mobilnye-casino.com/spisok-novyh-kazino/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {
+          "https://mobilnye-casino.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и файлы cookie",
+          "https://mobilnye-casino.com/o-sajte/": "О нас: сайт Рейтинг мобильных казино и его компания",
+          "https://mobilnye-casino.com/polzovatelskoe-soglashenie/": "Условия использования: правовые положения и соглашение",
+          "https://mobilnye-casino.com/kontrol-igry/": "Ответственная игра: самоисключение и лимиты для игрока",
+          "https://mobilnye-casino.com/svyaz/": "Контакты редакции и служба поддержки читателей"
+        }
       },
       "google": {
         "indexed": null,
@@ -34075,15 +34201,27 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": null,
-        "total": null,
-        "home": null,
-        "error": "Вебмастер ещё не загрузил сайт",
-        "checked_at": "2027-01-01T20:05:01.646Z",
+        "indexed": 0,
+        "total": 10,
+        "home": false,
+        "error": null,
+        "checked_at": "2027-01-02T17:28:07.619Z",
         "pages": [],
-        "missing": [],
+        "missing": [
+          "https://topkazino-rf.com/",
+          "https://topkazino-rf.com/reyting-kazino/",
+          "https://topkazino-rf.com/oplata-megafon/",
+          "https://topkazino-rf.com/bez-verifikatsii-vyvod/",
+          "https://topkazino-rf.com/avtomaty-sberbank/",
+          "https://topkazino-rf.com/pomoshch/",
+          "https://topkazino-rf.com/otvetstvennaya-igra/",
+          "https://topkazino-rf.com/o-nas/",
+          "https://topkazino-rf.com/usloviya/",
+          "https://topkazino-rf.com/obrabotka-dannyh/"
+        ],
         "dropped": [],
-        "previous_checked_at": null
+        "previous_checked_at": null,
+        "titles": {}
       },
       "google": {
         "indexed": null,
