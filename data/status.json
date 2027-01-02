@@ -12546,7 +12546,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:05.813Z",
+        "checked_at": "2027-01-02T17:27:37.767Z",
         "pages": [
           "https://lya-casino-online.com/",
           "https://lya-casino-online.com/lichnyj-kabinet/",
@@ -12771,11 +12771,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 13,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:05.916Z",
+        "checked_at": "2027-01-02T17:27:37.966Z",
         "pages": [
           "https://lya-casino-site.com/",
           "https://lya-casino-site.com/igrovye-avtomaty/",
@@ -12789,27 +12789,30 @@
           "https://lya-casino-site.com/kontakty/",
           "https://lya-casino-site.com/otvetstvennaya-igra/",
           "https://lya-casino-site.com/o-nas/",
-          "https://lya-casino-site.com/polzovatelskoe-soglashenie/",
+          "https://lya-casino-site.com/polzovatelskoe-soglashenie/"
+        ],
+        "missing": [
           "https://lya-casino-site.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://lya-casino-site.com/privacy/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:05.916Z",
         "titles": {
+          "https://lya-casino-site.com/vyvod/": "Ля Казино: быстрый вывод средств на карту Мир и СБП  ",
           "https://lya-casino-site.com/promo/": "Ля Казино: бонусы, промокоды и акции для игроков  ",
           "https://lya-casino-site.com/kontakty/": "Связь с поддержкой Ля Казино: чат и почта круглосуточно ",
           "https://lya-casino-site.com/o-nas/": "О Ля Казино — рублёвая площадка с большим каталогом игр ",
           "https://lya-casino-site.com/aktualnoe-zerkalo/": "Ля Казино: рабочее зеркало сайта, актуальная ссылка сегодня  ",
-          "https://lya-casino-site.com/privacy/": "Политика конфиденциальности Ля Казино: защита ваших данных ",
           "https://lya-casino-site.com/polzovatelskoe-soglashenie/": "Ля Казино: пользовательское соглашение и правила игры ",
-          "https://lya-casino-site.com/vyvod/": "Ля Казино: быстрый вывод средств на карту Мир и СБП  ",
           "https://lya-casino-site.com/otvetstvennaya-igra/": "Ответственная игра в Ля Казино: лимиты и самоисключение ",
           "https://lya-casino-site.com/sport/": "Ля Казино: ставки на спорт и букмекерская линия  ",
           "https://lya-casino-site.com/metody-oplaty/": "Ля Казино — способы оплаты: карты, СБП и крипта  ",
           "https://lya-casino-site.com/vhod/": "Ля Казино: вход в личный кабинет на рабочем сайте  ",
           "https://lya-casino-site.com/registraciya/": "Ля Казино: регистрация на официальном сайте с бонусом  ",
           "https://lya-casino-site.com/igrovye-avtomaty/": "Ля Казино — играть в слоты и автоматы онлайн, рулетка и покер  ",
-          "https://lya-casino-site.com/": "Ля Казино: официальный сайт онлайн, рабочее на 2027 год  "
+          "https://lya-casino-site.com/": "Ля Казино: официальный сайт онлайн, рабочее на 2027 год  ",
+          "https://lya-casino-site.com/privacy/": "Политика конфиденциальности Ля Казино: защита ваших данных "
         }
       },
       "google": {
@@ -13004,7 +13007,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:07.698Z",
+        "checked_at": "2027-01-02T17:27:39.546Z",
         "pages": [
           "https://lacasino-hub.com/",
           "https://lacasino-hub.com/bonusy/",
@@ -13025,19 +13028,19 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://lacasino-hub.com/bonusy/": "La Казино — бонусы, промокоды и акции для игроков  ",
           "https://lacasino-hub.com/faq/": "La Казино: отзывы игроков, рейтинг и вопросы о лицензии  ",
-          "https://lacasino-hub.com/usloviya/": "Условия использования La Казино: правила для игроков ",
-          "https://lacasino-hub.com/metody-oplaty/": "La Казино — способы оплаты: СБП, карты и крипта  ",
-          "https://lacasino-hub.com/otvetstvennaya-igra/": "Ответственная игра на La Казино: лимиты и самоконтроль ",
           "https://lacasino-hub.com/konfidencialnost/": "Политика конфиденциальности La Казино: защита данных ",
-          "https://lacasino-hub.com/sozdat-akkaunt/": "La Казино: регистрация за 2 минуты и бонус новичку  ",
-          "https://lacasino-hub.com/o-sajte/": "О проекте La Казино: что это за площадка и для кого ",
-          "https://lacasino-hub.com/rabochee-zerkalo/": "La Казино | зеркало: рабочий адрес на сегодня  ",
-          "https://lacasino-hub.com/podderzhka/": "Связь со службой поддержки La Казино: чат и почта ",
+          "https://lacasino-hub.com/bonusy/": "La Казино — бонусы, промокоды и акции для игроков  ",
           "https://lacasino-hub.com/lichnyj-kabinet/": "La Казино: вход в личный кабинет на рабочем сайте  ",
-          "https://lacasino-hub.com/igrovye-avtomaty/": "La Казино — играть в слоты, рулетку и покер онлайн  ",
           "https://lacasino-hub.com/depozit/": "La Казино: пополнение счёта от 300 ₽ через СБП  ",
+          "https://lacasino-hub.com/podderzhka/": "Связь со службой поддержки La Казино: чат и почта ",
+          "https://lacasino-hub.com/usloviya/": "Условия использования La Казино: правила для игроков ",
+          "https://lacasino-hub.com/o-sajte/": "О проекте La Казино: что это за площадка и для кого ",
+          "https://lacasino-hub.com/otvetstvennaya-igra/": "Ответственная игра на La Казино: лимиты и самоконтроль ",
+          "https://lacasino-hub.com/sozdat-akkaunt/": "La Казино: регистрация за 2 минуты и бонус новичку  ",
+          "https://lacasino-hub.com/metody-oplaty/": "La Казино — способы оплаты: СБП, карты и крипта  ",
+          "https://lacasino-hub.com/rabochee-zerkalo/": "La Казино | зеркало: рабочий адрес на сегодня  ",
+          "https://lacasino-hub.com/igrovye-avtomaty/": "La Казино — играть в слоты, рулетку и покер онлайн  ",
           "https://lacasino-hub.com/": "La Казино: официальный сайт, слоты и бонусы 2027  "
         }
       },
@@ -13233,7 +13236,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:07.766Z",
+        "checked_at": "2027-01-02T17:27:39.636Z",
         "pages": [
           "https://volk-casino-online.com/",
           "https://volk-casino-online.com/lichnyj-kabinet/",
@@ -13255,10 +13258,10 @@
         "previous_checked_at": null,
         "titles": {
           "https://volk-casino-online.com/sposoby-oplaty/": "Volk Casino: способы оплаты — карты, СБП и кошельки  ",
+          "https://volk-casino-online.com/kontakty/": "Связаться с поддержкой Volk Casino: чат и почта 24/7 ",
           "https://volk-casino-online.com/usloviya/": "Условия использования Volk Casino — правила и ограничения ",
           "https://volk-casino-online.com/lichnyj-kabinet/": "Volk Casino: вход в личный кабинет, авторизация без сбоев  ",
           "https://volk-casino-online.com/privacy/": "Политика конфиденциальности Volk Casino — защита данных ",
-          "https://volk-casino-online.com/kontakty/": "Связаться с поддержкой Volk Casino: чат и почта 24/7 ",
           "https://volk-casino-online.com/": "Volk Casino: официальный сайт онлайн, бонус до 500% — 2026  ",
           "https://volk-casino-online.com/otvetstvennaya-igra/": "Ответственная игра в Volk Casino — лимиты и самоконтроль ",
           "https://volk-casino-online.com/o-sajte/": "Что такое Volk Casino — обзор платформы и клуба «Стая» ",
@@ -13458,11 +13461,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 11,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:07.784Z",
+        "checked_at": "2027-01-02T17:27:39.613Z",
         "pages": [
           "https://volkcasino-vip.com/",
           "https://volkcasino-vip.com/promo/",
@@ -13473,22 +13476,24 @@
           "https://volkcasino-vip.com/zerkalo/",
           "https://volkcasino-vip.com/kak-popolnit/",
           "https://volkcasino-vip.com/voprosy-i-otvety/",
-          "https://volkcasino-vip.com/podderzhka/",
           "https://volkcasino-vip.com/igra-bez-riska/",
-          "https://volkcasino-vip.com/o-nas/",
+          "https://volkcasino-vip.com/o-nas/"
+        ],
+        "missing": [
+          "https://volkcasino-vip.com/podderzhka/",
           "https://volkcasino-vip.com/pravila/",
           "https://volkcasino-vip.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://volkcasino-vip.com/podderzhka/",
+          "https://volkcasino-vip.com/pravila/",
+          "https://volkcasino-vip.com/konfidencialnost/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:07.784Z",
         "titles": {
-          "https://volkcasino-vip.com/podderzhka/": "Поддержка Volk Казино — связь с командой 24/7 ",
-          "https://volkcasino-vip.com/igrovye-avtomaty/": "Volk Казино: играть в слоты, рулетку и покер онлайн  ",
-          "https://volkcasino-vip.com/pravila/": "Правила Volk Казино: условия игры и пользования сайтом ",
-          "https://volkcasino-vip.com/konfidencialnost/": "Конфиденциальность Volk Казино — защита ваших данных ",
-          "https://volkcasino-vip.com/voprosy-i-otvety/": "Volk Казино: отзывы игроков, рейтинг и лицензия  ",
           "https://volkcasino-vip.com/o-nas/": "О Volk Казино — платформа с волчьим характером ",
+          "https://volkcasino-vip.com/igrovye-avtomaty/": "Volk Казино: играть в слоты, рулетку и покер онлайн  ",
+          "https://volkcasino-vip.com/voprosy-i-otvety/": "Volk Казино: отзывы игроков, рейтинг и лицензия  ",
           "https://volkcasino-vip.com/kak-popolnit/": "Volk Казино: пополнение счёта, минимальный депозит от 100 ₽  ",
           "https://volkcasino-vip.com/igra-bez-riska/": "Ответственная игра в Volk Казино: лимиты и самоконтроль ",
           "https://volkcasino-vip.com/zerkalo/": "Volk Казино: рабочее зеркало на сегодня, актуальная ссылка  ",
@@ -13496,7 +13501,10 @@
           "https://volkcasino-vip.com/stavki/": "Volk Казино — ставки на спорт, линия и коэффициенты  ",
           "https://volkcasino-vip.com/kak-zaregistrirovatsya/": "Volk Казино | регистрация на официальном сайте и бонус  ",
           "https://volkcasino-vip.com/promo/": "Volk Казино: бонусы, промокоды и акции для игроков  ",
-          "https://volkcasino-vip.com/": "Volk Казино: официальный сайт, вход и бонусы 2026  "
+          "https://volkcasino-vip.com/": "Volk Казино: официальный сайт, вход и бонусы 2026  ",
+          "https://volkcasino-vip.com/podderzhka/": "Поддержка Volk Казино — связь с командой 24/7 ",
+          "https://volkcasino-vip.com/pravila/": "Правила Volk Казино: условия игры и пользования сайтом ",
+          "https://volkcasino-vip.com/konfidencialnost/": "Конфиденциальность Volk Казино — защита ваших данных "
         }
       },
       "google": {
@@ -13691,7 +13699,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:08.068Z",
+        "checked_at": "2027-01-02T17:27:39.813Z",
         "pages": [
           "https://volkcasino-app.com/",
           "https://volkcasino-app.com/mobilnoe-prilozhenie/",
@@ -13712,9 +13720,10 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://volkcasino-app.com/igra-bez-riska/": "Игра без риска в Волк Казино — лимиты и самоконтроль ",
-          "https://volkcasino-app.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение — Волк Казино: правила игры ",
           "https://volkcasino-app.com/o-proekte/": "О проекте Волк Казино: история бренда и клуб «Стая» ",
+          "https://volkcasino-app.com/promokody/": "Волк Казино: бонусы, промокоды и акции — турниры 2026  ",
+          "https://volkcasino-app.com/polzovatelskoe-soglashenie/": "Пользовательское соглашение — Волк Казино: правила игры ",
+          "https://volkcasino-app.com/igra-bez-riska/": "Игра без риска в Волк Казино — лимиты и самоконтроль ",
           "https://volkcasino-app.com/svyaz/": "Связаться с Волк Казино — поддержка и контакты ",
           "https://volkcasino-app.com/konfidencialnost/": "Волк Казино | политика конфиденциальности и защита данных ",
           "https://volkcasino-app.com/vyvod-sredstv/": "Волк Казино — быстрый вывод денег на карту Мир  ",
@@ -13722,7 +13731,6 @@
           "https://volkcasino-app.com/zerkalo/": "Волк Казино: актуальное рабочее зеркало на сегодня  ",
           "https://volkcasino-app.com/sposoby-oplaty/": "Волк Казино: способы оплаты — карты, СБП, кошельки  ",
           "https://volkcasino-app.com/voprosy/": "Волк Казино: отзывы игроков, рейтинг и лицензия  ",
-          "https://volkcasino-app.com/promokody/": "Волк Казино: бонусы, промокоды и акции — турниры 2026  ",
           "https://volkcasino-app.com/mobilnoe-prilozhenie/": "Волк Казино: скачать приложение на андроид (apk)  ",
           "https://volkcasino-app.com/kak-zaregistrirovatsya/": "Волк Казино — регистрация и бонус новому игроку  ",
           "https://volkcasino-app.com/": "Волк Казино: официальный сайт, рабочее зеркало 2026  "
@@ -13916,37 +13924,41 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:08.137Z",
+        "checked_at": "2027-01-02T17:27:39.861Z",
         "pages": [
           "https://casino-rating-online.com/",
-          "https://casino-rating-online.com/igrovye-avtomaty/",
           "https://casino-rating-online.com/kazino-na-realnye-dengi/",
           "https://casino-rating-online.com/s-vyvodom/",
-          "https://casino-rating-online.com/novye-kazino-onlayn/",
           "https://casino-rating-online.com/obratnaya-svyaz/",
           "https://casino-rating-online.com/otvetstvennaya-igra/",
           "https://casino-rating-online.com/o-sajte/",
           "https://casino-rating-online.com/pravila/",
           "https://casino-rating-online.com/obrabotka-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://casino-rating-online.com/igrovye-avtomaty/",
+          "https://casino-rating-online.com/novye-kazino-onlayn/"
+        ],
+        "dropped": [
+          "https://casino-rating-online.com/igrovye-avtomaty/",
+          "https://casino-rating-online.com/novye-kazino-onlayn/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:08.137Z",
         "titles": {
+          "https://casino-rating-online.com/kazino-na-realnye-dengi/": "Казино на реальные деньги с выводом на русском языке",
+          "https://casino-rating-online.com/obratnaya-svyaz/": "Контакты редакции: поддержка и помощь читателям",
           "https://casino-rating-online.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://casino-rating-online.com/": "Рейтинг онлайн казино по отзывам и репутации — 2026",
           "https://casino-rating-online.com/obrabotka-dannyh/": "Политика конфиденциальности: защита данных и cookie",
           "https://casino-rating-online.com/s-vyvodom/": "Казино с выводом денег сразу — сроки и лимиты 2026",
-          "https://casino-rating-online.com/obratnaya-svyaz/": "Контакты редакции: поддержка и помощь читателям",
           "https://casino-rating-online.com/o-sajte/": "О нас — кто ведёт сайт и зачем он нужен читателям",
-          "https://casino-rating-online.com/novye-kazino-onlayn/": "Новые казино для россиян — лучшие площадки через СБП",
-          "https://casino-rating-online.com/kazino-na-realnye-dengi/": "Казино на реальные деньги с выводом на русском языке",
+          "https://casino-rating-online.com/pravila/": "Условия использования сайта: пользовательское соглашение",
           "https://casino-rating-online.com/igrovye-avtomaty/": "Игровые автоматы: проверенные и лицензионные слоты",
-          "https://casino-rating-online.com/pravila/": "Условия использования сайта: пользовательское соглашение"
+          "https://casino-rating-online.com/novye-kazino-onlayn/": "Новые казино для россиян — лучшие площадки через СБП"
         }
       },
       "google": {
@@ -14081,7 +14093,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:08.154Z",
+        "checked_at": "2027-01-02T17:27:39.897Z",
         "pages": [
           "https://ru-topcasino.com/",
           "https://ru-topcasino.com/kazino-onlayn-na-dengi/",
@@ -14242,7 +14254,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:08.367Z",
+        "checked_at": "2027-01-02T17:27:40.073Z",
         "pages": [
           "https://casinotop10rus.com/",
           "https://casinotop10rus.com/kazino-na-dengi/",
@@ -14260,15 +14272,15 @@
         "previous_checked_at": null,
         "titles": {
           "https://casinotop10rus.com/": "ТОП 10 рейтинг казино 2026: лучших и мобильных",
-          "https://casinotop10rus.com/reyting-mobilnyh-kazino/": "Рейтинг мобильных казино на рубли: обзор по отзывам",
-          "https://casinotop10rus.com/privacy/": "Политика конфиденциальности: защита данных и cookie",
-          "https://casinotop10rus.com/polzovatelskoe-soglashenie/": "Условия использования: пользовательское соглашение",
-          "https://casinotop10rus.com/zashchita-igroka/": "Ответственная игра: лимиты и самоисключение игрока",
-          "https://casinotop10rus.com/svyaz/": "Контакты и служба поддержки сайта: как связаться",
           "https://casinotop10rus.com/redakciya/": "О нас: чем занимается сайт и кто стоит за обзорами",
           "https://casinotop10rus.com/proverennye-kazino/": "Проверенные казино для россиян: честные сайты на рубли",
+          "https://casinotop10rus.com/privacy/": "Политика конфиденциальности: защита данных и cookie",
           "https://casinotop10rus.com/kazino-na-dengi/": "Казино на деньги — игровые автоматы и вывод на карту",
-          "https://casinotop10rus.com/igrovye-avtomaty-na-dengi/": "Игровые автоматы на деньги с моментальными выплатами"
+          "https://casinotop10rus.com/reyting-mobilnyh-kazino/": "Рейтинг мобильных казино на рубли: обзор по отзывам",
+          "https://casinotop10rus.com/igrovye-avtomaty-na-dengi/": "Игровые автоматы на деньги с моментальными выплатами",
+          "https://casinotop10rus.com/zashchita-igroka/": "Ответственная игра: лимиты и самоисключение игрока",
+          "https://casinotop10rus.com/svyaz/": "Контакты и служба поддержки сайта: как связаться",
+          "https://casinotop10rus.com/polzovatelskoe-soglashenie/": "Условия использования: пользовательское соглашение"
         }
       },
       "google": {
@@ -14403,7 +14415,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:08.435Z",
+        "checked_at": "2027-01-02T17:27:40.123Z",
         "pages": [
           "https://nadengicasino.com/",
           "https://nadengicasino.com/reyting-kazino/",
@@ -14420,12 +14432,12 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://nadengicasino.com/reyting-kazino/": "Рейтинг казино по выплатам: обзор и мнение игроков",
           "https://nadengicasino.com/privacy/": "Политика конфиденциальности: защита данных и cookie",
           "https://nadengicasino.com/zashchita-igroka/": "Ответственная игра: лимиты, самоисключение и помощь",
           "https://nadengicasino.com/pravila/": "Условия использования: правовые рамки и соглашение",
           "https://nadengicasino.com/redakciya/": "О нас — кто стоит за сайтом и чем он занят",
           "https://nadengicasino.com/igrovye-avtomaty-777/": "Игровые автоматы 777 на настоящие деньги с выводом",
-          "https://nadengicasino.com/reyting-kazino/": "Рейтинг казино по выплатам: обзор и мнение игроков",
           "https://nadengicasino.com/popolnenie-mir/": "Казино с пополнением через карту мир без обмана",
           "https://nadengicasino.com/pomoshch/": "Контакты — поддержка и помощь для читателей сайта",
           "https://nadengicasino.com/nadezhnye-kazino/": "Надежные казино — сайты по версии игроков",
