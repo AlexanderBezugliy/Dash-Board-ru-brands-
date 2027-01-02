@@ -8076,7 +8076,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:00.154Z",
+        "checked_at": "2027-01-02T17:27:33.314Z",
         "pages": [
           "https://casinotop10ru.com/",
           "https://casinotop10ru.com/vyvod-bez-verifikatsii/",
@@ -8094,12 +8094,12 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://casinotop10ru.com/reyting-saytov-kazino/": "Рейтинг сайтов казино: мировых и сайтов слотов",
           "https://casinotop10ru.com/usloviya/": "Условия использования сайта: правила работы с обзорами и подборками",
           "https://casinotop10ru.com/konfidencialnost/": "Политика конфиденциальности: какие данные посетителей получает сайт",
           "https://casinotop10ru.com/reyting-kazino-2026-goda/": "Рейтинг казино 2026 года: 20 казино онлайн",
           "https://casinotop10ru.com/o-proekte/": "О проекте ТОП 10 Казино: кто готовит обзоры и по каким принципам",
           "https://casinotop10ru.com/vyvod-bez-verifikatsii/": "Казино без верификации документов при выводе на карту Сбербанка",
-          "https://casinotop10ru.com/reyting-saytov-kazino/": "Рейтинг сайтов казино: мировых и сайтов слотов",
           "https://casinotop10ru.com/obratnaya-svyaz/": "Обратная связь с редакцией: как сообщить об ошибке или задать вопрос",
           "https://casinotop10ru.com/": "ТОП 10 онлайн казино на реальные деньги в России — 2026",
           "https://casinotop10ru.com/otvetstvennaya-igra/": "Ответственная игра: лимиты, перерывы и где найти поддержку"
@@ -8233,37 +8233,41 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 10,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:00.393Z",
+        "checked_at": "2027-01-02T17:27:33.527Z",
         "pages": [
           "https://casinotop5ru.com/",
           "https://casinotop5ru.com/bez-pasporta-online/",
           "https://casinotop5ru.com/top-onlayn-kazino/",
           "https://casinotop5ru.com/nadezhnoe-kazino-onlayn/",
-          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/",
           "https://casinotop5ru.com/svyaz/",
-          "https://casinotop5ru.com/igra-bez-riska/",
           "https://casinotop5ru.com/o-proekte/",
           "https://casinotop5ru.com/pravila/",
           "https://casinotop5ru.com/zashchita-dannyh/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/",
+          "https://casinotop5ru.com/igra-bez-riska/"
+        ],
+        "dropped": [
+          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/",
+          "https://casinotop5ru.com/igra-bez-riska/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:00.393Z",
         "titles": {
-          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/": "Игровые автоматы: пополнение с телефона без верификации",
           "https://casinotop5ru.com/nadezhnoe-kazino-onlayn/": "Надежное казино онлайн: какое самое крупное на рубли",
           "https://casinotop5ru.com/": "ТОП 5 казино на деньги: слоты и вывод на карту в 2026 году",
           "https://casinotop5ru.com/pravila/": "Условия использования сайта ТОП 5 казино на деньги",
-          "https://casinotop5ru.com/igra-bez-riska/": "Ответственная игра: бюджет, перерывы и помощь специалистов",
           "https://casinotop5ru.com/zashchita-dannyh/": "Политика конфиденциальности: сведения о посетителях сайта",
           "https://casinotop5ru.com/svyaz/": "Обратная связь с редакцией ТОП 5 казино: письмо и вопросы",
           "https://casinotop5ru.com/o-proekte/": "О проекте ТОП 5 казино на деньги: задачи и подход к обзорам",
           "https://casinotop5ru.com/top-onlayn-kazino/": "ТОП онлайн казино России: лицензионные и для телефона",
-          "https://casinotop5ru.com/bez-pasporta-online/": "Казино онлайн, где не нужен паспорт, без обмана и депозита"
+          "https://casinotop5ru.com/bez-pasporta-online/": "Казино онлайн, где не нужен паспорт, без обмана и депозита",
+          "https://casinotop5ru.com/igrovye-avtomaty-popolnenie-s-telefona/": "Игровые автоматы: пополнение с телефона без верификации",
+          "https://casinotop5ru.com/igra-bez-riska/": "Ответственная игра: бюджет, перерывы и помощь специалистов"
         }
       },
       "google": {
@@ -8394,11 +8398,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 13,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:02.491Z",
+        "checked_at": "2027-01-02T17:27:34.970Z",
         "pages": [
           "https://iriscasino-pro.com/",
           "https://iriscasino-pro.com/lichnyj-kabinet/",
@@ -8412,16 +8416,19 @@
           "https://iriscasino-pro.com/svyaz/",
           "https://iriscasino-pro.com/otvetstvennaya-igra/",
           "https://iriscasino-pro.com/o-nas/",
-          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/",
           "https://iriscasino-pro.com/privacy/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/"
+        ],
+        "dropped": [
+          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:02.491Z",
         "titles": {
+          "https://iriscasino-pro.com/katalog-igr/": "Iris Casino: играть в слоты и live-игры онлайн  ",
           "https://iriscasino-pro.com/vyvod/": "Iris Casino: быстрый вывод выигрыша на карту и крипто  ",
           "https://iriscasino-pro.com/voprosy-i-otvety/": "Iris Casino: отзывы игроков и ответы на частые вопросы  ",
-          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/": "Iris Casino | пользовательское соглашение: основные правила ",
           "https://iriscasino-pro.com/": "Iris Casino: официальный сайт онлайн-казино, бонус 2027  ",
           "https://iriscasino-pro.com/promo/": "Iris Casino — бонусы, промокод и фриспины для игроков  ",
           "https://iriscasino-pro.com/svyaz/": "Связаться с Iris Casino: чат, почта и время ответа ",
@@ -8432,7 +8439,7 @@
           "https://iriscasino-pro.com/rabochee-zerkalo/": "Iris Casino: рабочее зеркало для входа без задержек  ",
           "https://iriscasino-pro.com/app/": "Iris Casino | мобильное приложение и версия для телефона  ",
           "https://iriscasino-pro.com/lichnyj-kabinet/": "Iris Casino: вход в личный кабинет за пару кликов  ",
-          "https://iriscasino-pro.com/katalog-igr/": "Iris Casino: играть в слоты и live-игры онлайн  "
+          "https://iriscasino-pro.com/polzovatelskoe-soglashenie/": "Iris Casino | пользовательское соглашение: основные правила "
         }
       },
       "google": {
@@ -8623,11 +8630,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 13,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:02.386Z",
+        "checked_at": "2027-01-02T17:27:35.016Z",
         "pages": [
           "https://iriscasino-hub.com/",
           "https://iriscasino-hub.com/promo/",
@@ -8639,29 +8646,32 @@
           "https://iriscasino-hub.com/depozit/",
           "https://iriscasino-hub.com/platezhi/",
           "https://iriscasino-hub.com/svyaz/",
-          "https://iriscasino-hub.com/bezopasnaya-igra/",
           "https://iriscasino-hub.com/o-proekte/",
           "https://iriscasino-hub.com/pravila/",
           "https://iriscasino-hub.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://iriscasino-hub.com/bezopasnaya-igra/"
+        ],
+        "dropped": [
+          "https://iriscasino-hub.com/bezopasnaya-igra/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:02.386Z",
         "titles": {
           "https://iriscasino-hub.com/": "Iris Казино: официальный сайт, онлайн-игры и бонус 2027  ",
+          "https://iriscasino-hub.com/svyaz/": "Связь с поддержкой Iris Казино — чат и почта 24/7 ",
           "https://iriscasino-hub.com/skachat-apk/": "Iris Казино — казино в телефоне: скачать приложение  ",
           "https://iriscasino-hub.com/aktualnoe-zerkalo/": "Iris Казино: рабочее зеркало и ссылка на сегодня  ",
-          "https://iriscasino-hub.com/svyaz/": "Связь с поддержкой Iris Казино — чат и почта 24/7 ",
           "https://iriscasino-hub.com/registraciya/": "Iris Казино — регистрация нового аккаунта за пару минут  ",
           "https://iriscasino-hub.com/o-proekte/": "Что такое Iris Казино — о проекте, играх и клубе ",
-          "https://iriscasino-hub.com/bezopasnaya-igra/": "Безопасная игра в Iris Казино: лимиты и самоконтроль ",
           "https://iriscasino-hub.com/login/": "Iris Казино: вход в личный кабинет без лишних шагов  ",
           "https://iriscasino-hub.com/konfidencialnost/": "Политика конфиденциальности Iris Казино: ваши данные ",
           "https://iriscasino-hub.com/pravila/": "Правила Iris Казино — условия использования сервиса ",
           "https://iriscasino-hub.com/platezhi/": "Iris Казино — способы оплаты: карта, Сбербанк и крипто  ",
           "https://iriscasino-hub.com/promo/": "Iris Казино: бонус на старт и ежедневный рейкбек  ",
           "https://iriscasino-hub.com/igry/": "Iris Казино: играть онлайн на деньги в 10 000+ играх  ",
-          "https://iriscasino-hub.com/depozit/": "Iris Казино: пополнение счёта — минимальный и первый депозит  "
+          "https://iriscasino-hub.com/depozit/": "Iris Казино: пополнение счёта — минимальный и первый депозит  ",
+          "https://iriscasino-hub.com/bezopasnaya-igra/": "Безопасная игра в Iris Казино: лимиты и самоконтроль "
         }
       },
       "google": {
@@ -8856,7 +8866,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:02.473Z",
+        "checked_at": "2027-01-02T17:27:35.037Z",
         "pages": [
           "https://iris-casino-site.com/",
           "https://iris-casino-site.com/mobilnoe-prilozhenie/",
@@ -9085,7 +9095,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:02.704Z",
+        "checked_at": "2027-01-02T17:27:35.248Z",
         "pages": [
           "https://fugucasino-pro.com/",
           "https://fugucasino-pro.com/vhod/",
@@ -9314,7 +9324,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:02.749Z",
+        "checked_at": "2027-01-02T17:27:35.279Z",
         "pages": [
           "https://fugucasino-vip.com/",
           "https://fugucasino-vip.com/bonusy/",
@@ -9335,8 +9345,9 @@
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
-          "https://fugucasino-vip.com/o-nas/": "О платформе Fugu Казино: кто мы и чем отличаемся ",
+          "https://fugucasino-vip.com/": "Fugu Казино: официальный сайт, игровые автоматы онлайн 2027  ",
           "https://fugucasino-vip.com/kontakty/": "Fugu Казино: связь с поддержкой и контакты службы помощи ",
+          "https://fugucasino-vip.com/o-nas/": "О платформе Fugu Казино: кто мы и чем отличаемся ",
           "https://fugucasino-vip.com/aktualnoe-zerkalo/": "Fugu Казино: рабочее зеркало на сегодня, актуальная ссылка  ",
           "https://fugucasino-vip.com/konfidencialnost/": "Политика конфиденциальности Fugu Казино — защита данных игроков ",
           "https://fugucasino-vip.com/igra-bez-riska/": "Fugu Казино — ответственная игра и контроль лимитов ",
@@ -9347,8 +9358,7 @@
           "https://fugucasino-vip.com/lichnyj-kabinet/": "Fugu Казино: вход в личный кабинет, войти на официальный сайт  ",
           "https://fugucasino-vip.com/kak-zaregistrirovatsya/": "Fugu Казино — регистрация на официальном сайте  ",
           "https://fugucasino-vip.com/bonusy/": "Fugu Казино: бонусы за регистрацию и депозиты  ",
-          "https://fugucasino-vip.com/app/": "Fugu Казино — мобильная версия и приложение для смартфона  ",
-          "https://fugucasino-vip.com/": "Fugu Казино: официальный сайт, игровые автоматы онлайн 2027  "
+          "https://fugucasino-vip.com/app/": "Fugu Казино — мобильная версия и приложение для смартфона  "
         }
       },
       "google": {
@@ -9539,11 +9549,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 13,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:02.843Z",
+        "checked_at": "2027-01-02T17:27:35.300Z",
         "pages": [
           "https://fugucasino-app.com/",
           "https://fugucasino-app.com/prilozhenie/",
@@ -9555,29 +9565,32 @@
           "https://fugucasino-app.com/kak-vyvesti-dengi/",
           "https://fugucasino-app.com/faq/",
           "https://fugucasino-app.com/podderzhka/",
-          "https://fugucasino-app.com/bezopasnaya-igra/",
           "https://fugucasino-app.com/o-sajte/",
           "https://fugucasino-app.com/pravila/",
           "https://fugucasino-app.com/politika-konfidencialnosti/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://fugucasino-app.com/bezopasnaya-igra/"
+        ],
+        "dropped": [
+          "https://fugucasino-app.com/bezopasnaya-igra/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:02.843Z",
         "titles": {
+          "https://fugucasino-app.com/": "Фугу Казино: официальный сайт, слоты и бонус до 500% в 2027  ",
+          "https://fugucasino-app.com/vhod/": "Фугу Казино — вход на официальный сайт в личный кабинет  ",
+          "https://fugucasino-app.com/kak-vyvesti-dengi/": "Фугу Казино — быстрый вывод выигрыша без задержек  ",
           "https://fugucasino-app.com/sloty/": "Фугу Казино: играть сейчас в лучшие слоты и автоматы  ",
           "https://fugucasino-app.com/o-sajte/": "Фугу Казино — о платформе, операторе и лицензии ",
           "https://fugucasino-app.com/politika-konfidencialnosti/": "Фугу Казино — политика конфиденциальности и защита данных ",
-          "https://fugucasino-app.com/": "Фугу Казино: официальный сайт, слоты и бонус до 500% в 2027  ",
           "https://fugucasino-app.com/zerkalo/": "Фугу Казино: актуальное рабочее зеркало на сегодня  ",
           "https://fugucasino-app.com/podderzhka/": "Фугу Казино — связь со службой поддержки 24/7 ",
           "https://fugucasino-app.com/pravila/": "Фугу Казино: правила сайта и условия использования ",
-          "https://fugucasino-app.com/kak-vyvesti-dengi/": "Фугу Казино — быстрый вывод выигрыша без задержек  ",
-          "https://fugucasino-app.com/bezopasnaya-igra/": "Фугу Казино: правила безопасной и ответственной игры ",
-          "https://fugucasino-app.com/vhod/": "Фугу Казино — вход на официальный сайт в личный кабинет  ",
           "https://fugucasino-app.com/registraciya/": "Фугу Казино: регистрация на официальном сайте за минуту  ",
           "https://fugucasino-app.com/faq/": "Фугу Казино | отзывы игроков и ответы на частые вопросы  ",
           "https://fugucasino-app.com/bonusy/": "Фугу Казино: бонусы, промокоды и турниры на сегодня  ",
-          "https://fugucasino-app.com/prilozhenie/": "Фугу Казино: скачать приложение на телефон  "
+          "https://fugucasino-app.com/prilozhenie/": "Фугу Казино: скачать приложение на телефон  ",
+          "https://fugucasino-app.com/bezopasnaya-igra/": "Фугу Казино: правила безопасной и ответственной игры "
         }
       },
       "google": {
@@ -9772,7 +9785,7 @@
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:03.090Z",
+        "checked_at": "2027-01-02T17:27:35.516Z",
         "pages": [
           "https://flagmancasino-hub.com/",
           "https://flagmancasino-hub.com/lichnyj-kabinet/",
@@ -9794,18 +9807,18 @@
         "previous_checked_at": null,
         "titles": {
           "https://flagmancasino-hub.com/vyvod-sredstv/": "Flagman Casino: вывод средств — сроки, лимиты и способы  ",
+          "https://flagmancasino-hub.com/igry/": "Flagman Casino — играть онлайн в игровые автоматы и слоты на деньги  ",
+          "https://flagmancasino-hub.com/kontakty/": "Связаться с Flagman Casino: чат, почта и поддержка 24/7 ",
+          "https://flagmancasino-hub.com/lichnyj-kabinet/": "Flagman Casino: вход в аккаунт через официальный сайт  ",
+          "https://flagmancasino-hub.com/zerkalo/": "Flagman Casino: рабочее зеркало и актуальная ссылка на сегодня  ",
           "https://flagmancasino-hub.com/o-nas/": "О Flagman Casino: история проекта, лицензия и направления ",
           "https://flagmancasino-hub.com/faq/": "Flagman Casino — ответы на частые вопросы игроков  ",
           "https://flagmancasino-hub.com/promo/": "Flagman Casino | промокод и депозитный бонус для слотов казино  ",
-          "https://flagmancasino-hub.com/kontakty/": "Связаться с Flagman Casino: чат, почта и поддержка 24/7 ",
           "https://flagmancasino-hub.com/usloviya/": "Условия использования Flagman Casino: правила и ограничения ",
           "https://flagmancasino-hub.com/privacy/": "Политика конфиденциальности Flagman Casino: защита данных ",
-          "https://flagmancasino-hub.com/zerkalo/": "Flagman Casino: рабочее зеркало и актуальная ссылка на сегодня  ",
           "https://flagmancasino-hub.com/igra-bez-riska/": "Игра без риска во Flagman Casino: лимиты и самоконтроль ",
           "https://flagmancasino-hub.com/mobilnoe-prilozhenie/": "Flagman Casino: скачать приложение на Android, apk-версия  ",
           "https://flagmancasino-hub.com/kak-zaregistrirovatsya/": "Flagman Casino — регистрация нового аккаунта на официальном сайте  ",
-          "https://flagmancasino-hub.com/igry/": "Flagman Casino — играть онлайн в игровые автоматы и слоты на деньги  ",
-          "https://flagmancasino-hub.com/lichnyj-kabinet/": "Flagman Casino: вход в аккаунт через официальный сайт  ",
           "https://flagmancasino-hub.com/": "Flagman Casino: официальный сайт, игровые автоматы онлайн 2027  "
         }
       },
@@ -9997,17 +10010,16 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 14,
+        "indexed": 13,
         "total": 14,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:04:03.118Z",
+        "checked_at": "2027-01-02T17:27:35.545Z",
         "pages": [
           "https://flagman-casino-site.com/",
           "https://flagman-casino-site.com/promo/",
           "https://flagman-casino-site.com/app/",
           "https://flagman-casino-site.com/lichnyj-kabinet/",
-          "https://flagman-casino-site.com/sozdat-akkaunt/",
           "https://flagman-casino-site.com/sloty/",
           "https://flagman-casino-site.com/aktualnoe-zerkalo/",
           "https://flagman-casino-site.com/kak-popolnit/",
@@ -10018,10 +10030,15 @@
           "https://flagman-casino-site.com/usloviya/",
           "https://flagman-casino-site.com/konfidencialnost/"
         ],
-        "missing": [],
-        "dropped": [],
-        "previous_checked_at": null,
+        "missing": [
+          "https://flagman-casino-site.com/sozdat-akkaunt/"
+        ],
+        "dropped": [
+          "https://flagman-casino-site.com/sozdat-akkaunt/"
+        ],
+        "previous_checked_at": "2027-01-01T20:04:03.118Z",
         "titles": {
+          "https://flagman-casino-site.com/o-sajte/": "О Flagman Казино — кто стоит за проектом и что внутри ",
           "https://flagman-casino-site.com/usloviya/": "Flagman Казино — условия использования и правила игры ",
           "https://flagman-casino-site.com/platezhi/": "Flagman Казино — платежи: ввод, вывод и сроки выплат  ",
           "https://flagman-casino-site.com/konfidencialnost/": "Flagman Казино: политика конфиденциальности и защита данных ",
@@ -10030,12 +10047,11 @@
           "https://flagman-casino-site.com/kak-popolnit/": "Flagman Казино: как пополнить счёт — способы и лимиты  ",
           "https://flagman-casino-site.com/bezopasnaya-igra/": "Flagman Казино | ответственная игра и контроль лимитов ",
           "https://flagman-casino-site.com/sloty/": "Flagman Казино | играть в слоты и игровые автоматы онлайн  ",
-          "https://flagman-casino-site.com/o-sajte/": "О Flagman Казино — кто стоит за проектом и что внутри ",
-          "https://flagman-casino-site.com/sozdat-akkaunt/": "Flagman Казино — регистрация и бонус за первый депозит  ",
           "https://flagman-casino-site.com/promo/": "Flagman Казино — бонусы, промокод и акции для игроков  ",
           "https://flagman-casino-site.com/lichnyj-kabinet/": "Flagman Казино: вход в личный кабинет на официальном сайте  ",
           "https://flagman-casino-site.com/app/": "Flagman Казино | скачать мобильное приложение на телефон  ",
-          "https://flagman-casino-site.com/": "Flagman Казино: официальный сайт, вход и бонус 2027  "
+          "https://flagman-casino-site.com/": "Flagman Казино: официальный сайт, вход и бонус 2027  ",
+          "https://flagman-casino-site.com/sozdat-akkaunt/": "Flagman Казино — регистрация и бонус за первый депозит  "
         }
       },
       "google": {
