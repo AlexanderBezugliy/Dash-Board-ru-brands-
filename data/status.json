@@ -1604,7 +1604,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:49.532Z",
+        "checked_at": "2027-01-02T17:27:23.863Z",
         "pages": [
           "https://surecaz.com/",
           "https://surecaz.com/vyvod-na-mir/",
@@ -1765,7 +1765,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:49.564Z",
+        "checked_at": "2027-01-02T17:27:23.938Z",
         "pages": [
           "https://rucazrank.com/",
           "https://rucazrank.com/avtomaty-mir/",
@@ -1922,15 +1922,14 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 8,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:51.667Z",
+        "checked_at": "2027-01-02T17:27:25.513Z",
         "pages": [
           "https://slotvyvod.com/",
           "https://slotvyvod.com/spisok-luchshih/",
-          "https://slotvyvod.com/depozit-100/",
           "https://slotvyvod.com/horoshaya-otdacha-reyting/",
           "https://slotvyvod.com/svyaz/",
           "https://slotvyvod.com/zashchita-igroka/",
@@ -1939,20 +1938,23 @@
           "https://slotvyvod.com/obrabotka-dannyh/"
         ],
         "missing": [
+          "https://slotvyvod.com/depozit-100/",
           "https://slotvyvod.com/top-10-avtomatov/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://slotvyvod.com/depozit-100/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:51.667Z",
         "titles": {
-          "https://slotvyvod.com/": "Игровые автоматы с выводом денег на карту от 100 рублей",
           "https://slotvyvod.com/svyaz/": "Написать редакции «Автоматов с выводом» — контакты справочника",
+          "https://slotvyvod.com/": "Игровые автоматы с выводом денег на карту от 100 рублей",
           "https://slotvyvod.com/obrabotka-dannyh/": "Политика конфиденциальности — как обрабатываются данные посетителей",
+          "https://slotvyvod.com/spisok-luchshih/": "Список лучших онлайн казино на деньги — обзор лицензионных",
+          "https://slotvyvod.com/horoshaya-otdacha-reyting/": "Рейтинг казино онлайн с хорошей отдачей — ТОП по выплатам",
           "https://slotvyvod.com/o-proekte/": "О справочнике «Автоматы с выводом» — кто ведёт ресурс и зачем",
-          "https://slotvyvod.com/depozit-100/": "Казино с минимальным депозитом 100 рублей и быстрым выводом",
           "https://slotvyvod.com/soglashenie/": "Условия использования сайта «Автоматы с выводом» — правила",
           "https://slotvyvod.com/zashchita-igroka/": "Ответственная игра на деньги — лимиты, самоисключение, поддержка",
-          "https://slotvyvod.com/spisok-luchshih/": "Список лучших онлайн казино на деньги — обзор лицензионных",
-          "https://slotvyvod.com/horoshaya-otdacha-reyting/": "Рейтинг казино онлайн с хорошей отдачей — ТОП по выплатам"
+          "https://slotvyvod.com/depozit-100/": "Казино с минимальным депозитом 100 рублей и быстрым выводом"
         }
       },
       "google": {
@@ -2083,31 +2085,33 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 7,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:51.685Z",
+        "checked_at": "2027-01-02T17:27:25.555Z",
         "pages": [
           "https://vyvodcasino.com/",
           "https://vyvodcasino.com/popolnenie-megafon/",
+          "https://vyvodcasino.com/na-ayfon/",
           "https://vyvodcasino.com/avtomaty-tinkoff/",
           "https://vyvodcasino.com/obratnaya-svyaz/",
+          "https://vyvodcasino.com/kontrol-igry/",
           "https://vyvodcasino.com/o-nas/",
           "https://vyvodcasino.com/soglashenie/",
           "https://vyvodcasino.com/konfidencialnost/"
         ],
         "missing": [
-          "https://vyvodcasino.com/top-5/",
-          "https://vyvodcasino.com/na-ayfon/",
-          "https://vyvodcasino.com/kontrol-igry/"
+          "https://vyvodcasino.com/top-5/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://vyvodcasino.com/": "Казино с выводом денег — ТОП онлайн-площадок 2026 года",
+          "https://vyvodcasino.com/kontrol-igry/": "Ответственная игра: самоисключение, лимиты и поддержка",
           "https://vyvodcasino.com/obratnaya-svyaz/": "Написать редакции ТОП Казино с Выводом — контакты",
           "https://vyvodcasino.com/konfidencialnost/": "Политика конфиденциальности — как сайт хранит данные",
+          "https://vyvodcasino.com/na-ayfon/": "Казино без верификации на айфон — с выводом денег",
           "https://vyvodcasino.com/popolnenie-megafon/": "Игровые автоматы с пополнением через мегафон с мобильного",
           "https://vyvodcasino.com/o-nas/": "О справочнике ТОП Казино с Выводом — кто и зачем пишет",
           "https://vyvodcasino.com/soglashenie/": "Правила пользования сайтом — условия для читателей",
@@ -2242,13 +2246,14 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 9,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:51.783Z",
+        "checked_at": "2027-01-02T17:27:25.578Z",
         "pages": [
           "https://avtomatyru.com/",
+          "https://avtomatyru.com/vyvod-tinkoff/",
           "https://avtomatyru.com/avtomaty-sms/",
           "https://avtomatyru.com/spisok-chestnyh/",
           "https://avtomatyru.com/kontakty/",
@@ -2258,13 +2263,13 @@
           "https://avtomatyru.com/konfidencialnost/"
         ],
         "missing": [
-          "https://avtomatyru.com/top-3/",
-          "https://avtomatyru.com/vyvod-tinkoff/"
+          "https://avtomatyru.com/top-3/"
         ],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
           "https://avtomatyru.com/kontrol-igry/": "Безопасная игра: личные лимиты, самоисключение и помощь",
+          "https://avtomatyru.com/vyvod-tinkoff/": "Казино с выводом на карту тинькофф без комиссии",
           "https://avtomatyru.com/avtomaty-sms/": "Игровые автоматы — пополнение через смс на деньги",
           "https://avtomatyru.com/konfidencialnost/": "Приватность читателей: какие данные собирает сайт",
           "https://avtomatyru.com/polzovatelskoe-soglashenie/": "Правила пользования сайтом и условия работы с обзорами",
@@ -2402,16 +2407,15 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 8,
+        "indexed": 7,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:51.961Z",
+        "checked_at": "2027-01-02T17:27:25.766Z",
         "pages": [
           "https://topsloty.com/",
           "https://topsloty.com/megafon/",
           "https://topsloty.com/top-chestnyh/",
-          "https://topsloty.com/spisok-na-dengi/",
           "https://topsloty.com/kontakty/",
           "https://topsloty.com/o-proekte/",
           "https://topsloty.com/pravila/",
@@ -2419,19 +2423,22 @@
         ],
         "missing": [
           "https://topsloty.com/avtomaty-ot-50/",
+          "https://topsloty.com/spisok-na-dengi/",
           "https://topsloty.com/otvetstvennaya-igra/"
         ],
-        "dropped": [],
-        "previous_checked_at": null,
+        "dropped": [
+          "https://topsloty.com/spisok-na-dengi/"
+        ],
+        "previous_checked_at": "2027-01-01T20:03:51.961Z",
         "titles": {
           "https://topsloty.com/obrabotka-dannyh/": "Политика обработки данных посетителей сайта обзоров",
-          "https://topsloty.com/spisok-na-dengi/": "Список казино онлайн на деньги — лучших для игры с выводом",
           "https://topsloty.com/": "Игровые автоматы с моментальным выводом на карту — онлайн",
           "https://topsloty.com/pravila/": "Правила пользования сайтом и размещёнными обзорами",
           "https://topsloty.com/o-proekte/": "О проекте Автоматы с моментальным выводом — кто ведёт сайт",
           "https://topsloty.com/top-chestnyh/": "ТОП честных казино онлайн — ТОП-10 без обмана в России",
           "https://topsloty.com/megafon/": "Казино пополнение с телефона мегафон: на андроид, 2026",
-          "https://topsloty.com/kontakty/": "Контакты редакции Моментального Вывода — обратная связь"
+          "https://topsloty.com/kontakty/": "Контакты редакции Моментального Вывода — обратная связь",
+          "https://topsloty.com/spisok-na-dengi/": "Список казино онлайн на деньги — лучших для игры с выводом"
         }
       },
       "google": {
@@ -2566,7 +2573,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:52.031Z",
+        "checked_at": "2027-01-02T17:27:25.801Z",
         "pages": [
           "https://avtomatyrf.com/",
           "https://avtomatyrf.com/top-2026/",
@@ -2723,11 +2730,11 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:52.068Z",
+        "checked_at": "2027-01-02T17:27:25.832Z",
         "pages": [
           "https://rfcazrank.com/",
           "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/",
@@ -2737,23 +2744,23 @@
           "https://rfcazrank.com/kontakty/",
           "https://rfcazrank.com/kontrol-igry/",
           "https://rfcazrank.com/o-nas/",
-          "https://rfcazrank.com/usloviya-ispolzovaniya/"
-        ],
-        "missing": [
+          "https://rfcazrank.com/usloviya-ispolzovaniya/",
           "https://rfcazrank.com/politika-konfidencialnosti/"
         ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
+          "https://rfcazrank.com/na-realnye-dengi/": "Онлайн игровые автоматы на реальные деньги — как выбрать",
+          "https://rfcazrank.com/usloviya-ispolzovaniya/": "Условия использования сайта Рейтинг Казино — правила",
           "https://rfcazrank.com/kontakty/": "Контакты редакции Рейтинг Казино — вопросы и уточнения",
           "https://rfcazrank.com/": "Рейтинг казино 2026 на рубли — надёжные и российские",
-          "https://rfcazrank.com/usloviya-ispolzovaniya/": "Условия использования сайта Рейтинг Казино — правила",
           "https://rfcazrank.com/popolnenie-alfa/": "Казино с пополнением через альфа банк — СБП и карта",
+          "https://rfcazrank.com/politika-konfidencialnosti/": "Политика конфиденциальности Рейтинг Казино — данные",
           "https://rfcazrank.com/o-nas/": "О проекте Рейтинг Казино — зачем нужен справочник",
           "https://rfcazrank.com/kontrol-igry/": "Ответственная игра — самоконтроль, лимиты и помощь",
           "https://rfcazrank.com/kazino-onlayn-na-dengi-2026/": "Казино онлайн на деньги 2026 — как начать игру в рублях",
-          "https://rfcazrank.com/populyarnye-onlayn-kazino/": "Популярные онлайн казино — как отличить честные площадки",
-          "https://rfcazrank.com/na-realnye-dengi/": "Онлайн игровые автоматы на реальные деньги — как выбрать"
+          "https://rfcazrank.com/populyarnye-onlayn-kazino/": "Популярные онлайн казино — как отличить честные площадки"
         }
       },
       "google": {
@@ -2884,14 +2891,15 @@
         "rating_url": "https://roskompozor.ru/hosting-rating/as215467/"
       },
       "yandex": {
-        "indexed": 9,
+        "indexed": 10,
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:52.259Z",
+        "checked_at": "2027-01-02T17:27:26.059Z",
         "pages": [
           "https://nadengirf.com/",
           "https://nadengirf.com/na-realnye-dengi/",
+          "https://nadengirf.com/top-2026/",
           "https://nadengirf.com/vyvod-alfa/",
           "https://nadengirf.com/vyvod-visa/",
           "https://nadengirf.com/pomoshch/",
@@ -2900,9 +2908,7 @@
           "https://nadengirf.com/usloviya/",
           "https://nadengirf.com/zashchita-dannyh/"
         ],
-        "missing": [
-          "https://nadengirf.com/top-2026/"
-        ],
+        "missing": [],
         "dropped": [],
         "previous_checked_at": null,
         "titles": {
@@ -2912,6 +2918,7 @@
           "https://nadengirf.com/usloviya/": "Пользовательские условия сайта Рейтинг Казино на деньги",
           "https://nadengirf.com/zashchita-igroka/": "Осознанная игра — личные лимиты, самоисключение и помощь",
           "https://nadengirf.com/vyvod-alfa/": "Казино с выводом на карту альфа банк без проблем",
+          "https://nadengirf.com/top-2026/": "ТОП онлайн казино 2026 — ТОП-10 площадок для сравнения",
           "https://nadengirf.com/pomoshch/": "Связь с редакцией Рейтинг Казино на деньги — наши контакты",
           "https://nadengirf.com/na-realnye-dengi/": "Игровые автоматы онлайн на деньги — самые популярные в рублях",
           "https://nadengirf.com/": "Рейтинг казино на деньги — проверенные площадки и слоты"
@@ -3049,7 +3056,7 @@
         "total": 10,
         "home": true,
         "error": null,
-        "checked_at": "2027-01-01T20:03:52.350Z",
+        "checked_at": "2027-01-02T17:27:26.081Z",
         "pages": [
           "https://igradengi.com/",
           "https://igradengi.com/reyting-kazino-onlayn-2026/",
